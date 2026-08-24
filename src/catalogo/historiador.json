@@ -1,0 +1,233 @@
+{
+  "_fonte": "O Um Anel 2a ed. - Prologo: Estrutura do Jogo (p. 12-13); Cap. 2: Quando Jogar os Dados e Cenas Resumidas (p. 16); Cap. 5: Sessoes da Fase de Aventura (p. 92-93); Cap. 8: Consequencias do Fracasso (p. 130-131)",
+  "niveisDeRisco": [
+    {
+      "id": "padrao",
+      "nome": "Padrão",
+      "consequencia": "Falha simples ou sucesso com infortúnio",
+      "descricao": "O herói age sob pressão limitada e mantém controle sobre as circunstâncias.",
+      "aviso": false,
+      "oQueAcontece": "A seu critério, o herói simplesmente falha, ou consegue o que queria ao custo de um inconveniente inesperado que desvaloriza o resultado.",
+      "exemplosAcao": [
+        "Escapar da vigilância de uma sentinela no Condado",
+        "Entreter uma multidão de clientes embriagados numa taverna",
+        "Escalar uma árvore alta"
+      ],
+      "exemplosConsequencia": [
+        "Chega ao outro lado do abismo, mas deixa cair uma arma ou o escudo",
+        "O dragão não farejou o herói, mas se moveu dormindo e agora bloqueia a saída",
+        "A fechadura anã foi destrancada, mas a chave mágica ficou presa nela"
+      ]
+    },
+    {
+      "id": "perigoso",
+      "nome": "Perigoso",
+      "consequencia": "Falha com infortúnio",
+      "descricao": "O herói tenta algo ousado, aceitando o risco de consequências negativas sérias.",
+      "aviso": true,
+      "oQueAcontece": "O herói falha E um evento negativo sério acrescenta uma preocupação nova, que vai precisar ser resolvida.",
+      "exemplosAcao": [
+        "Roubar cogumelos de uma fazenda guardada por cães ferozes",
+        "Subir ao topo de uma torre em ruínas",
+        "Nadar num rio de correnteza forte"
+      ],
+      "exemplosConsequencia": [
+        "A presa escapa fazendo barulho, e o barulho pode atrair coisas piores",
+        "Um guarda orc avistou o herói escondido e corre para soar o alarme",
+        "Os rufiões que o herói queria intimidar desembainham as lâminas"
+      ]
+    },
+    {
+      "id": "imprudente",
+      "nome": "Imprudente",
+      "consequencia": "Desastre!",
+      "descricao": "Tentar algo imprudente e falhar traz consequências graves, e elas não podem ser evitadas.",
+      "aviso": true,
+      "oQueAcontece": "Além de não alcançar o objetivo, um evento negativo grave acontece. Diferente da falha com infortúnio, aqui não há como escapar do efeito.",
+      "exemplosAcao": [
+        "Punguear um troll faminto",
+        "Fazer um jogo de enigmas com um dragão",
+        "Trocar palavras com um Mago irritado"
+      ],
+      "exemplosConsequencia": [
+        "O herói que subia numa árvore para espiar o acampamento cai no meio dos orcs reunidos",
+        "A bolsa que ele tentava tirar do bolso do troll soa um aviso, e ele é pego"
+      ]
+    }
+  ],
+  "avisoObrigatorio": "Ao definir um risco acima de Padrão, avise os jogadores antes da jogada e descreva o que torna a ação perigosa — eles precisam enxergar a consequência antes de aceitar.",
+  "cicloDeJogo": {
+    "resumo": "O jogo alterna duas fases. Uma Fase de Aventura, que costuma levar duas ou três sessões e é onde a ação acontece, e uma Fase de Sociedade que a encerra, tratando do recesso. O que acontece numa alimenta a outra.",
+    "fases": [
+      {
+        "id": "aventura",
+        "nome": "Fase de Aventura",
+        "duracao": "2 a 3 sessões",
+        "resumo": "Uma série de cenas ligadas num arco narrativo. Você desafia a Companhia; os jogadores reagem; você descreve as consequências e monta a cena seguinte a partir delas.",
+        "etapas": [
+          {
+            "nome": "Introdução",
+            "texto": "Abra a sessão dizendo quando, onde, o que está acontecendo e por que a Companhia se envolve. Se não é a primeira sessão da fase, retome de onde a anterior parou."
+          },
+          {
+            "nome": "Cenas",
+            "texto": "O jogo caminha de uma cena para a outra. Cada cena é uma situação que exige uma decisão significativa dos jogadores, e nasce das consequências da cena anterior."
+          },
+          {
+            "nome": "Fim da sessão",
+            "texto": "Se o arco não fechou, resuma e marque a próxima sessão. Se fechou, baixe a cortina: é hora da Fase de Sociedade."
+          }
+        ]
+      },
+      {
+        "id": "sociedade",
+        "nome": "Fase de Sociedade",
+        "duracao": "de uma semana a uma estação",
+        "resumo": "A Companhia volta para descansar. Aqui quem age são os jogadores: eles propõem onde ficam e o que fazem, e você garante que as regras sejam aplicadas. É quando a experiência vira ficha.",
+        "etapas": [
+          {
+            "nome": "Duração e destino",
+            "texto": "Defina quanto tempo passa e escolha um refúgio que a Companhia já conheça."
+          },
+          {
+            "nome": "Recuperação",
+            "texto": "Esperança e Fadiga voltam, e você decide quanta Sombra o descanso apaga."
+          },
+          {
+            "nome": "Atualizações e Compromissos",
+            "texto": "Os heróis gastam experiência — 1 nível por Perícia e por Proficiência — e escolhem o que fazem no recesso."
+          }
+        ]
+      }
+    ],
+    "elo": "Depois de algumas partidas as duas fases se entrelaçam: o que aconteceu na aventura decide os Compromissos do recesso, e o recesso abre o gancho da aventura seguinte."
+  },
+  "conduzirUmaCena": {
+    "titulo": "Como uma cena funciona",
+    "passos": [
+      "Descreva a situação: o lugar, quem está lá, e o desafio que a Companhia enfrenta.",
+      "Ouça o plano. Os jogadores investigam, escolhem a ação e contam como pretendem fazê-la.",
+      "Julgue: ou você diz sim e concede o que eles querem, ou pede uma jogada de dados."
+    ],
+    "lembrete": "Você não precisa de uma regra especial para a maioria das cenas — bom senso e a Resolução de Ações bastam. Combate, Jornada e Conselho são as exceções."
+  },
+  "quandoJogarOsDados": {
+    "regra": "Só peça dados se a ação puder falhar. Se a descrição do jogador não deixa dúvida sobre o resultado, o sucesso é automático — e a jogada ainda precisa cair numa destas três categorias.",
+    "categorias": [
+      {
+        "nome": "Perigo",
+        "jogue": "A ação é arriscada.",
+        "naoJogue": "Se o herói não arrisca nada ao falhar, não jogue."
+      },
+      {
+        "nome": "Conhecimento",
+        "jogue": "A ação busca informação que não está à mão.",
+        "naoJogue": "Se o que procuram não é secreto nem escondido, não jogue."
+      },
+      {
+        "nome": "Manipulação",
+        "jogue": "A ação quer influenciar personagens do Historiador que não cooperam.",
+        "naoJogue": "Se o pedido já corresponde aos interesses deles, não jogue."
+      }
+    ]
+  },
+  "tiposDeCena": [
+    {
+      "id": "livre",
+      "nome": "Cena comum",
+      "aba": null,
+      "quando": "A maior parte do jogo. Explorar um lugar, conversar, montar acampamento, investigar uma pista.",
+      "resolucao": "Resolução de Ações: escolha a perícia, o Número Alvo é 20 menos o Atributo, e você declara o Nível de Risco antes da jogada.",
+      "ferramenta": "Use a Rolagem do Historiador na lateral para o que os jogadores não podem ver."
+    },
+    {
+      "id": "combate",
+      "nome": "Combate",
+      "aba": "combate",
+      "quando": "A Companhia pega em armas. Em média um encontro a cada duas sessões — raro o bastante para pesar.",
+      "resolucao": "Rodadas de Posição, Engajamento e Resolução, da Vanguarda à Retaguarda.",
+      "ferramenta": "Ponha as criaturas em campo, controle Resistência e Ódio, e siga a ordem das ações."
+    },
+    {
+      "id": "jornada",
+      "nome": "Jornada",
+      "aba": "jornada",
+      "quando": "A Companhia atravessa os Ermos. Conte os hexágonos no mapa entre a origem e o destino.",
+      "resolucao": "Papéis de viagem, Jogadas de Marcha por trecho, e a Fadiga somando até a chegada.",
+      "ferramenta": "O mapa da campanha, a escala em hexágonos e a tabela de eventos ficam todos nessa aba."
+    },
+    {
+      "id": "conselho",
+      "nome": "Conselho",
+      "aba": "conselho",
+      "quando": "A Companhia quer algo de alguém importante e a conversa é o desafio da cena.",
+      "resolucao": "Introdução do porta-voz, depois Interações somando sucessos até a Resistência do pedido.",
+      "ferramenta": "O painel controla a Resistência, a atitude do público e o tempo que resta."
+    }
+  ],
+  "primeiraSessao": [
+    "Cada jogador cria o herói pela tela de criação — ela vai passo a passo e explica cada escolha.",
+    "Combinem o Patrono da Companhia: ele é de todos, e entra no Nível de Sociedade.",
+    "Abra a sessão dizendo a época do ano, o lugar e o que traz a Companhia até ali.",
+    "Comece por uma cena comum antes de puxar combate ou jornada — deixe os jogadores testarem as perícias.",
+    "Ao pedir uma jogada, escolha o Nível de Risco primeiro. Acima de Padrão, avise a mesa antes dos dados.",
+    "Termine a sessão num ponto de respiro e anote o gancho seguinte nas Anotações do Historiador."
+  ],
+  "orientacoes": {
+    "companhia": {
+      "titulo": "Antes de pedir qualquer jogada",
+      "passos": [
+        "Olhe as condições: um herói Exausto zera os Dados de Sucesso que saírem 1, 2 ou 3.",
+        "Um herói Arrasado falha a ação se o Dado de Façanha mostrar o Olho de Sauron.",
+        "Os três NAs de cada herói estão no cartão dele — você não precisa perguntar."
+      ],
+      "lembrete": "Ferido e Inspirado você marca daqui, e o jogador vê na ficha dele na hora."
+    },
+    "combate": {
+      "titulo": "Sequência da rodada de enfrentamento",
+      "passos": [
+        "1. Posição — cada jogador escolhe a postura da rodada.",
+        "2. Engajamento — emparelhe o corpo a corpo: até 3 heróis por inimigo de tamanho humano, 5 por inimigo grande.",
+        "3. Resolução — as ações saem em ordem, da Vanguarda à Retaguarda."
+      ],
+      "lembrete": "Um 10 ou a runa no Dado de Façanha de um ataque é Golpe Perfurante: o alvo faz um teste de PROTEÇÃO contra o Ferimento da arma."
+    },
+    "jornada": {
+      "titulo": "Sequência da Jornada",
+      "passos": [
+        "1. Defina o caminho — a Companhia traça a rota, você conta os hexágonos.",
+        "2. Jogadas de Marcha — gere os eventos conforme a região atravessada.",
+        "3. Encerrando — some os dias e resolva o que ficou pendente."
+      ],
+      "lembrete": "Todo evento dá Fadiga a todos, e a Fadiga entra na Carga total. É assim que uma viagem longa deixa a Companhia Exausta sem ninguém levar um golpe."
+    },
+    "conselho": {
+      "titulo": "Como conduzir um Conselho",
+      "passos": [
+        "1. Combine o objetivo com a mesa e defina a Resistência: 3 razoável, 6 ousado, 9 ultrajante.",
+        "2. Introdução — o porta-voz se apresenta; o resultado define quantas tentativas a Companhia terá.",
+        "3. Interação — os sucessos se acumulam até alcançar a Resistência."
+      ],
+      "lembrete": "Diga a atitude do público antes de rolar. Se o discurso do jogador tocar em algo que importa ao público, dê (1d) ou até (2d) de bônus."
+    },
+    "sociedade": {
+      "titulo": "Sequência da Fase de Sociedade",
+      "passos": [
+        "1. Defina a duração — de uma semana a uma estação inteira.",
+        "2. Escolha o destino — um refúgio que a Companhia já conheça.",
+        "3. Faça as atualizações — os jogadores gastam experiência na própria ficha.",
+        "4. Escolham os Compromissos."
+      ],
+      "lembrete": "Abrir a fase libera de novo o limite de 1 nível por Perícia e Proficiência de cada herói."
+    },
+    "bestiario": {
+      "titulo": "Ao jogar pelos servos da Sombra",
+      "passos": [
+        "Para adversários, o Olho de Sauron é sucesso automático e a runa de Gandalf vale zero — o inverso dos heróis.",
+        "Ódio e Determinação são gastos pela criatura para ativar as habilidades dela.",
+        "Atacar ou matar quem tem Determinação costuma ser uma Transgressão: pese antes."
+      ],
+      "lembrete": "A rolagem do Historiador, na lateral, já vem com Servo da Sombra marcado e aplica essa inversão."
+    }
+  }
+}

@@ -1,0 +1,193 @@
+.inicio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+  padding-top: 20px;
+}
+
+.inicio > .painel:last-child {
+  grid-column: 1 / -1;
+}
+
+.lista-herois {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lista-herois li {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.cartao-heroi {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 4px solid var(--ouro);
+  border-radius: var(--raio);
+  padding: 8px 12px;
+  color: inherit;
+}
+
+.cartao-heroi:hover {
+  background: #fff8ea;
+  border-left-color: var(--ouro-claro);
+}
+
+.cartao-heroi strong {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+}
+
+.formulario-novo {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.4fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.detalhe-cultura {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+  font-family: var(--fonte-texto);
+  line-height: 1.55;
+}
+
+.detalhe-cultura h4 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ouro);
+  margin-bottom: 2px;
+}
+
+.detalhe-cultura p {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.instrucoes {
+  font-family: var(--fonte-texto);
+  line-height: 1.7;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.instrucoes code {
+  background: rgba(0, 0, 0, 0.07);
+  padding: 1px 6px;
+  border-radius: var(--raio);
+  font-size: 13px;
+}
+
+@media (max-width: 1000px) {
+  .inicio {
+    grid-template-columns: 1fr;
+  }
+  .formulario-novo {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- a chamada do assistente ---------- */
+
+.chamada-assistente {
+  display: block;
+  width: 100%;
+  text-align: left;
+  position: relative;
+  padding: 18px 20px 16px;
+  border: 1px solid var(--ouro);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  background: linear-gradient(180deg, #fff8ea, var(--pergaminho-claro));
+  color: var(--tinta);
+}
+
+.chamada-assistente:hover {
+  background: #fff4de;
+  box-shadow: 0 2px 10px rgba(138, 106, 36, 0.18);
+}
+
+.chamada-selo {
+  display: inline-block;
+  padding: 1px 9px;
+  margin-bottom: 7px;
+  border-radius: 999px;
+  background: var(--ouro);
+  color: var(--pergaminho-claro);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.chamada-assistente strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  letter-spacing: 0.03em;
+  color: var(--ouro);
+  margin-bottom: 6px;
+}
+
+.chamada-texto {
+  display: block;
+  max-width: 62ch;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.chamada-etapas {
+  display: block;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borda);
+  font-size: 12px;
+  color: var(--tenue);
+}
+
+.chamada-seta {
+  position: absolute;
+  right: 20px;
+  bottom: 16px;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  color: var(--ouro);
+}
+
+/* ---------- o caminho de quem já conhece as regras ---------- */
+
+.criar-direto {
+  margin-top: 14px;
+  border-top: 1px solid var(--borda);
+  padding-top: 12px;
+}
+
+.criar-direto > summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--tenue);
+}
+
+.criar-direto > summary:hover {
+  color: var(--ouro);
+}
+
+.criar-direto > .tenue {
+  margin: 8px 0 10px;
+  font-size: 12.5px;
+  line-height: 1.55;
+}

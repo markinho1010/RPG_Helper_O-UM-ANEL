@@ -1,0 +1,194 @@
+{
+  "_fonte": "O Um Anel 2a ed., Cap. 4 - Características, p. 60-64",
+  "grupos": {
+    "personalidade": "A personalidade de um herói surge em sua capacidade de impressionar, encorajar e influenciar os outros.",
+    "movimento": "Superar obstáculos, suportar longas jornadas e mover-se secretamente.",
+    "percepcao": "A capacidade de captar detalhes escondidos.",
+    "sobrevivencia": "Perícias essenciais para um aventureiro viajante.",
+    "costumes": "O conhecimento das palavras adequadas, da canção mais sábia ou da resposta mais inteligente.",
+    "vocacao": "A profissão, a defesa de seu povo e a sabedoria acumulada."
+  },
+  "niveis": [
+    {
+      "nivel": 0,
+      "pericia": "Inábil",
+      "proficiencia": "Sem treinamento"
+    },
+    {
+      "nivel": 1,
+      "pericia": "Pobre",
+      "proficiencia": "Iniciante"
+    },
+    {
+      "nivel": 2,
+      "pericia": "Mediano",
+      "proficiencia": "Mediano"
+    },
+    {
+      "nivel": 3,
+      "pericia": "Bom",
+      "proficiencia": "Experiente"
+    },
+    {
+      "nivel": 4,
+      "pericia": "Superior",
+      "proficiencia": "Veterano"
+    },
+    {
+      "nivel": 5,
+      "pericia": "Incrível",
+      "proficiencia": "Mestre"
+    },
+    {
+      "nivel": 6,
+      "pericia": "Prodígio",
+      "proficiencia": "Heroico"
+    }
+  ],
+  "pericias": [
+    {
+      "id": "fascinio",
+      "nome": "FASCÍNIO",
+      "atributo": "forca",
+      "grupo": "personalidade",
+      "descricao": "A capacidade de impressionar pela mera presença física e força de personalidade, inspirando respeito ou temor."
+    },
+    {
+      "id": "atletismo",
+      "nome": "ATLETISMO",
+      "atributo": "forca",
+      "grupo": "movimento",
+      "descricao": "Cobre a maioria das atividades físicas: correr, pular, escalar e nadar. Uma falha pode levar a sérios danos, conforme as circunstâncias."
+    },
+    {
+      "id": "vigilancia",
+      "nome": "VIGILÂNCIA",
+      "atributo": "forca",
+      "grupo": "percepcao",
+      "descricao": "Perceber algo passivamente — ruídos, movimentos, emboscadas. Use BUSCA quando o herói procura ativamente."
+    },
+    {
+      "id": "cacada",
+      "nome": "CAÇADA",
+      "atributo": "forca",
+      "grupo": "sobrevivencia",
+      "descricao": "Perseguir uma criatura pelas terras selvagens, seguir pistas e identificar presas pelo rastro, preparar armadilhas."
+    },
+    {
+      "id": "musica",
+      "nome": "MÚSICA",
+      "atributo": "forca",
+      "grupo": "costumes",
+      "descricao": "Cantar, tocar instrumentos e recitar versos. Na Terra Média a música move corações e preserva a memória dos povos."
+    },
+    {
+      "id": "oficio",
+      "nome": "OFÍCIO",
+      "atributo": "forca",
+      "grupo": "vocacao",
+      "descricao": "Fabricar, consertar e compreender objetos manufaturados, de uma fechadura anã a um arreio quebrado."
+    },
+    {
+      "id": "inducao",
+      "nome": "INDUÇÃO",
+      "atributo": "coracao",
+      "grupo": "personalidade",
+      "descricao": "Encorajar e levantar o ânimo dos outros, dando-lhes coragem para enfrentar o que vem pela frente."
+    },
+    {
+      "id": "viagem",
+      "nome": "VIAGEM",
+      "atributo": "coracao",
+      "grupo": "movimento",
+      "descricao": "Suportar longas marchas e orientar-se em terreno aberto. É a perícia do Guia durante uma Jornada."
+    },
+    {
+      "id": "discernimento",
+      "nome": "DISCERNIMENTO",
+      "atributo": "coracao",
+      "grupo": "percepcao",
+      "descricao": "Ler os corações dos outros: pesar palavras, perceber mentiras, avaliar intenções."
+    },
+    {
+      "id": "cura",
+      "nome": "CURA",
+      "atributo": "coracao",
+      "grupo": "sobrevivencia",
+      "descricao": "Tratar ferimentos e doenças, conhecer ervas e reconfortar os aflitos."
+    },
+    {
+      "id": "cortesia",
+      "nome": "CORTESIA",
+      "atributo": "coracao",
+      "grupo": "costumes",
+      "descricao": "Conhecer os costumes e as boas maneiras exigidas ao tratar com nobres e povos estrangeiros."
+    },
+    {
+      "id": "batalha",
+      "nome": "BATALHA",
+      "atributo": "coracao",
+      "grupo": "vocacao",
+      "descricao": "Compreensão das regras da batalha e das manobras adequadas. Os talentos individuais de luta ficam com as Proficiências de Combate."
+    },
+    {
+      "id": "persuasao",
+      "nome": "PERSUASÃO",
+      "atributo": "astucia",
+      "grupo": "personalidade",
+      "descricao": "Convencer pela oratória espirituosa, pela barganha ou pelo argumento bem construído."
+    },
+    {
+      "id": "furtividade",
+      "nome": "FURTIVIDADE",
+      "atributo": "astucia",
+      "grupo": "movimento",
+      "descricao": "Mover-se sem ser notado, esconder-se e as artes da ladroagem."
+    },
+    {
+      "id": "busca",
+      "nome": "BUSCA",
+      "atributo": "astucia",
+      "grupo": "percepcao",
+      "descricao": "Examinar algo de perto: folhear um livro, procurar portas escondidas, localizar rastros. Uma jogada por área pequena inspecionada."
+    },
+    {
+      "id": "exploracao",
+      "nome": "EXPLORAÇÃO",
+      "atributo": "astucia",
+      "grupo": "sobrevivencia",
+      "descricao": "Orientar-se em terreno selvagem, encontrar abrigo e montar acampamento. É a perícia do Batedor durante uma Jornada."
+    },
+    {
+      "id": "enigma",
+      "nome": "ENIGMA",
+      "atributo": "astucia",
+      "grupo": "costumes",
+      "descricao": "Decifrar charadas, resolver quebra-cabeças e responder com inteligência sob pressão."
+    },
+    {
+      "id": "historia",
+      "nome": "HISTÓRIA",
+      "atributo": "astucia",
+      "grupo": "vocacao",
+      "descricao": "O conhecimento acumulado dos povos: lendas, genealogias, ruínas antigas e a natureza das criaturas da Terra Média."
+    }
+  ],
+  "proficienciasCombate": [
+    {
+      "id": "machados",
+      "nome": "Machados"
+    },
+    {
+      "id": "arcos",
+      "nome": "Arcos"
+    },
+    {
+      "id": "lancas",
+      "nome": "Lanças"
+    },
+    {
+      "id": "espadas",
+      "nome": "Espadas"
+    }
+  ]
+}

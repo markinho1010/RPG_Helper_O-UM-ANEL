@@ -1,0 +1,271 @@
+{
+  "_fonte": "O Um Anel 2a ed. — Glossario de Termos do Jogo (p. 24 e 25), Cap. 2 e Cap. 4",
+  "_nota": "Cada verbete tem um resumo do que o campo e e, quando existe, a regra concreta que o jogador precisa lembrar na mesa.",
+  "verbetes": {
+    "nome": {
+      "titulo": "Nome",
+      "texto": "O nome do seu herói. Cada povo da Terra Média segue convenções próprias — vale escolher algo coerente com a sua Cultura Heroica.",
+      "regra": ""
+    },
+    "cultura": {
+      "titulo": "Cultura Heroica",
+      "texto": "O povo a que seu herói pertence. É provavelmente a escolha mais importante da ficha: define suas perícias iniciais, sua Bênção Cultural, seu Padrão de Vida e as fórmulas de Resistência, Esperança e Bloqueio.",
+      "regra": "Trocar a Cultura aqui recalcula seus máximos de Resistência, Esperança e Bloqueio."
+    },
+    "bencaoCultural": {
+      "titulo": "Bênção Cultural",
+      "texto": "Uma habilidade tão enraizada no seu povo que todos os seus membros a possuem. Você não escolhe nem paga por ela — ela simplesmente é sua.",
+      "regra": ""
+    },
+    "chamado": {
+      "titulo": "Chamado",
+      "texto": "O que empurra seu herói para a vida de aventura e o mantém nela. São seis: Caçador de Tesouros, Campeão, Capitão, Erudito, Guardião e Mensageiro.",
+      "regra": "O Chamado dá foco às suas crenças e objetivos, e traz uma Sombra própria — o seu Caminho da Sombra."
+    },
+    "padraoVida": {
+      "titulo": "Padrão de Vida",
+      "texto": "O nível de prosperidade do seu povo: Pobre, Frugal, Comum, Próspero, Rico ou Muito Rico. Vem da sua Cultura.",
+      "regra": "Influencia quanto equipamento você recebe no início e o que consegue obter sem gastar Tesouro."
+    },
+    "patrono": {
+      "titulo": "Patrono",
+      "texto": "Uma personalidade importante que apoia a Companhia — Gandalf, Bilbo, Balin, Círdan, Gilraen, Tom Bombadil. A Companhia inteira adota um Patrono.",
+      "regra": "O Patrono concede Pontos de Sociedade e uma vantagem adicional ao grupo."
+    },
+    "caminhoSombra": {
+      "titulo": "Caminho da Sombra",
+      "texto": "O jeito particular como seu herói vai desmoronar se não resistir à Sombra: Maldição da Vingança, Doença do Dragão, Atração do Poder, Atração dos Segredos, Caminho do Desespero ou Loucura da Vagância.",
+      "regra": "Determina quais Defeitos você ganha ao acumular Cicatrizes de Sombra."
+    },
+    "atributos": {
+      "titulo": "Atributos",
+      "texto": "FORÇA, CORAÇÃO e ASTÚCIA descrevem o perfil físico, espiritual e mental do herói. São os blocos de construção de tudo o mais na ficha.",
+      "regra": "Os três somam 14 na criação — 15 para Patrulheiros do Norte, que ganham 1 ponto extra."
+    },
+    "forca": {
+      "titulo": "FORÇA",
+      "texto": "O perfil físico: vigor, presença, destreza corporal. Governa as seis perícias da coluna FORÇA.",
+      "regra": "Também define sua Resistência máxima e quanto você recupera num descanso. É o NA de todas as jogadas de ataque."
+    },
+    "coracao": {
+      "titulo": "CORAÇÃO",
+      "texto": "A força do espírito: carisma, empatia, fortitude moral. Governa as seis perícias da coluna CORAÇÃO.",
+      "regra": "Também define sua Esperança máxima, e é o NA das jogadas de VALOR — resistir ao Pavor."
+    },
+    "astucia": {
+      "titulo": "ASTÚCIA",
+      "texto": "A aptidão mental: raciocínio rápido, estudo, criatividade. Governa as seis perícias da coluna ASTÚCIA.",
+      "regra": "Também define seu Bloqueio, e é o NA das jogadas de SABEDORIA — resistir a feitiçaria e ganância."
+    },
+    "numeroAlvo": {
+      "titulo": "Número Alvo (NA)",
+      "texto": "A dificuldade que sua jogada precisa alcançar. Quanto maior o Atributo, menor o NA — ou seja, mais fácil.",
+      "regra": "NA = 20 menos o Atributo. Some todos os dados; se o total igualar ou superar o NA, você teve sucesso."
+    },
+    "exausto": {
+      "titulo": "Exausto",
+      "texto": "Seu corpo não aguenta mais o peso que carrega. Acende sozinho — você não precisa marcar nada.",
+      "regra": "Fica Exausto quando a Resistência atual é igual ou menor que a Carga total. Enquanto estiver: todo Dado de Sucesso que mostrar 1, 2 ou 3 conta como zero."
+    },
+    "arrasado": {
+      "titulo": "Arrasado",
+      "texto": "A Sombra tomou conta do seu ânimo. Acende sozinho, comparando Sombra com Esperança.",
+      "regra": "Fica Arrasado quando a Sombra iguala ou supera a Esperança atual. Enquanto estiver: se o Dado de Façanha mostrar o Olho de Sauron, a ação falha, não importa o total."
+    },
+    "ferido": {
+      "titulo": "Ferido",
+      "texto": "Um Golpe Perfurante venceu sua armadura e causou um ferimento grave. Perder Resistência é rotina; ficar Ferido é sério.",
+      "regra": "Marque à mão quando o Historiador disser. Feridos que continuam lutando arriscam sair de combate, e recuperam Resistência bem mais devagar."
+    },
+    "inspirado": {
+      "titulo": "Inspirado",
+      "texto": "Um momento em que seu herói está especialmente motivado. Normalmente vem de invocar uma Característica Notável que caiba na cena.",
+      "regra": "Enquanto Inspirado, gastar 1 ponto de Esperança rende 2 dados em vez de 1. O efeito se gasta junto com a Esperança."
+    },
+    "resistencia": {
+      "titulo": "Resistência",
+      "texto": "Seu vigor físico e determinação. Cai com golpes em combate, esforço extenuante e qualquer dano.",
+      "regra": "Se chegar a zero você cai inconsciente e acorda em uma hora com 1 ponto. O máximo é FORÇA mais o valor da sua Cultura."
+    },
+    "esperanca": {
+      "titulo": "Esperança",
+      "texto": "Sua reserva de vigor espiritual — o empurrão a mais quando as chances são ruins. Você gasta voluntariamente.",
+      "regra": "Gaste 1 ponto antes de uma jogada para ganhar 1 dado, ou 2 se estiver Inspirado. Só 1 ponto por jogada. O máximo é CORAÇÃO mais o valor da sua Cultura."
+    },
+    "fadiga": {
+      "titulo": "Fadiga",
+      "texto": "O cansaço acumulado numa jornada: noites mal dormidas e dias ao relento. Sobe a cada evento de viagem.",
+      "regra": "A Fadiga soma à sua Carga total. É por isso que uma viagem longa deixa o herói Exausto mesmo sem ninguém tê-lo ferido."
+    },
+    "sombra": {
+      "titulo": "Sombra",
+      "texto": "O peso do Crepúsculo da Terceira Era sobre o seu espírito. Ganha-se Sombra com Pavor, feitiçaria, ganância e transgressões.",
+      "regra": "Quando a Sombra iguala ou supera sua Esperança atual, você fica Arrasado. Na Fase de Sociedade dá para recuperar parte dela."
+    },
+    "cicatrizesSombra": {
+      "titulo": "Cicatrizes de Sombra",
+      "texto": "Marcas permanentes que o herói escolhe carregar para se livrar da Sombra acumulada agora.",
+      "regra": "Você troca todos os seus pontos de Sombra atuais por 1 Cicatriz permanente — e ganha um Defeito do seu Caminho da Sombra."
+    },
+    "carga": {
+      "titulo": "Carga",
+      "texto": "O peso e o volume de tudo que você carrega. Cada arma, armadura e item de viagem tem um valor de Carga.",
+      "regra": "Carga total = Carga do equipamento mais a Fadiga. Compare com sua Resistência atual para saber se está Exausto."
+    },
+    "bloqueio": {
+      "titulo": "Bloqueio",
+      "texto": "Sua capacidade de desviar ou evitar um golpe. É a sua defesa em combate.",
+      "regra": "É o Número Alvo que os inimigos precisam alcançar para acertar você. Bloqueio = ASTÚCIA mais o valor da Cultura mais o escudo."
+    },
+    "armadura": {
+      "titulo": "Armadura",
+      "texto": "Camadas de proteção vestidas. Pesada e desajeitada, mas é o que impede um golpe de virar ferimento grave.",
+      "regra": "Quando você sofre um Golpe Perfurante, joga a Armadura como Dados de Sucesso num teste de PROTEÇÃO para não ficar Ferido."
+    },
+    "elmo": {
+      "titulo": "Elmo",
+      "texto": "Proteção para a cabeça, que complementa a armadura.",
+      "regra": "Soma ao valor da Armadura nos testes de PROTEÇÃO. Também tem Carga."
+    },
+    "escudo": {
+      "titulo": "Escudo",
+      "texto": "Carregar um escudo de qualquer tipo melhora sua defesa.",
+      "regra": "Aumenta seu Bloqueio no valor indicado. Um adversário pode destruí-lo com o dano especial Quebrar Escudo."
+    },
+    "pericias": {
+      "titulo": "Perícias",
+      "texto": "As 18 coisas que seu herói aprendeu a fazer. Quase toda ação no jogo se resolve com uma delas. Estão em três colunas, pelo Atributo de que dependem.",
+      "regra": "Clique no nome para jogar: 1 Dado de Façanha mais tantos Dados de Sucesso quanto o nível da perícia, contra o NA daquela coluna."
+    },
+    "nivelPericia": {
+      "titulo": "Nível de perícia",
+      "texto": "De 0 a 6: Inábil, Pobre, Mediano, Bom, Superior, Incrível, Prodígio.",
+      "regra": "O nível é a quantidade de Dados de Sucesso que você joga. Com nível 0 você joga só o Dado de Façanha."
+    },
+    "favorecida": {
+      "titulo": "Perícia Favorecida",
+      "texto": "O losango à esquerda do nome. Marca um talento natural do seu herói naquela área.",
+      "regra": "Numa jogada Favorecida você joga 2 Dados de Façanha e fica com o melhor resultado. Clique no losango para marcar."
+    },
+    "proficienciasCombate": {
+      "titulo": "Proficiências de Combate",
+      "texto": "Sua experiência com cada tipo de arma: Machados, Arcos, Lanças e Espadas. É o que você usa para atacar — a perícia BATALHA é outra coisa, para manobras e liderança.",
+      "regra": "Clique para atacar. Todas as jogadas de ataque usam o NA de FORÇA, somado ao Bloqueio do inimigo."
+    },
+    "postura": {
+      "titulo": "Postura de combate",
+      "texto": "A atitude do seu herói na rodada, da mais ousada à mais cautelosa. Todos escolhem no início de cada rodada de enfrentamento.",
+      "regra": "Três são corpo a corpo (Vanguarda, Aberta, Defensiva) e uma é à distância (Retaguarda). Cada uma libera uma Tarefa de Combate diferente."
+    },
+    "equipamentoGuerra": {
+      "titulo": "Equipamento de guerra",
+      "texto": "As armas que você carrega, com suas estatísticas.",
+      "regra": "Dano é a Resistência que o alvo perde num acerto. Ferimento é o valor usado num Golpe Perfurante. Carga é o peso."
+    },
+    "dano": {
+      "titulo": "Dano",
+      "texto": "Quanta Resistência o alvo perde quando você acerta um golpe normal.",
+      "regra": ""
+    },
+    "ferimento": {
+      "titulo": "Ferimento",
+      "texto": "O valor da arma quando o golpe é um Golpe Perfurante — o ataque preciso que ameaça atravessar a armadura.",
+      "regra": "É o Número Alvo do teste de PROTEÇÃO que o alvo faz para não ficar Ferido."
+    },
+    "equipamentoViagem": {
+      "titulo": "Equipamento de viagem",
+      "texto": "Tudo que não é arma nem armadura: cordas, mantimentos, instrumentos, lembranças.",
+      "regra": "A Carga desses itens conta igual à do equipamento de guerra para deixar você Exausto."
+    },
+    "caracteristicas": {
+      "titulo": "Características Notáveis",
+      "texto": "Traços peculiares que personalizam seu herói — Ágil, Bravo, Teimoso, Belo. Sua Cultura sugere oito; escolha duas na criação.",
+      "regra": "Invoque uma que caiba na cena para ficar Inspirado. Com o Historiador de acordo, isso dobra o efeito de gastar Esperança."
+    },
+    "virtudes": {
+      "titulo": "Virtudes e Recompensas",
+      "texto": "Virtudes são talentos especiais, muitas vezes típicos da sua Cultura. Recompensas são melhorias em equipamento de guerra de qualidade superior.",
+      "regra": "Você ganha uma Virtude a cada novo nível de SABEDORIA, e uma Recompensa a cada novo nível de VALOR."
+    },
+    "defeitos": {
+      "titulo": "Defeitos",
+      "texto": "Sob a pressão da Sombra os heróis trocam respeito por arrogância, amor por luxúria, confiança por suspeita.",
+      "regra": "Você ganha um Defeito ao adquirir uma Cicatriz de Sombra. O Historiador pode usá-lo para tornar suas jogadas Desfavorecidas."
+    },
+    "pontosAventura": {
+      "titulo": "Pontos de Aventura",
+      "texto": "Acumulados após cada sessão pelo que a Companhia enfrentou.",
+      "regra": "Gastos para subir os níveis de VALOR e SABEDORIA, que por sua vez trazem Recompensas e Virtudes."
+    },
+    "pontosPericia": {
+      "titulo": "Pontos de Perícia",
+      "texto": "A outra metade da experiência ganha após cada sessão.",
+      "regra": "Gastos para aumentar os níveis das suas Perícias e Proficiências de Combate."
+    },
+    "pontosSociedade": {
+      "titulo": "Pontos de Sociedade",
+      "texto": "O vínculo de confiança mútua entre os membros da Companhia. Geralmente correspondem ao número de heróis no grupo, mais o que o Patrono concede.",
+      "regra": "Gastos na Fase de Sociedade, entre uma aventura e outra."
+    },
+    "tesouro": {
+      "titulo": "Tesouro",
+      "texto": "Prata, ouro e pedras preciosas que o herói conquistou.",
+      "regra": "Pode ser gasto para melhorar seu Padrão de Vida ou obter itens de qualidade superior."
+    },
+    "descansoCurto": {
+      "titulo": "Descanso curto",
+      "texto": "Cerca de uma hora de inatividade, normalmente no meio do dia. Um por dia de aventura.",
+      "regra": "Recupera Resistência igual ao seu valor de FORÇA. Heróis Feridos não recuperam nada."
+    },
+    "descansoProlongado": {
+      "titulo": "Descanso prolongado",
+      "texto": "Uma noite de sono, em circunstâncias normais. Um por dia.",
+      "regra": "Recupera toda a Resistência perdida — ou apenas FORÇA pontos se você estiver Ferido."
+    },
+    "notas": {
+      "titulo": "Anotações",
+      "texto": "Espaço livre para o que seu herói viu, prometeu, deve ou pretende. Fica salvo junto com a ficha.",
+      "regra": ""
+    },
+    "briga": {
+      "titulo": "Ataques de Briga",
+      "texto": "Quando você luta desarmado, com uma adaga, um cassetete, um tacape ou uma arma improvisada, não existe Proficiência específica — você conta com seu treinamento marcial geral.",
+      "regra": "Jogue dados iguais à sua MAIOR Proficiência de Combate, mas perca (1d)."
+    },
+    "danosEspeciais": {
+      "titulo": "Danos Especiais",
+      "texto": "Cada ícone de Sucesso obtido num ataque bem-sucedido pode ser gasto num resultado especial, e o que está disponível depende da sua arma.",
+      "regra": "Golpe Pesado (qualquer arma), Defender (corpo a corpo), Perfurar (arcos, lanças e espadas) e Pancada de Escudo. O app lista os seus já com os números resolvidos."
+    },
+    "conselho": {
+      "titulo": "Conselho",
+      "texto": "Um encontro formal em que muita coisa está em jogo — uma audiência com Elrond, um pedido ao Prefeito. Não serve para conversa comum, que se resolve com um teste de perícia normal.",
+      "regra": "A Companhia precisa somar sucessos iguais à Resistência (3 razoável, 6 ousado, 9 ultrajante) antes de esgotar as tentativas. Cada ícone de Sucesso vale um sucesso a mais."
+    },
+    "faseSociedade": {
+      "titulo": "Fase de Sociedade",
+      "texto": "O descanso entre aventuras, de uma semana a uma estação inteira. É quando os heróis recuperam o ânimo, gastam experiência e cuidam dos próprios projetos.",
+      "regra": "Todos recuperam Esperança igual ao CORAÇÃO (tudo no Yule), removem de 1 a 3 pontos de Sombra conforme o feito da Companhia, e escolhem Compromissos."
+    },
+    "compromissos": {
+      "titulo": "Compromissos",
+      "texto": "Esforços demorados que só cabem numa parada longa: compor uma canção, juntar rumores, estudar mapas, curar cicatrizes.",
+      "regra": "Numa fase comum a Companhia escolhe 1 como grupo; no Yule cada jogador escolhe 1. Em qualquer fase há mais 1 extra, liberado pelos Chamados presentes."
+    },
+    "valor": {
+      "titulo": "VALOR",
+      "texto": "Sua estatura como praticante de grandes feitos, e a medida da sua coragem diante de situações e adversários perigosos.",
+      "regra": "Sobe com Pontos de Aventura. Cada novo nível traz uma Recompensa. É o que se joga para resistir ao Pavor, contra o NA de CORAÇÃO."
+    },
+    "sabedoria": {
+      "titulo": "SABEDORIA",
+      "texto": "Sua autocompreensão e bom senso — a medida da sua resistência ao poder corruptor da Sombra.",
+      "regra": "Sobe com Pontos de Aventura. Cada novo nível traz uma Virtude. É o que se joga contra feitiçaria e ganância, pelo NA de ASTÚCIA."
+    },
+    "modoDaFicha": {
+      "titulo": "Modo da ficha",
+      "texto": "Jogar trava os níveis, para você não mudar uma perícia sem querer ao clicar para rolar. Gastar XP compra níveis com a sua experiência. Editar libera tudo, para criar a ficha ou corrigir um erro.",
+      "regra": "Só o modo Gastar XP desconta pontos e respeita os limites do livro: 1 nível por Perícia e por Proficiência a cada Fase de Sociedade, e VALOR ou SABEDORIA, não os dois."
+    }
+  }
+}

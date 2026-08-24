@@ -1,0 +1,113 @@
+/* Marcador discreto ao lado do rotulo de um campo. */
+.marca-dica {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  margin-left: 5px;
+  padding: 0;
+  border: 1px solid var(--borda-forte);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--tenue);
+  font-family: var(--fonte-ui);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: middle;
+  flex: none;
+}
+
+.marca-dica:hover,
+.marca-dica:focus-visible {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: #1b1611;
+  outline: none;
+}
+
+/* Area envolvida por uma dica, sem marcador visivel. */
+.tem-dica {
+  border-bottom: 1px dotted transparent;
+}
+
+.tem-dica:hover {
+  border-bottom-color: var(--borda-forte);
+}
+
+/* O cartao em si, desenhado num portal preso ao body. */
+.cartao-dica {
+  position: fixed;
+  z-index: 200;
+  background: linear-gradient(180deg, #322718, #241c13);
+  border: 1px solid var(--ouro);
+  border-radius: var(--raio);
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.6);
+  padding: 10px 13px;
+  color: var(--pergaminho);
+  font-family: var(--fonte-ui);
+  pointer-events: none;
+  animation: dica-surge 0.12s ease-out;
+}
+
+@keyframes dica-surge {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.cartao-dica-titulo {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  color: var(--ouro-claro);
+  margin-bottom: 5px;
+}
+
+.cartao-dica-texto {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.cartao-dica-regra {
+  margin: 8px 0 0;
+  padding-top: 7px;
+  border-top: 1px solid rgba(184, 145, 47, 0.35);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #e4d3a8;
+}
+
+.cartao-dica-regra::before {
+  content: 'Na mesa: ';
+  color: var(--ouro-claro);
+  font-weight: 600;
+}
+
+/* Interruptor das dicas. */
+.botao-ajuda {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.botao-ajuda-icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}

@@ -1,0 +1,1786 @@
+.abas {
+  display: flex;
+  gap: 4px;
+  margin: 6px 0 14px;
+}
+
+.aba {
+  background: rgba(239, 228, 207, 0.12);
+  border: 1px solid var(--borda-forte);
+  border-bottom: none;
+  border-radius: var(--raio) var(--raio) 0 0;
+  color: var(--pergaminho);
+  padding: 7px 20px;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+}
+
+.aba:hover {
+  background: rgba(239, 228, 207, 0.22);
+}
+
+.aba.ativa {
+  background: var(--pergaminho);
+  color: var(--tinta);
+  border-color: var(--ouro);
+}
+
+.mestre-corpo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 14px;
+  align-items: start;
+}
+
+.mestre-principal,
+.mestre-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.rolagem-numeros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.rolagem-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.rolagem-opcoes label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+/* ---------- companhia ---------- */
+
+.grade-companhia {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.cartao-mestre.em-sombra {
+  border-color: var(--sombra);
+  box-shadow: 0 0 0 1px var(--sombra), 0 3px 14px rgba(0, 0, 0, 0.4);
+}
+
+.nas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.na {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3px 0;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+}
+
+.na span {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--borda);
+}
+
+.na strong {
+  font-family: var(--fonte-titulo);
+  font-size: 19px;
+  line-height: 1.1;
+}
+
+.na.bloqueio {
+  background: linear-gradient(180deg, #3d3324, #2c2419);
+}
+
+.vitais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.vital {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 8px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.vital.alerta {
+  border-color: var(--sangue);
+  background: #f7e8e2;
+}
+
+.vital-rotulo {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+  font-weight: 600;
+}
+
+.vital-controle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vital-numero {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  flex: 1;
+  text-align: center;
+}
+
+.vital-numero em {
+  font-size: 12px;
+  font-style: normal;
+  color: var(--tenue);
+}
+
+.vital-nota {
+  font-size: 10px;
+  color: var(--tenue);
+}
+
+.estado-mesa {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--borda);
+}
+
+.ferimento {
+  margin-top: 8px;
+  padding: 6px 8px;
+  background: #f7e8e2;
+  border-left: 3px solid var(--sangue);
+  font-size: 12.5px;
+}
+
+/* ---------- combate ---------- */
+
+.combate {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sequencia {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--tenue);
+  margin-bottom: 12px;
+}
+
+.sequencia span {
+  padding: 3px 10px;
+  border: 1px dashed var(--borda-forte);
+  border-radius: var(--raio);
+}
+
+.postura-heroi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.heroi-linha {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 9px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  font-size: 13px;
+}
+
+.heroi-linha.em-sombra {
+  border-left: 3px solid var(--sombra);
+}
+
+.heroi-linha strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  min-width: 130px;
+}
+
+.etiqueta-postura {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 1px 9px;
+  border-radius: 9px;
+  border: 1px solid var(--borda-forte);
+  color: var(--tenue);
+}
+
+.etiqueta-postura.vanguarda {
+  background: var(--sangue);
+  color: #fff;
+  border-color: var(--sangue);
+}
+
+.etiqueta-postura.aberta {
+  background: var(--ouro);
+  color: #1b1611;
+  border-color: var(--ouro);
+}
+
+.etiqueta-postura.defensiva {
+  background: var(--verde);
+  color: #fff;
+  border-color: var(--verde);
+}
+
+.etiqueta-postura.retaguarda {
+  background: #3b5670;
+  color: #fff;
+  border-color: #2c4053;
+}
+
+.aviso-inline {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #a8761c;
+  font-weight: 700;
+}
+
+.aviso-inline.sombra {
+  color: var(--sombra);
+}
+
+.aviso-inline.sangue {
+  color: var(--sangue);
+}
+
+.lista-combatentes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 10px;
+}
+
+.combatente {
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--sangue);
+  border-radius: var(--raio);
+  padding: 9px 11px;
+  background: var(--pergaminho-claro);
+}
+
+.combatente.abatido {
+  opacity: 0.45;
+  border-left-color: var(--tenue);
+}
+
+.combatente-topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.combatente-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+}
+
+.combatente-vitais {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.contador-inline {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.contador-inline strong {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+  min-width: 46px;
+  text-align: center;
+}
+
+.contador-inline em {
+  font-size: 11px;
+  font-style: normal;
+  color: var(--tenue);
+}
+
+.ataques {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ataque {
+  font-size: 12.5px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--borda);
+}
+
+.ataque-nome {
+  font-weight: 600;
+}
+
+.alvos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.habilidades summary {
+  cursor: pointer;
+  font-size: 12px;
+  color: var(--ouro);
+  margin-top: 8px;
+}
+
+.habilidades p {
+  font-size: 12.5px;
+  line-height: 1.55;
+  margin: 6px 0 0;
+}
+
+/* ---------- jornada ---------- */
+
+.jornada {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campos-jornada {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.papeis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.papel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-top: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 12px;
+}
+
+.papel.descoberto {
+  border-top-color: var(--sangue);
+}
+
+.papel strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.papel-quem {
+  margin-top: 3px;
+  font-weight: 600;
+}
+
+.evento-dados {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 12px;
+}
+
+.evento-dado {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.evento-dado > strong {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+}
+
+.evento-nome {
+  font-size: 20px;
+  color: var(--ouro);
+  margin-bottom: 4px;
+}
+
+.historico-eventos {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+}
+
+.historico-eventos ol {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0 0 10px;
+  padding-left: 20px;
+}
+
+/* ---------- bestiario e referencia ---------- */
+
+.grade-bestiario {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+}
+
+.fera {
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--tinta);
+  border-radius: var(--raio);
+  padding: 9px 11px;
+  background: var(--pergaminho-claro);
+  font-size: 12.5px;
+}
+
+.fera.revisar {
+  border-left-color: #a8761c;
+}
+
+.fera-topo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fera-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+}
+
+.etiqueta-revisar {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 1px 7px;
+  border-radius: 8px;
+  background: #a8761c;
+  color: #fff;
+}
+
+.fera-tracos {
+  color: var(--tenue);
+  font-style: italic;
+  margin-bottom: 7px;
+}
+
+.fera-numeros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.fera-numero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3px 0;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: var(--raio);
+}
+
+.fera-numero span {
+  font-size: 8.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--tenue);
+}
+
+.fera-numero strong {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+}
+
+.fera-ataques {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.fera details summary {
+  cursor: pointer;
+  color: var(--ouro);
+  font-size: 12px;
+}
+
+.fera details p {
+  line-height: 1.55;
+  margin: 6px 0 0;
+}
+
+.referencia-telas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.referencia {
+  margin: 0;
+  font-size: 13px;
+}
+
+.referencia > div {
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.referencia dt {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  color: var(--ouro);
+}
+
+.referencia dd {
+  margin: 2px 0 0;
+  line-height: 1.55;
+}
+
+.tabela-referencia {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.tabela-referencia th {
+  text-align: left;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tenue);
+  border-bottom: 1px solid var(--borda);
+  padding: 4px 7px;
+}
+
+.tabela-referencia td {
+  padding: 6px 7px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  line-height: 1.5;
+}
+
+.tabela-referencia td.numero {
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  white-space: nowrap;
+}
+
+@media (max-width: 1200px) {
+  .mestre-corpo {
+    grid-template-columns: 1fr;
+  }
+  .papeis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- conselho ---------- */
+
+.conselho,
+.sociedade {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.resistencias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px;
+}
+
+.cartao-escolha {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 9px 11px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-top: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.cartao-escolha.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+  border-top-color: var(--ouro);
+}
+
+.cartao-escolha.ativa .tenue {
+  color: var(--borda);
+}
+
+.cartao-escolha strong {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cartao-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.placar-conselho {
+  display: flex;
+  align-items: flex-end;
+  gap: 22px;
+  margin-bottom: 10px;
+}
+
+.placar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.placar-item strong {
+  font-family: var(--fonte-titulo);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.placar-item strong em {
+  font-size: 14px;
+  font-style: normal;
+  color: var(--tenue);
+}
+
+.barra-conselho {
+  height: 9px;
+  background: rgba(0, 0, 0, 0.14);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.barra-conselho-preenchida {
+  height: 100%;
+  background: var(--ouro);
+  transition: width 0.2s ease;
+}
+
+.desfecho-conselho.sucesso {
+  border-left: 4px solid var(--verde);
+}
+
+.desfecho-conselho.problemas {
+  border-left: 4px solid #a8761c;
+}
+
+.desfecho-conselho.desastre {
+  border-left: 4px solid var(--sangue);
+}
+
+.desfecho-conselho p {
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 0;
+}
+
+.escolha-jogada {
+  display: grid;
+  grid-template-columns: 1.4fr 1.4fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.explicacao-pericia {
+  margin: 8px 0 0;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.ajuste-manual {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--borda);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.registro-conselho {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- fase de sociedade ---------- */
+
+.aviso-yule {
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 12px;
+}
+
+.aviso-yule strong {
+  color: var(--ouro);
+}
+
+.aviso-yule ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+.regras-compromissos {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--tenue);
+}
+
+.grade-compromissos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.compromisso {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 9px 11px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.compromisso.extra {
+  border-left-color: var(--ouro);
+}
+
+.compromisso.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+}
+
+.compromisso.ativa .tenue {
+  color: var(--borda);
+}
+
+.compromisso-topo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.compromisso-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.etiqueta-yule,
+.etiqueta-extra {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 1px 7px;
+  border-radius: 8px;
+}
+
+.etiqueta-yule {
+  background: #3b5670;
+  color: #fff;
+}
+
+.etiqueta-extra {
+  background: var(--ouro);
+  color: #1b1611;
+}
+
+.compromisso-regra {
+  color: var(--ouro);
+  font-weight: 600;
+}
+
+.compromisso.ativa .compromisso-regra {
+  color: var(--ouro-claro);
+}
+
+/* ---------- ordem das ações da rodada ---------- */
+
+.ordem-progresso {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ordem-grupos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ordem-grupo {
+  padding: 8px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+}
+
+.ordem-grupo.vanguarda {
+  border-left-color: var(--sangue);
+}
+
+.ordem-grupo.aberta {
+  border-left-color: var(--ouro);
+}
+
+.ordem-grupo.defensiva {
+  border-left-color: var(--verde);
+}
+
+.ordem-grupo.retaguarda {
+  border-left-color: #3b5670;
+}
+
+.ordem-grupo.inimigos {
+  background: #f4ece0;
+  border-left-color: var(--tinta);
+  border-style: dashed;
+}
+
+.ordem-grupo-topo {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 7px;
+}
+
+.ordem-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  font-size: 11px;
+  font-weight: 700;
+  flex: none;
+}
+
+.ordem-grupo-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+}
+
+.ordem-grupo-topo .tenue {
+  font-size: 11.5px;
+}
+
+.ordem-atores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ordem-ator {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  background: #fff8ea;
+  border: 1px solid var(--borda-forte);
+  border-radius: 14px;
+  color: inherit;
+  font-size: 12.5px;
+}
+
+.ordem-ator:hover {
+  border-color: var(--ouro);
+}
+
+.ordem-ator.agiu {
+  opacity: 0.55;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.ordem-ator.agiu .ordem-nome {
+  text-decoration: line-through;
+}
+
+.ordem-marca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--borda-forte);
+  border-radius: 3px;
+  font-size: 10px;
+  flex: none;
+}
+
+.ordem-ator.agiu .ordem-marca {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #fff;
+}
+
+.ordem-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+}
+
+.ordem-nota {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--borda);
+  line-height: 1.6;
+}
+
+/* A postura agora é escolhida direto da linha do herói. */
+.escolhe-postura {
+  width: auto;
+  min-width: 118px;
+  font-size: 12px;
+  padding: 3px 6px;
+}
+
+.escolhe-postura.nenhuma {
+  color: var(--tenue);
+  font-style: italic;
+}
+
+/* ---------- jornada: marcha, duração e escala ---------- */
+
+.opcoes-viagem {
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.calculadora-duracao {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  padding: 5px 10px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+  font-size: 12px;
+  cursor: help;
+}
+
+.calculadora-duracao strong {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.calculadora-duracao em {
+  font-style: normal;
+  color: #e4d3a8;
+}
+
+.leitura-marcha {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+}
+
+.leitura-marcha.chegou {
+  border-left-color: var(--verde);
+}
+
+.leitura-marcha strong {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+}
+
+.leitura-marcha p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.leitura-marcha .linha {
+  margin-top: 10px;
+}
+
+.cartoes-escala {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.cartao-escala {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.cartao-escala strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.cartao-escala-regra {
+  padding-top: 5px;
+  border-top: 1px dashed var(--borda);
+  color: var(--ouro);
+  font-weight: 600;
+}
+
+/* ---------- conselho: etapas, situação e perícias sugeridas ---------- */
+
+.etapas-conselho {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 0;
+  counter-reset: etapa;
+}
+
+.etapas-conselho li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 11px 8px 34px;
+  position: relative;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--tenue);
+}
+
+.etapas-conselho li::before {
+  counter-increment: etapa;
+  content: counter(etapa);
+  position: absolute;
+  left: 10px;
+  top: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border: 1px solid var(--borda-forte);
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.etapas-conselho li strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  color: var(--tinta);
+}
+
+.etapas-conselho li.feita {
+  border-color: var(--verde);
+}
+
+.etapas-conselho li.feita::before {
+  content: '✓';
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #fff;
+}
+
+.etapas-conselho li.atual {
+  background: var(--pergaminho-claro);
+  border-color: var(--ouro);
+  color: var(--tinta);
+}
+
+.etapas-conselho li.atual::before {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: #1b1611;
+}
+
+/* Leitura de como o Conselho está indo. */
+.situacao-conselho {
+  margin: 10px 0 0;
+  padding: 8px 11px;
+  border-radius: var(--raio);
+  border-left: 3px solid var(--borda-forte);
+  background: var(--pergaminho-claro);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.situacao-conselho.alcancado,
+.situacao-conselho.tranquilo {
+  border-left-color: var(--verde);
+}
+
+.situacao-conselho.apertado {
+  border-left-color: #a8761c;
+  background: rgba(168, 118, 28, 0.12);
+}
+
+.situacao-conselho.critico {
+  border-left-color: var(--sangue);
+  background: rgba(140, 47, 34, 0.12);
+  font-weight: 600;
+}
+
+.aviso-desastre {
+  margin: 10px 0 0;
+  padding: 9px 11px;
+  background: rgba(140, 47, 34, 0.14);
+  border-left: 3px solid var(--sangue);
+  border-radius: var(--raio);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* As perícias que o livro sugere para a etapa, com o motivo de cada uma. */
+.pericias-sugeridas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 6px;
+  margin: 12px 0 8px;
+}
+
+.sugestao-pericia {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 8px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.sugestao-pericia:hover {
+  border-left-color: var(--ouro);
+}
+
+.sugestao-pericia strong {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+}
+
+.sugestao-pericia.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+  border-left-color: var(--ouro);
+}
+
+.sugestao-pericia.ativa .tenue {
+  color: var(--borda);
+}
+
+/* ---------- fase de sociedade: etapas, nível e compromissos ---------- */
+
+.etapas-sociedade {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 7px;
+  margin: 0 0 14px;
+  padding: 0;
+  counter-reset: passo;
+}
+
+.etapas-sociedade li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 11px 8px 32px;
+  position: relative;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--tenue);
+}
+
+.etapas-sociedade li::before {
+  counter-increment: passo;
+  content: counter(passo);
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background: var(--ouro);
+  border-radius: 50%;
+  color: #1b1611;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.etapas-sociedade li strong {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  color: var(--tinta);
+}
+
+/* O Yule muda muita coisa: merece mais que uma caixinha. */
+.escolha-yule {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 11px 13px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.escolha-yule.ativa {
+  border-left-color: #3b5670;
+  background: rgba(59, 86, 112, 0.1);
+}
+
+.escolha-yule input {
+  margin-top: 3px;
+  flex: none;
+}
+
+.nivel-sociedade {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nivel-sociedade > strong {
+  font-family: var(--fonte-titulo);
+  font-size: 44px;
+  line-height: 1;
+  color: var(--ouro);
+  min-width: 60px;
+  text-align: center;
+}
+
+.nivel-sociedade ul {
+  flex: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 12.5px;
+}
+
+.nivel-sociedade li {
+  display: flex;
+  gap: 10px;
+  padding: 3px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.nivel-sociedade li span {
+  flex: 1;
+}
+
+.nivel-sociedade li em {
+  font-style: normal;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+/* O cartão do Compromisso vira um bloco com o botão de escolha e o detalhe. */
+.compromisso {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.compromisso-escolher {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+  padding: 9px 11px;
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.compromisso-detalhe {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 9px 11px;
+  background: rgba(0, 0, 0, 0.05);
+  border-top: 1px solid var(--borda);
+}
+
+.compromisso.ativa .compromisso-detalhe {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.compromisso-detalhe .campo span {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tenue);
+  font-weight: 600;
+}
+
+.compromisso.ativa .compromisso-detalhe .campo span {
+  color: var(--borda);
+}
+
+.curar-cicatrizes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ---------- bestiario: filtros e agrupamento ---------- */
+
+.filtros-bestiario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 11px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 11px;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--tinta);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+.chip:hover {
+  border-color: var(--borda-forte);
+}
+
+.chip.ativo {
+  border-color: var(--ouro);
+  background: rgba(184, 145, 47, 0.2);
+  font-weight: 600;
+}
+
+.chip em {
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--tenue);
+}
+
+.chip.ativo em {
+  color: var(--ouro);
+}
+
+.secao-bestiario + .secao-bestiario {
+  margin-top: 18px;
+}
+
+.titulo-grupo {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ouro);
+  border-bottom: 1px solid var(--borda);
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+.titulo-subgrupo {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+  margin: 10px 0 6px;
+}
+
+.secao-bestiario > div:first-of-type > .titulo-subgrupo {
+  margin-top: 0;
+}
+
+.etiqueta-campo {
+  margin-left: auto;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 1px 7px;
+  border-radius: 8px;
+  border: 1px solid var(--verde);
+  color: var(--verde);
+  white-space: nowrap;
+}
+
+.fera-campo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borda);
+}
+
+.fera-campo input {
+  width: 48px;
+  text-align: center;
+  padding: 2px 4px;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: #fff;
+}
+
+.fera-campo .botao {
+  flex: 1;
+}
+
+.barra-campo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--ouro);
+  border-left-width: 3px;
+  border-radius: var(--raio);
+  background: rgba(184, 145, 47, 0.16);
+  color: var(--pergaminho);
+  font-size: 13px;
+}
+
+.barra-campo .botao {
+  margin-left: auto;
+}
+
+/*
+ * A leitura da Jogada de Marcha diz o desfecho. Enquanto os dados caem ela fica
+ * invisivel, mas ocupando o mesmo espaco — assim a caixa nao salta de tamanho.
+ */
+.leitura-marcha.escondida {
+  visibility: hidden;
+}
+
+.companhia-vazia {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* O importador entra depois da grade de cartões, não dentro dela. */
+.grade-companhia + .importar-fichas {
+  margin-top: 14px;
+}
+
+/*
+ * A ficha do jogador aberta dentro do painel do Historiador. Ela traz o proprio
+ * .pagina, que aqui ja esta dentro de outro — sem isto o conteudo ganharia
+ * padding e largura maxima duas vezes.
+ */
+.mestre > .ficha {
+  max-width: none;
+  padding: 0;
+}
+
+.acoes-heroi {
+  display: flex;
+  gap: 6px;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borda);
+}
+
+.acoes-heroi .botao {
+  flex: 1;
+}
+
+.faixa-ficha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 8px 14px;
+  border: 1px solid var(--ouro);
+  border-left-width: 3px;
+  border-radius: var(--raio);
+  background: rgba(184, 145, 47, 0.16);
+  color: var(--pergaminho);
+  font-size: 13px;
+}
+
+.faixa-ficha .botao {
+  margin-left: auto;
+}
+
+/* ---------- o evento em três passos ---------- */
+
+.passo-evento {
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  background: var(--pergaminho-claro);
+  padding: 11px 13px;
+  margin-bottom: 10px;
+}
+
+.passo-topo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+}
+
+.passo-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+.passo-evento-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ouro);
+  color: var(--pergaminho-claro);
+  font-family: var(--fonte-titulo);
+  font-size: 12px;
+}
+
+.passo-tom {
+  margin-left: auto;
+  font-size: 12px;
+  font-style: italic;
+  color: var(--tenue);
+}
+
+.passo-evento-texto {
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 9px;
+}
+
+.exemplos-narracao {
+  margin: 0 0 10px;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--tinta);
+}
+
+.exemplos-narracao li::marker {
+  color: var(--ouro);
+}
+
+.citacao-evento {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 2px solid var(--borda-forte);
+  background: rgba(0, 0, 0, 0.03);
+  font-family: var(--fonte-texto);
+  font-style: italic;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--tenue);
+}
+
+.escolha-alvo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 9px;
+}
+
+.modificadores-evento {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--borda);
+  font-size: 12.5px;
+}
+
+.modificador-evento {
+  padding: 2px 9px;
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.5);
+  white-space: nowrap;
+}
+
+.modificador-evento strong {
+  color: var(--ouro);
+}
+
+.desfecho-evento {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.desfecho-evento .botao {
+  flex: 1;
+}
+
+.consequencia-evento {
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.efeitos-evento {
+  padding: 8px 11px;
+  border-radius: var(--raio);
+  background: rgba(184, 145, 47, 0.14);
+  border-left: 3px solid var(--ouro);
+  font-size: 13px;
+}
+
+.efeitos-evento ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+/* ---------- referência: como narrar cada evento ---------- */
+
+.grade-narracao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.cartao-narracao {
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+}
+
+.cartao-narracao-topo {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.cartao-narracao-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14.5px;
+  color: var(--ouro);
+}
+
+.cartao-narracao-topo span {
+  margin-left: auto;
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--tenue);
+}
+
+.cartao-narracao p {
+  margin: 0 0 7px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.cartao-narracao ul {
+  margin: 0;
+  padding-left: 17px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--tenue);
+}

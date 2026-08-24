@@ -1,0 +1,799 @@
+.criacao {
+  max-width: 1200px;
+  padding-top: 18px;
+}
+
+/* ---------- trilha de etapas ---------- */
+
+.trilha-etapas {
+  display: flex;
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.passo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  background: rgba(239, 228, 207, 0.1);
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  color: var(--borda);
+  font-size: 12px;
+}
+
+.passo:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.passo-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  flex: none;
+}
+
+.passo.feito .passo-numero {
+  background: var(--verde);
+  border-color: var(--verde);
+  color: #fff;
+}
+
+.passo.atual {
+  background: var(--pergaminho);
+  border-color: var(--ouro);
+  color: var(--tinta);
+  font-weight: 600;
+}
+
+.passo.atual .passo-numero {
+  border-color: var(--ouro);
+}
+
+/* ---------- corpo da etapa ---------- */
+
+.etapa > header h2 {
+  font-size: 20px;
+  color: var(--ouro);
+  letter-spacing: 0.05em;
+}
+
+.guia {
+  font-family: var(--fonte-texto);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+
+.grade-cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.cartao-grande {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: left;
+  padding: 12px 14px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--borda-forte);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.cartao-grande:hover {
+  border-left-color: var(--ouro);
+}
+
+.cartao-grande.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+  border-left-color: var(--ouro);
+}
+
+.cartao-grande.ativa .tenue {
+  color: var(--borda);
+}
+
+.cartao-grande strong {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+}
+
+.cartao-destaque {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  color: var(--ouro);
+}
+
+.cartao-grande.ativa .cartao-destaque {
+  color: var(--ouro-claro);
+}
+
+.cartao-restricao {
+  font-size: 11.5px;
+  color: var(--sangue);
+  font-style: italic;
+}
+
+.cartao-grande.ativa .cartao-restricao {
+  color: #e8b6ac;
+}
+
+.cartao-numeros {
+  margin-top: 3px;
+  padding-top: 5px;
+  border-top: 1px dashed var(--borda);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- atributos ---------- */
+
+.tabela-conjuntos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.tabela-conjuntos th {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tenue);
+  text-align: left;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.tabela-conjuntos td {
+  padding: 5px 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.tabela-conjuntos td.numero {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+}
+
+.tabela-conjuntos tr.escolhido {
+  background: rgba(184, 145, 47, 0.16);
+}
+
+.destaque-regra,
+.destaque-sombra {
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.destaque-sombra {
+  border-left-color: var(--sombra);
+}
+
+.destaque-sombra p {
+  margin: 5px 0 0;
+  font-family: var(--fonte-texto);
+}
+
+.previa-derivadas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+}
+
+.previa-derivadas > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.previa-derivadas .tenue {
+  color: var(--borda);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.previa-derivadas strong {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* ---------- pericias ---------- */
+
+.linha-pericia {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 3px 5px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 13px;
+  text-align: left;
+}
+
+.linha-pericia:hover {
+  background: rgba(138, 106, 36, 0.12);
+}
+
+.linha-pericia .losango {
+  color: var(--borda);
+  font-size: 11px;
+}
+
+.linha-pericia.favorecida-escolhida {
+  border-color: var(--ouro);
+  background: rgba(184, 145, 47, 0.18);
+}
+
+.linha-pericia.favorecida-escolhida .losango {
+  color: var(--ouro);
+  text-shadow: 0 0 5px rgba(184, 145, 47, 0.7);
+}
+
+.linha-pericia .nome {
+  flex: 1;
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+}
+
+.linha-pericia .nivel {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  min-width: 16px;
+  text-align: right;
+}
+
+.escolha-proficiencia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.escolha-proficiencia > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* ---------- caracteristicas ---------- */
+
+.grade-tracos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.traco {
+  padding: 7px 16px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda-forte);
+  border-radius: 16px;
+  color: inherit;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.traco.ativa {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: #1b1611;
+  font-weight: 600;
+}
+
+/* ---------- experiencia anterior ---------- */
+
+.contador-pontos {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 12px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+  margin-bottom: 14px;
+}
+
+.contador-pontos .tenue {
+  color: var(--borda);
+}
+
+.contador-pontos strong {
+  font-family: var(--fonte-titulo);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.contador-pontos strong.zerado {
+  color: var(--ouro-claro);
+}
+
+.linha-compra {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 0;
+  font-size: 13px;
+}
+
+.linha-compra .nome {
+  flex: 1;
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nivel-compra {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  min-width: 20px;
+  text-align: center;
+}
+
+.nivel-compra em {
+  font-size: 10px;
+  font-style: normal;
+  color: var(--tenue);
+}
+
+.grade-proficiencias-compra {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 4px 16px;
+}
+
+/* ---------- equipamento ---------- */
+
+.bloco-armas {
+  margin-bottom: 10px;
+}
+
+.grade-armas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 6px;
+}
+
+.arma-opcao {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 7px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 11px;
+}
+
+.arma-opcao strong {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+}
+
+.arma-opcao.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+}
+
+.arma-opcao.ativa .tenue {
+  color: var(--borda);
+}
+
+.arma-opcao.proibida {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.grade-protecao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+.grade-identidade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+/* ---------- rodape e resumo ---------- */
+
+.rodape-criacao {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.pendencias {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12.5px;
+  color: #e8b6ac;
+}
+
+.resumo-criacao {
+  margin-top: 14px;
+}
+
+.resumo-linhas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 12.5px;
+}
+
+.resumo-linhas span {
+  color: var(--tenue);
+}
+
+@media (max-width: 900px) {
+  .escolha-proficiencia,
+  .previa-derivadas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- modos de preenchimento dos Atributos ---------- */
+
+.modos-atributo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.modos-atributo .tenue {
+  flex: 1;
+  min-width: 220px;
+}
+
+.atributos-livres {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+  padding: 12px 14px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+}
+
+.atributos-livres input {
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+  text-align: center;
+}
+
+.atributos-livres .campo > .tenue {
+  text-align: center;
+  font-size: 11px;
+}
+
+.soma-atributos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  min-width: 150px;
+  padding: 6px 12px;
+  border-left: 3px solid var(--borda-forte);
+}
+
+.soma-atributos strong {
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.soma-atributos.confere {
+  border-left-color: var(--verde);
+}
+
+.soma-atributos.confere strong {
+  color: var(--verde);
+}
+
+.soma-atributos.difere {
+  border-left-color: #a8761c;
+}
+
+.soma-atributos.difere strong {
+  color: #a8761c;
+}
+
+.soma-atributos .tenue {
+  text-align: center;
+  line-height: 1.35;
+}
+
+@media (max-width: 800px) {
+  .atributos-livres {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .soma-atributos {
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 3px solid var(--borda-forte);
+    padding-top: 10px;
+  }
+}
+
+/* ---------- células da prévia, com explicação ao passar o mouse ---------- */
+
+.previa-derivadas > .celula-derivada {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  padding: 6px 4px;
+  border-radius: var(--raio);
+  border: 1px solid transparent;
+  cursor: help;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+/* O sublinhado pontilhado padrão das dicas não cabe sobre o fundo escuro. */
+.previa-derivadas > .celula-derivada.tem-dica {
+  border-bottom: 1px solid transparent;
+}
+
+.previa-derivadas > .celula-derivada:hover {
+  background: rgba(184, 145, 47, 0.18);
+  border-color: var(--ouro);
+  transform: translateY(-2px);
+}
+
+.previa-derivadas > .celula-derivada:hover strong {
+  color: var(--ouro-claro);
+}
+
+.previa-derivadas > .celula-derivada:hover .tenue {
+  color: var(--pergaminho);
+}
+
+/* ---------- wrappers das dicas na etapa de Perícias ---------- */
+
+/* O Envolver embrulha o filho num <span>; aqui ele precisa ocupar a linha
+   inteira para o botão da perícia continuar do tamanho da coluna. */
+.envolve-linha-pericia {
+  display: block;
+  width: 100%;
+}
+
+.envolve-linha-pericia .linha-pericia {
+  cursor: help;
+}
+
+/* O Envolver embrulha cada Característica; o wrapper vira o item flex. */
+.grade-tracos > .tem-dica {
+  display: inline-flex;
+}
+
+.grade-tracos > .tem-dica:hover {
+  border-bottom-color: transparent;
+}
+
+.grade-tracos .traco {
+  cursor: help;
+}
+
+/* O Envolver embrulha o cartão do Chamado; o wrapper vira o item da grade. */
+.grade-cartoes > .cartao-envolto {
+  display: flex;
+}
+
+.grade-cartoes > .cartao-envolto:hover {
+  border-bottom-color: transparent;
+}
+
+.grade-cartoes > .cartao-envolto > .cartao-grande {
+  width: 100%;
+  cursor: help;
+}
+
+/* ---------- dicas nas etapas de Chamado e Experiência Anterior ---------- */
+
+/* Na etapa do Chamado, o wrapper da dica vira o item flex da linha. */
+.linha > .tem-dica {
+  display: inline-flex;
+}
+
+.linha > .tem-dica:hover {
+  border-bottom-color: transparent;
+}
+
+/* Na Experiência Anterior, o nome da perícia é quem abre a dica. */
+.linha-compra > .nome.tem-dica {
+  cursor: help;
+  border-bottom: 1px dotted transparent;
+}
+
+.linha-compra > .nome.tem-dica:hover {
+  border-bottom-color: var(--borda-forte);
+}
+
+/* ---------- cartões de arma com explicação ---------- */
+
+/* O Envolver embrulha o cartão; o wrapper vira o item da grade de armas. */
+.grade-armas > .envolve-arma {
+  display: flex;
+}
+
+.grade-armas > .envolve-arma:hover {
+  border-bottom-color: transparent;
+}
+
+.grade-armas > .envolve-arma > .arma-opcao {
+  width: 100%;
+  cursor: help;
+}
+
+.grade-armas > .envolve-arma > .arma-opcao:disabled {
+  cursor: not-allowed;
+}
+
+/* ---------- cartão do Patrono ---------- */
+
+.cartao-patrono {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda-forte);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+}
+
+.cartao-patrono-topo {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--borda);
+}
+
+.cartao-patrono-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 17px;
+}
+
+.cartao-patrono-topo .tenue {
+  margin-left: auto;
+}
+
+.cartao-patrono-grade {
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.cartao-patrono-grade > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cartao-patrono .tenue {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.patrono-chamados {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.patrono-chamados > span {
+  padding: 2px 10px;
+  border: 1px solid var(--borda);
+  border-radius: 11px;
+  font-size: 12.5px;
+}
+
+.patrono-chamados > span.chamado-casado {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: #1b1611;
+  font-weight: 600;
+}
+
+.patrono-sociedade {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.patrono-linha {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.patrono-linha p {
+  margin: 0;
+  font-family: var(--fonte-texto);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.patrono-aviso {
+  margin: 10px 0 0;
+  padding: 7px 10px;
+  background: rgba(168, 118, 28, 0.14);
+  border-left: 3px solid #a8761c;
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/*
+ * O retrato do Patrono entra à esquerda, com o resto do cartão ao lado. Quando
+ * a imagem não existe o componente não desenha nada, e a grade volta a ocupar a
+ * largura inteira sozinha — por isso o float e não um grid de duas colunas.
+ */
+.cartao-patrono .retrato.lado {
+  float: left;
+  margin: 0 14px 10px 0;
+}
+
+.cartao-patrono::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+/* Na grade de Culturas o cartão vira coluna, com a imagem no topo. */
+.cartao-grande .retrato.topo-do-cartao {
+  margin-top: -11px;
+}

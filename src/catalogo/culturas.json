@@ -1,0 +1,617 @@
+{
+  "_fonte": "O Um Anel 2a ed., Cap. 3 - Aventureiros, p. 31-44",
+  "_nota": "As duas pericias 'sublinhadas' de cada cultura (entre as quais se escolhe uma Favorecida) nao sao recuperaveis do texto do PDF, pois o livro as marca por sublinhado. O app permite marcar qualquer pericia como Favorecida.",
+  "culturas": [
+    {
+      "id": "anoes",
+      "nome": "Anões do Povo de Durin",
+      "padraoVida": "prospero",
+      "bencao": {
+        "nome": "Formidável",
+        "texto": "Você reduz pela metade o nível de Carga de qualquer armadura que estiver usando (arredondando para cima), incluindo elmos (mas não escudos)."
+      },
+      "tracoCultural": {
+        "nome": "Naugrim",
+        "texto": "Aventureiros anões não podem usar os seguintes equipamentos de guerra: arco grande, lança longa e escudo grande.",
+        "equipamentoProibido": [
+          "arco-grande",
+          "lanca-longa",
+          "escudo-grande"
+        ]
+      },
+      "derivadas": {
+        "resistencia": 22,
+        "esperanca": 8,
+        "bloqueio": 10
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 7,
+          "coracao": 2,
+          "astucia": 5
+        },
+        {
+          "resultado": 2,
+          "forca": 7,
+          "coracao": 3,
+          "astucia": 4
+        },
+        {
+          "resultado": 3,
+          "forca": 6,
+          "coracao": 3,
+          "astucia": 5
+        },
+        {
+          "resultado": 4,
+          "forca": 6,
+          "coracao": 4,
+          "astucia": 4
+        },
+        {
+          "resultado": 5,
+          "forca": 5,
+          "coracao": 4,
+          "astucia": 5
+        },
+        {
+          "resultado": 6,
+          "forca": 6,
+          "coracao": 2,
+          "astucia": 6
+        }
+      ],
+      "pericias": {
+        "fascinio": 2,
+        "inducao": 0,
+        "persuasao": 0,
+        "atletismo": 1,
+        "viagem": 3,
+        "furtividade": 0,
+        "vigilancia": 0,
+        "discernimento": 0,
+        "busca": 3,
+        "cacada": 0,
+        "cura": 0,
+        "exploracao": 2,
+        "musica": 1,
+        "cortesia": 1,
+        "enigma": 2,
+        "oficio": 2,
+        "batalha": 1,
+        "historia": 1
+      },
+      "proficiencias": {
+        "escolha": [
+          "machados",
+          "espadas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Astuto",
+        "Cauteloso",
+        "Feroz",
+        "Nobre",
+        "Orgulhoso",
+        "Severo",
+        "Sigiloso",
+        "Teimoso"
+      ],
+      "idioma": "Khuzdul (secreto) e a Língua Comum",
+      "idade": {
+        "texto": "Saem para a estrada aos cinquenta e raramente se aposentam antes dos noventa.",
+        "minima": 50,
+        "maxima": 90
+      }
+    },
+    {
+      "id": "bardeses",
+      "nome": "Bardeses",
+      "padraoVida": "prospero",
+      "bencao": {
+        "nome": "Coração Forte",
+        "texto": "Suas jogadas de VALOR são Favorecidas."
+      },
+      "derivadas": {
+        "resistencia": 20,
+        "esperanca": 8,
+        "bloqueio": 12
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 5,
+          "coracao": 7,
+          "astucia": 2
+        },
+        {
+          "resultado": 2,
+          "forca": 4,
+          "coracao": 7,
+          "astucia": 3
+        },
+        {
+          "resultado": 3,
+          "forca": 5,
+          "coracao": 6,
+          "astucia": 3
+        },
+        {
+          "resultado": 4,
+          "forca": 4,
+          "coracao": 6,
+          "astucia": 4
+        },
+        {
+          "resultado": 5,
+          "forca": 5,
+          "coracao": 5,
+          "astucia": 4
+        },
+        {
+          "resultado": 6,
+          "forca": 6,
+          "coracao": 6,
+          "astucia": 2
+        }
+      ],
+      "pericias": {
+        "fascinio": 1,
+        "inducao": 2,
+        "persuasao": 3,
+        "atletismo": 1,
+        "viagem": 1,
+        "furtividade": 0,
+        "vigilancia": 0,
+        "discernimento": 2,
+        "busca": 1,
+        "cacada": 2,
+        "cura": 0,
+        "exploracao": 1,
+        "musica": 1,
+        "cortesia": 2,
+        "enigma": 0,
+        "oficio": 1,
+        "batalha": 2,
+        "historia": 1
+      },
+      "proficiencias": {
+        "escolha": [
+          "arcos",
+          "espadas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Alto",
+        "Ansioso",
+        "Belo",
+        "Bravo",
+        "Feroz",
+        "Generoso",
+        "Orgulhoso",
+        "Teimoso"
+      ],
+      "idioma": "Valeanto e a Língua Comum",
+      "idade": {
+        "texto": "Raramente se aventuram antes dos 18, e voltam para casa perto dos quarenta.",
+        "minima": 18,
+        "maxima": 40
+      }
+    },
+    {
+      "id": "elfos",
+      "nome": "Elfos de Lindon",
+      "padraoVida": "frugal",
+      "bencao": {
+        "nome": "Perícia Élfica",
+        "texto": "Se não estiver Arrasado, pode gastar 1 ponto de Esperança para conseguir um Sucesso Mágico em um teste de perícia."
+      },
+      "tracoCultural": {
+        "nome": "A Longa Derrota",
+        "texto": "Ao remover a Sombra acumulada durante a Fase de Sociedade, você só pode remover no máximo 1 ponto."
+      },
+      "derivadas": {
+        "resistencia": 20,
+        "esperanca": 8,
+        "bloqueio": 12
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 5,
+          "coracao": 2,
+          "astucia": 7
+        },
+        {
+          "resultado": 2,
+          "forca": 4,
+          "coracao": 3,
+          "astucia": 7
+        },
+        {
+          "resultado": 3,
+          "forca": 5,
+          "coracao": 3,
+          "astucia": 6
+        },
+        {
+          "resultado": 4,
+          "forca": 4,
+          "coracao": 4,
+          "astucia": 6
+        },
+        {
+          "resultado": 5,
+          "forca": 5,
+          "coracao": 4,
+          "astucia": 5
+        },
+        {
+          "resultado": 6,
+          "forca": 6,
+          "coracao": 2,
+          "astucia": 6
+        }
+      ],
+      "pericias": {
+        "fascinio": 2,
+        "inducao": 1,
+        "persuasao": 0,
+        "atletismo": 2,
+        "viagem": 0,
+        "furtividade": 3,
+        "vigilancia": 2,
+        "discernimento": 0,
+        "busca": 0,
+        "cacada": 0,
+        "cura": 1,
+        "exploracao": 0,
+        "musica": 2,
+        "cortesia": 0,
+        "enigma": 0,
+        "oficio": 2,
+        "batalha": 0,
+        "historia": 3
+      },
+      "proficiencias": {
+        "escolha": [
+          "arcos",
+          "lancas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Ágil",
+        "Alegre",
+        "Belo",
+        "Cauteloso",
+        "Nobre",
+        "Olhar Aguçado",
+        "Paciente",
+        "Sutil"
+      ],
+      "idioma": "Sindarin e a Língua Comum",
+      "idade": {
+        "texto": "Podem partir depois da idade adulta, por volta de um século. Acima de 300 anos são raros.",
+        "minima": 100,
+        "maxima": 300
+      }
+    },
+    {
+      "id": "hobbits",
+      "nome": "Hobbits do Condado",
+      "padraoVida": "comum",
+      "bencao": {
+        "nome": "Bom-Senso Hobbit",
+        "texto": "Seus testes de SABEDORIA são Favorecidos, e você ganha (1d) em todos os Testes de Sombra feitos para resistir aos efeitos de Ganância."
+      },
+      "tracoCultural": {
+        "nome": "Pequeninos",
+        "texto": "Hobbits só podem usar: adaga, arco, cassetete, espada curta, lança curta, lança, machado e tacape. Além disso, não podem usar um escudo grande.",
+        "equipamentoPermitido": [
+          "adaga",
+          "arco",
+          "cassetete",
+          "espada-curta",
+          "lanca-curta",
+          "lanca",
+          "machado",
+          "tacape"
+        ],
+        "equipamentoProibido": [
+          "escudo-grande"
+        ]
+      },
+      "derivadas": {
+        "resistencia": 18,
+        "esperanca": 10,
+        "bloqueio": 12
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 3,
+          "coracao": 6,
+          "astucia": 5
+        },
+        {
+          "resultado": 2,
+          "forca": 3,
+          "coracao": 7,
+          "astucia": 4
+        },
+        {
+          "resultado": 3,
+          "forca": 2,
+          "coracao": 7,
+          "astucia": 5
+        },
+        {
+          "resultado": 4,
+          "forca": 4,
+          "coracao": 6,
+          "astucia": 4
+        },
+        {
+          "resultado": 5,
+          "forca": 4,
+          "coracao": 5,
+          "astucia": 5
+        },
+        {
+          "resultado": 6,
+          "forca": 2,
+          "coracao": 6,
+          "astucia": 6
+        }
+      ],
+      "pericias": {
+        "fascinio": 0,
+        "inducao": 0,
+        "persuasao": 2,
+        "atletismo": 0,
+        "viagem": 0,
+        "furtividade": 3,
+        "vigilancia": 2,
+        "discernimento": 2,
+        "busca": 0,
+        "cacada": 0,
+        "cura": 1,
+        "exploracao": 0,
+        "musica": 2,
+        "cortesia": 2,
+        "enigma": 3,
+        "oficio": 1,
+        "batalha": 0,
+        "historia": 0
+      },
+      "proficiencias": {
+        "escolha": [
+          "arcos",
+          "espadas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Alegre",
+        "Ansioso",
+        "Eloquente",
+        "Fiel",
+        "Honrado",
+        "Inquisitivo",
+        "Olhar Aguçado",
+        "Rústico"
+      ],
+      "idioma": "A Língua Comum (dialeto do Condado)",
+      "idade": {
+        "texto": "Costumam esperar a maioridade aos 33. Um imprudente pode partir ainda na vintescência.",
+        "minima": 20,
+        "maxima": 60
+      }
+    },
+    {
+      "id": "bree",
+      "nome": "Homens de Bri",
+      "padraoVida": "comum",
+      "bencao": {
+        "nome": "Sangue de Bri",
+        "texto": "Cada homem de Bri na Companhia aumenta o Nível da Sociedade em 1 ponto."
+      },
+      "derivadas": {
+        "resistencia": 20,
+        "esperanca": 10,
+        "bloqueio": 10
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 2,
+          "coracao": 5,
+          "astucia": 7
+        },
+        {
+          "resultado": 2,
+          "forca": 3,
+          "coracao": 4,
+          "astucia": 7
+        },
+        {
+          "resultado": 3,
+          "forca": 3,
+          "coracao": 5,
+          "astucia": 6
+        },
+        {
+          "resultado": 4,
+          "forca": 4,
+          "coracao": 4,
+          "astucia": 6
+        },
+        {
+          "resultado": 5,
+          "forca": 4,
+          "coracao": 5,
+          "astucia": 5
+        },
+        {
+          "resultado": 6,
+          "forca": 2,
+          "coracao": 6,
+          "astucia": 6
+        }
+      ],
+      "pericias": {
+        "fascinio": 0,
+        "inducao": 2,
+        "persuasao": 2,
+        "atletismo": 1,
+        "viagem": 1,
+        "furtividade": 1,
+        "vigilancia": 1,
+        "discernimento": 2,
+        "busca": 1,
+        "cacada": 1,
+        "cura": 0,
+        "exploracao": 1,
+        "musica": 1,
+        "cortesia": 3,
+        "enigma": 2,
+        "oficio": 2,
+        "batalha": 0,
+        "historia": 0
+      },
+      "proficiencias": {
+        "escolha": [
+          "machados",
+          "lancas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Astuto",
+        "Inquisitivo",
+        "Eloquente",
+        "Fiel",
+        "Generoso",
+        "Paciente",
+        "Rústico",
+        "Sincero"
+      ],
+      "idioma": "A Língua Comum",
+      "idade": {
+        "texto": "Saem enquanto o vigor da juventude os acompanha, e voltam antes do quadragésimo ano.",
+        "minima": 18,
+        "maxima": 40
+      }
+    },
+    {
+      "id": "patrulheiros",
+      "nome": "Patrulheiros do Norte",
+      "padraoVida": "frugal",
+      "bencao": {
+        "nome": "Reis dos Homens",
+        "texto": "Adicione 1 ponto a um Atributo de sua escolha.",
+        "bonusAtributoLivre": 1
+      },
+      "tracoCultural": {
+        "nome": "Fidelidade dos Dúnedain",
+        "texto": "Durante a Fase de Sociedade, você recupera no máximo um número de pontos de Esperança igual a metade da sua pontuação de CORAÇÃO (arredondando para cima)."
+      },
+      "derivadas": {
+        "resistencia": 20,
+        "esperanca": 6,
+        "bloqueio": 14
+      },
+      "atributos": [
+        {
+          "resultado": 1,
+          "forca": 7,
+          "coracao": 5,
+          "astucia": 2
+        },
+        {
+          "resultado": 2,
+          "forca": 7,
+          "coracao": 4,
+          "astucia": 3
+        },
+        {
+          "resultado": 3,
+          "forca": 6,
+          "coracao": 5,
+          "astucia": 3
+        },
+        {
+          "resultado": 4,
+          "forca": 6,
+          "coracao": 4,
+          "astucia": 4
+        },
+        {
+          "resultado": 5,
+          "forca": 5,
+          "coracao": 5,
+          "astucia": 4
+        },
+        {
+          "resultado": 6,
+          "forca": 6,
+          "coracao": 6,
+          "astucia": 2
+        }
+      ],
+      "pericias": {
+        "fascinio": 1,
+        "inducao": 0,
+        "persuasao": 0,
+        "atletismo": 2,
+        "viagem": 2,
+        "furtividade": 2,
+        "vigilancia": 2,
+        "discernimento": 0,
+        "busca": 1,
+        "cacada": 2,
+        "cura": 2,
+        "exploracao": 2,
+        "musica": 0,
+        "cortesia": 0,
+        "enigma": 0,
+        "oficio": 0,
+        "batalha": 2,
+        "historia": 2
+      },
+      "proficiencias": {
+        "escolha": [
+          "lancas",
+          "espadas"
+        ],
+        "nivel": 2,
+        "livres": 1
+      },
+      "caracteristicas": [
+        "Ágil",
+        "Alto",
+        "Bravo",
+        "Honrado",
+        "Severo",
+        "Sigiloso",
+        "Sincero",
+        "Sutil"
+      ],
+      "idioma": "Sindarin e a Língua Comum",
+      "idade": {
+        "texto": "Saem para os Ermos por volta dos vinte, às vezes antes, e param de viajar longe aos cinquenta.",
+        "minima": 18,
+        "maxima": 50
+      }
+    }
+  ]
+}

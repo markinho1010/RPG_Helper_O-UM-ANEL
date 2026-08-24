@@ -1,0 +1,82 @@
+.guia-aba {
+  background: rgba(239, 228, 207, 0.08);
+  border: 1px solid var(--borda-forte);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.guia-aba-topo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  color: var(--pergaminho);
+  text-align: left;
+}
+
+.guia-aba-topo:hover {
+  background: rgba(239, 228, 207, 0.07);
+}
+
+.guia-aba-topo strong {
+  flex: 1;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+
+.guia-aba-marca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 17px;
+  border: 1px solid var(--ouro);
+  border-radius: 50%;
+  color: var(--ouro-claro);
+  font-size: 11px;
+  font-weight: 700;
+  flex: none;
+}
+
+.guia-aba-seta {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--borda);
+}
+
+.guia-aba-corpo {
+  padding: 0 14px 12px 38px;
+  color: var(--pergaminho);
+}
+
+.guia-aba-corpo ol {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.guia-aba-corpo ol li::marker {
+  color: var(--borda);
+}
+
+.guia-aba-lembrete {
+  margin: 9px 0 0;
+  padding: 7px 10px;
+  background: rgba(184, 145, 47, 0.14);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #e4d3a8;
+}
+
+.guia-aba.recolhido {
+  border-left-color: var(--borda-forte);
+}

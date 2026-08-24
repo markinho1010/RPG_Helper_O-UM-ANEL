@@ -1,0 +1,198 @@
+{
+  "_fonte": "O Um Anel 2a ed. — Chamados (p. 44-46), Patronos (p. 52), Padroes de Vida (p. 72-73)",
+  "_nota": "Cada Chamado ja traz o Caminho da Sombra a que leva; o app preenche o campo sozinho ao escolher o Chamado, mas o jogador pode trocar.",
+  "chamados": [
+    {
+      "id": "cacador-de-tesouros",
+      "nome": "Caçador de Tesouros",
+      "descricao": "Tesouros de ouro e joias roubadas, guardados por feras corrompidas, chamam a todos que se atrevem a encontrá-los. Você procura recuperar o que está perdido, mesmo quando isso significa enfrentar perigos indescritíveis.",
+      "periciasFavorecidas": ["exploracao", "busca", "furtividade"],
+      "caracteristica": {
+        "nome": "Ladroagem",
+        "texto": "A punga, o arrombamento de fechaduras e, em geral, qualquer maneira discutível de se apossar dos bens de outras pessoas ou acessar áreas protegidas."
+      },
+      "caminhoSombra": "doenca-do-dragao"
+    },
+    {
+      "id": "campeao",
+      "nome": "Campeão",
+      "descricao": "Você considera que há apenas uma maneira de se opor ao retorno da Sombra: conquistá-la pela força das armas. É reconhecido como um guerreiro entre o seu povo, seguindo sempre em frente para a batalha.",
+      "periciasFavorecidas": ["atletismo", "fascinio", "cacada"],
+      "caracteristica": {
+        "nome": "Conhecimento sobre Inimigos",
+        "texto": "Escolha o tipo de inimigo: Homens Malignos, Orcs, Aranhas, Trolls, Wargs ou Mortos-Vivos. Dá conhecimento das particularidades, hábitos, pontos fortes e fracos desse inimigo."
+      },
+      "caminhoSombra": "maldicao-da-vinganca"
+    },
+    {
+      "id": "capitao",
+      "nome": "Capitão",
+      "descricao": "Você colocou seu julgamento a serviço dos outros, para guiá-los nesta hora sombria. Mas não quer que o sigam por medo ou obediência — quer que o sigam porque confiam em você.",
+      "periciasFavorecidas": ["batalha", "inducao", "persuasao"],
+      "caracteristica": {
+        "nome": "Liderança",
+        "texto": "Você possui a capacidade de direcionar os outros para a ação. Quando sob pressão, outras pessoas naturalmente se voltam para você para orientação."
+      },
+      "caminhoSombra": "tentacao-do-poder"
+    },
+    {
+      "id": "erudito",
+      "nome": "Erudito",
+      "descricao": "Para você, o conhecimento faz do mundo selvagem um lugar menos ameaçador. O amor pela aprendizagem guia todos os seus passos e ilumina o caminho para você e para aqueles que ouvem seus conselhos.",
+      "periciasFavorecidas": ["oficio", "historia", "enigma"],
+      "caracteristica": {
+        "nome": "Rimas de História",
+        "texto": "Versos curtos criados por muitas Culturas para lembrar fatos significativos da história antiga. Eruditos creditam grande parte de seu conhecimento antigo a tais rimas."
+      },
+      "caminhoSombra": "tentacao-dos-segredos"
+    },
+    {
+      "id": "guardiao",
+      "nome": "Guardião",
+      "descricao": "Você jurou defender todos os que não podem defender a si mesmos. Suas escolhas muitas vezes o forçam a abandonar áreas civilizadas, o que fez de você um estranho aos olhos do povo comum.",
+      "periciasFavorecidas": ["vigilancia", "cura", "discernimento"],
+      "caracteristica": {
+        "nome": "História da Sombra",
+        "texto": "Você reconheceu que há um fio oculto unificando a maior parte do que é malicioso, sombrio e terrível na Terra Média — e que esse fio está engrossando ano após ano."
+      },
+      "caminhoSombra": "caminho-do-desespero"
+    },
+    {
+      "id": "mensageiro",
+      "nome": "Mensageiro",
+      "descricao": "Muitos quilômetros e séculos de isolamento separam os Povos Livres, e o estranhamento gera desconfiança. Você decidiu que é seu dever viajar para terras distantes, trazendo notícias e alertando sobre o perigo que se aproxima.",
+      "periciasFavorecidas": ["cortesia", "musica", "viagem"],
+      "caracteristica": {
+        "nome": "História dos Povos",
+        "texto": "Conhecimento dos costumes, crenças e histórias tradicionais das comunidades que compõem os Povos Livres — útil ao lidar com estranhos."
+      },
+      "caminhoSombra": "loucura-da-vagancia"
+    }
+  ],
+  "caminhosSombra": [
+    {
+      "id": "doenca-do-dragao",
+      "nome": "Doença do Dragão",
+      "chamado": "cacador-de-tesouros",
+      "texto": "Quem sai à estrada em busca de riquezas perdidas corre o risco de pegar a doença milenar capaz de transformar uma pilha de ouro encantado em cinzas amargas. Conforme a Sombra aperta seu coração, o mundo ao seu redor encolhe, assim como suas posses."
+    },
+    {
+      "id": "maldicao-da-vinganca",
+      "nome": "Maldição da Vingança",
+      "chamado": "campeao",
+      "texto": "Quem vive pela espada é sempre tentado a sacá-la quando sua vontade é frustrada ou quando considera que sua honra foi impugnada. À medida que a corrupção se espalha, o comportamento piora, levando a reações mais violentas e extremas."
+    },
+    {
+      "id": "tentacao-do-poder",
+      "nome": "Tentação do Poder",
+      "chamado": "capitao",
+      "texto": "Quem recebe uma posição de autoridade pode acabar confundindo seu próprio engrandecimento com o bem maior das pessoas a quem deveria orientar. O poder é a tentação por excelência, e dá à Sombra uma via fácil para os corações que o desejam."
+    },
+    {
+      "id": "tentacao-dos-segredos",
+      "nome": "Tentação dos Segredos",
+      "chamado": "erudito",
+      "texto": "A curiosidade é uma virtude, mas o conhecimento pode ser posto em uso malicioso, e os letrados podem desprezar os outros como tolos ignorantes. Segredos são perigosos, pois o próprio desejo de descobri-los pode corromper o coração."
+    },
+    {
+      "id": "caminho-do-desespero",
+      "nome": "Caminho do Desespero",
+      "chamado": "guardiao",
+      "texto": "A perda de autoconfiança é muitas vezes a via que a Sombra escolhe para alcançar o coração de quem se opõe a ela. Todos os dias eles se perguntam: será que a minha força será suficiente, ou vou arrastar os inocentes comigo na derrota?"
+    },
+    {
+      "id": "loucura-da-vagancia",
+      "nome": "Loucura da Vagância",
+      "chamado": "mensageiro",
+      "texto": "Viajar para longe pode ser o dever escolhido por um mensageiro, mas ele corre o risco de nunca encontrar um lugar pelo qual lutar. A estrada sempre segue, é verdade, mas para onde então?"
+    }
+  ],
+  "padroesVida": [
+    {
+      "id": "pobre",
+      "nome": "Pobre",
+      "tesouroInicial": null,
+      "descricao": "Gente empobrecida por uma má colheita, um inverno rigoroso, doença ou guerra. Lutam todos os dias para sobreviver e não têm tempo nem recursos para procurar algo além do necessário, muito menos se equipar para a aventura."
+    },
+    {
+      "id": "frugal",
+      "nome": "Frugal",
+      "tesouroInicial": 0,
+      "descricao": "Vivem do que suas terras produzem e usam roupas simples. Heróis Frugais raramente podem pagar por qualquer coisa e preferem encontrar ou fazer o que precisam."
+    },
+    {
+      "id": "comum",
+      "nome": "Comum",
+      "tesouroInicial": 30,
+      "descricao": "A pobreza é rara, assim como a riqueza excessiva. Dá para cuidar de si, pagar acomodações e refeições simples — sempre atento ao custo de qualquer luxo, muitas vezes pechinchando."
+    },
+    {
+      "id": "prospero",
+      "nome": "Próspero",
+      "tesouroInicial": 90,
+      "descricao": "Quase toda família tem casa própria, e os importantes têm um ou dois atendentes. O herói paga sua parte das despesas da jornada e até a de outro membro da Companhia, se preciso."
+    },
+    {
+      "id": "rico",
+      "nome": "Rico",
+      "tesouroInicial": 180,
+      "descricao": "Vivem em meio a muitos luxos, colhendo os frutos de um comércio próspero ou de um extenso tesouro. Os aventureiros ricos se saem melhor que os Prósperos, mas boa parte da fortuna está em terras e bens que não se carregam."
+    },
+    {
+      "id": "muito-rico",
+      "nome": "Muito Rico",
+      "tesouroInicial": 300,
+      "descricao": "Nenhuma cultura da Terra Média goza desse nível. Para chegar lá é preciso passar anos se aventurando e derrotar as criaturas que guardam o ouro. Quem sobrevive pode pagar por qualquer coisa que lhe interesse."
+    }
+  ],
+  "patronos": [
+    {
+      "id": "balin",
+      "nome": "Balin, filho de Fundin",
+      "chamadosFavorecidos": ["capitao", "campeao"],
+      "pontosSociedade": 1,
+      "vantagem": "Gaste Sociedade para fazer uma jogada de combate Favorecida.",
+      "objetivo": "Recuperar fortalezas perdidas, eliminar tenentes inimigos."
+    },
+    {
+      "id": "bilbo",
+      "nome": "Bilbo Bolseiro",
+      "chamadosFavorecidos": ["cacador-de-tesouros", "erudito"],
+      "pontosSociedade": 2,
+      "vantagem": "Aumente a Sociedade em +1 ao escolher o compromisso Encontrar o Patrono ao visitar Bilbo.",
+      "objetivo": "Recuperar histórias e coisas perdidas."
+    },
+    {
+      "id": "cirdan",
+      "nome": "Círdan, o Marinheiro",
+      "chamadosFavorecidos": ["mensageiro", "erudito"],
+      "pontosSociedade": 1,
+      "vantagem": "Gaste Sociedade para jogar novamente todos os dados em uma jogada. Escolha o compromisso Encontrar o Patrono para receber um boato.",
+      "objetivo": "Reacender a esperança, preservar a sabedoria das Eras."
+    },
+    {
+      "id": "gandalf",
+      "nome": "Gandalf, o Cinzento",
+      "chamadosFavorecidos": ["mensageiro", "capitao"],
+      "pontosSociedade": 2,
+      "vantagem": "Gaste Sociedade para fazer um Teste de Sombra Favorecido.",
+      "objetivo": "Avisar os Povos Livres, inspirá-los à ação."
+    },
+    {
+      "id": "gilraen",
+      "nome": "Gilraen, filha de Dírhael",
+      "chamadosFavorecidos": ["campeao", "guardiao"],
+      "pontosSociedade": 0,
+      "vantagem": "Resolva Eventos de Viagem dentro do antigo reino de Arnor como se estivesse em uma Terra de Fronteira. Escolha o compromisso Encontrar o Patrono para receber um boato.",
+      "objetivo": "Lutar contra o inimigo, defender os fracos."
+    },
+    {
+      "id": "tom-bombadil",
+      "nome": "Tom Bombadil e Senhora Fruta d\u0027Ouro",
+      "chamadosFavorecidos": ["guardiao", "cacador-de-tesouros"],
+      "pontosSociedade": 2,
+      "vantagem": "Gaste toda a sua Sociedade para pedir a intervenção de Tom ou Fruta d\u0027Ouro em qualquer lugar da terra de Tom.",
+      "objetivo": "Proteger a terra, encontrar e preservar o que foi enterrado."
+    }
+  ]
+}

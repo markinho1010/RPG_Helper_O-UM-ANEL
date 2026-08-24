@@ -1,0 +1,310 @@
+{
+  "_fonte": "O Um Anel 2a ed. — tabelas de Armas, Armadura e Escudos (p. 48 e 100), Golpes Perfurantes (p. 99), Danos Especiais (p. 98), Ataques de Briga (p. 67)",
+  "_nota": "PROTECAO e a quantidade de Dados de Sucesso jogados no teste de PROTECAO contra um Golpe Perfurante. O Numero Alvo desse teste e o valor de Ferimento da arma do atacante.",
+  "armaduras": [
+    {
+      "id": "camisa-de-couro",
+      "nome": "Camisa de Couro",
+      "protecao": 1,
+      "carga": 3,
+      "tipo": "Armadura de couro",
+      "padraoVidaMinimo": null,
+      "descricao": "Camadas de pele de animal curada e endurecida, costuradas juntas. Leve e confortável, ideal para caçar ou viajar."
+    },
+    {
+      "id": "colete-de-couro",
+      "nome": "Colete de Couro",
+      "protecao": 2,
+      "carga": 6,
+      "tipo": "Armadura de couro",
+      "padraoVidaMinimo": null,
+      "descricao": "Um colete justo de couro endurecido, com mangas compridas e extensões que protegem os quadris."
+    },
+    {
+      "id": "camisa-de-malha",
+      "nome": "Camisa de Malha",
+      "protecao": 3,
+      "carga": 9,
+      "tipo": "Armadura de malha",
+      "padraoVidaMinimo": "comum",
+      "descricao": "Traje de elos de metal interligados que protege as costas, o peito e o abdômen do usuário."
+    },
+    {
+      "id": "cota-de-malha",
+      "nome": "Cota de Malha",
+      "protecao": 4,
+      "carga": 12,
+      "tipo": "Armadura de malha",
+      "padraoVidaMinimo": "prospero",
+      "descricao": "Uma camisa de malha com mangas compridas. A armadura mais eficaz da Terra Média no final da Terceira Era."
+    }
+  ],
+  "elmo": {
+    "id": "elmo",
+    "nome": "Elmo",
+    "protecao": 1,
+    "carga": 4,
+    "tipo": "Equipamento de Cabeça",
+    "descricao": "Geralmente de couro ou ferro, às vezes de metais mais preciosos. Pode ser removido em combate para baixar a Carga."
+  },
+  "escudos": [
+    {
+      "id": "broquel",
+      "nome": "Broquel",
+      "bloqueio": 1,
+      "carga": 2,
+      "padraoVidaMinimo": null,
+      "descricao": "Circular e feito de madeira reforçada por uma saliência de metal protuberante. Menor e mais leve que um escudo comum."
+    },
+    {
+      "id": "escudo",
+      "nome": "Escudo",
+      "bloqueio": 2,
+      "carga": 4,
+      "padraoVidaMinimo": "comum",
+      "descricao": "Redondo ou oval, de várias camadas de madeira com uma saliência de ferro central. Boa proteção contra flechas e muito eficaz corpo a corpo."
+    },
+    {
+      "id": "escudo-grande",
+      "nome": "Escudo Grande",
+      "bloqueio": 3,
+      "carga": 6,
+      "padraoVidaMinimo": "prospero",
+      "descricao": "Em forma de pipa, redondo ou de barril. Carregado pelos mais resistentes dos guerreiros, mas pesado e desajeitado."
+    }
+  ],
+  "armas": [
+    {
+      "id": "desarmado",
+      "nome": "Desarmado",
+      "dano": 1,
+      "ferimento": null,
+      "ferimentoDuasMaos": null,
+      "carga": 0,
+      "proficiencia": "briga",
+      "maos": "1",
+      "distancia": false,
+      "notas": "Inclui atirar pedras. Não pode causar um Golpe Perfurante."
+    },
+    {
+      "id": "adaga",
+      "nome": "Adaga",
+      "dano": 2,
+      "ferimento": 14,
+      "ferimentoDuasMaos": null,
+      "carga": 0,
+      "proficiencia": "briga",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "cassetete",
+      "nome": "Cassetete",
+      "dano": 3,
+      "ferimento": 12,
+      "ferimentoDuasMaos": null,
+      "carga": 0,
+      "proficiencia": "briga",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "tacape",
+      "nome": "Tacape",
+      "dano": 4,
+      "ferimento": 14,
+      "ferimentoDuasMaos": null,
+      "carga": 1,
+      "proficiencia": "briga",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "espada-curta",
+      "nome": "Espada Curta",
+      "dano": 3,
+      "ferimento": 16,
+      "ferimentoDuasMaos": null,
+      "carga": 1,
+      "proficiencia": "espadas",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "espada",
+      "nome": "Espada",
+      "dano": 4,
+      "ferimento": 16,
+      "ferimentoDuasMaos": null,
+      "carga": 2,
+      "proficiencia": "espadas",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "espada-longa",
+      "nome": "Espada Longa",
+      "dano": 5,
+      "ferimento": 16,
+      "ferimentoDuasMaos": 18,
+      "carga": 3,
+      "proficiencia": "espadas",
+      "maos": "1-2",
+      "distancia": false,
+      "notas": "Pode ser usada com 1 ou 2 mãos."
+    },
+    {
+      "id": "lanca-curta",
+      "nome": "Lança Curta",
+      "dano": 3,
+      "ferimento": 14,
+      "ferimentoDuasMaos": null,
+      "carga": 2,
+      "proficiencia": "lancas",
+      "maos": "1",
+      "distancia": false,
+      "notas": "Pode ser arremessada."
+    },
+    {
+      "id": "lanca",
+      "nome": "Lança",
+      "dano": 4,
+      "ferimento": 14,
+      "ferimentoDuasMaos": 16,
+      "carga": 3,
+      "proficiencia": "lancas",
+      "maos": "1-2",
+      "distancia": false,
+      "notas": "Pode ser usada com 1 ou 2 mãos. Pode ser arremessada."
+    },
+    {
+      "id": "lanca-longa",
+      "nome": "Lança Longa",
+      "dano": 5,
+      "ferimento": 16,
+      "ferimentoDuasMaos": null,
+      "carga": 4,
+      "proficiencia": "lancas",
+      "maos": "2",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "machado",
+      "nome": "Machado",
+      "dano": 5,
+      "ferimento": 18,
+      "ferimentoDuasMaos": null,
+      "carga": 2,
+      "proficiencia": "machados",
+      "maos": "1",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "machado-de-haste-longa",
+      "nome": "Machado de Haste Longa",
+      "dano": 6,
+      "ferimento": 18,
+      "ferimentoDuasMaos": 20,
+      "carga": 3,
+      "proficiencia": "machados",
+      "maos": "1-2",
+      "distancia": false,
+      "notas": "Pode ser usado com 1 ou 2 mãos."
+    },
+    {
+      "id": "machado-grande",
+      "nome": "Machado Grande",
+      "dano": 7,
+      "ferimento": 20,
+      "ferimentoDuasMaos": null,
+      "carga": 4,
+      "proficiencia": "machados",
+      "maos": "2",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "picareta",
+      "nome": "Picareta",
+      "dano": 7,
+      "ferimento": 18,
+      "ferimentoDuasMaos": null,
+      "carga": 3,
+      "proficiencia": "machados",
+      "maos": "2",
+      "distancia": false,
+      "notas": ""
+    },
+    {
+      "id": "arco",
+      "nome": "Arco",
+      "dano": 3,
+      "ferimento": 14,
+      "ferimentoDuasMaos": null,
+      "carga": 2,
+      "proficiencia": "arcos",
+      "maos": "1",
+      "distancia": true,
+      "notas": "Arma à distância."
+    },
+    {
+      "id": "arco-grande",
+      "nome": "Arco Grande",
+      "dano": 4,
+      "ferimento": 16,
+      "ferimentoDuasMaos": null,
+      "carga": 4,
+      "proficiencia": "arcos",
+      "maos": "1",
+      "distancia": true,
+      "notas": "Arma à distância."
+    }
+  ],
+  "briga": {
+    "nome": "Ataques de Briga",
+    "texto": "Heróis desarmados, ou usando uma adaga, um cassetete, um tacape ou uma arma improvisada, jogam um número de dados igual à sua maior Proficiência de Combate, mas perdem (1d).",
+    "pagina": 67
+  },
+  "danosEspeciais": [
+    {
+      "nome": "Golpe Pesado",
+      "armas": "qualquer arma",
+      "texto": "Inflige uma perda adicional de Resistência igual ao seu valor de FORÇA. Some +1 se estiver usando uma arma de duas mãos.",
+      "porProficiencia": null
+    },
+    {
+      "nome": "Defender",
+      "armas": "qualquer arma de combate corpo a corpo",
+      "texto": "Modifica seu valor de Bloqueio na rodada.",
+      "porProficiencia": {
+        "machados": 1,
+        "briga": 1,
+        "espadas": 2,
+        "lancas": 3
+      }
+    },
+    {
+      "nome": "Perfurar",
+      "armas": "arcos, lanças e espadas",
+      "texto": "Modifica o resultado numérico do Dado de Façanha do ataque, possivelmente causando um Golpe Perfurante. A runa e o Olho não são afetados.",
+      "porProficiencia": {
+        "espadas": 1,
+        "arcos": 2,
+        "lancas": 3
+      }
+    },
+    {
+      "nome": "Pancada de Escudo",
+      "armas": "escudo",
+      "texto": "Se sua FORÇA for maior que o Nível de Atributo do alvo, empurra o adversário para trás: ele perde (1d) no resto da rodada.",
+      "porProficiencia": null
+    }
+  ]
+}

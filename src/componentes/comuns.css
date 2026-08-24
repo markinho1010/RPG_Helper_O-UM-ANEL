@@ -1,0 +1,313 @@
+/* ---------- trilhas ---------- */
+
+.trilha {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: 'topo botoes' 'barra botoes';
+  gap: 3px 8px;
+  align-items: center;
+}
+
+.trilha-topo {
+  grid-area: topo;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.trilha-rotulo {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+  font-weight: 600;
+}
+
+.trilha-numero {
+  margin-left: auto;
+  font-family: var(--fonte-titulo);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.trilha-max {
+  font-size: 12px;
+  color: var(--tenue);
+}
+
+.trilha-barra {
+  grid-area: barra;
+  height: 7px;
+  background: rgba(0, 0, 0, 0.14);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.trilha-preenchimento {
+  height: 100%;
+  transition: width 0.18s ease;
+}
+
+.trilha-botoes {
+  grid-area: botoes;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.trilha-botoes .botao {
+  padding: 0 7px;
+  line-height: 17px;
+}
+
+/* ---------- marcadores de condicao ---------- */
+
+.marcador {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  border: 1px solid var(--borda);
+  color: var(--tenue);
+  background: rgba(0, 0, 0, 0.04);
+  opacity: 0.45;
+}
+
+.marcador.aceso {
+  opacity: 1;
+  color: #fff;
+}
+
+.marcador.aviso.aceso {
+  background: #a8761c;
+  border-color: #7d5713;
+}
+
+.marcador.sombra.aceso {
+  background: var(--sombra);
+  border-color: #2a2036;
+}
+
+.marcador.sangue.aceso {
+  background: var(--sangue);
+  border-color: #61200f;
+}
+
+.marcador.bom.aceso {
+  background: var(--verde);
+  border-color: #2c4228;
+}
+
+/* ---------- resultado de jogada ---------- */
+
+.resultado {
+  border: 1px solid var(--borda-forte);
+  border-left-width: 4px;
+  border-radius: var(--raio);
+  padding: 10px 12px;
+  background: var(--pergaminho-claro);
+}
+
+.resultado.sucesso {
+  border-left-color: var(--verde);
+}
+
+.resultado.fracasso {
+  border-left-color: var(--sangue);
+}
+
+.resultado-cabeca {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.resultado-grau {
+  margin-left: auto;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.resultado.fracasso .resultado-grau {
+  color: var(--sangue);
+}
+
+.resultado.sucesso .resultado-grau {
+  color: var(--verde);
+}
+
+.resultado.sucesso .grau-1,
+.resultado.sucesso .grau-2 {
+  color: var(--ouro);
+}
+
+.dados {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.dado {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 4px;
+  border-radius: var(--raio);
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  border: 1px solid var(--borda-forte);
+  background: #fff8ea;
+}
+
+.dado.facanha {
+  min-width: 34px;
+  height: 34px;
+  font-size: 17px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+}
+
+.dado.facanha.runa {
+  color: #f0d78a;
+  border-color: var(--ouro-claro);
+  box-shadow: 0 0 8px rgba(184, 145, 47, 0.6);
+}
+
+.dado.facanha.olho {
+  color: #e87a5c;
+  border-color: var(--sangue);
+  box-shadow: 0 0 8px rgba(140, 47, 34, 0.6);
+}
+
+.dado.descartado {
+  opacity: 0.3;
+  text-decoration: line-through;
+}
+
+.dado.sucesso.icone {
+  background: #f3e3b4;
+  border-color: var(--ouro);
+  color: var(--ouro);
+}
+
+.dado.sucesso.anulado {
+  opacity: 0.35;
+  text-decoration: line-through;
+}
+
+.separador {
+  color: var(--tenue);
+  padding: 0 2px;
+}
+
+.resultado-conta {
+  font-size: 13px;
+}
+
+.resultado-icones {
+  color: var(--ouro);
+}
+
+.resultado-motivo {
+  font-size: 12px;
+  color: var(--tenue);
+  font-style: italic;
+  margin-top: 3px;
+}
+
+/* ---------- a queda dos dados ---------- */
+
+/*
+ * Enquanto os dados caem, o resultado nao aparece: o veredito, o total e o
+ * motivo entram junto com o ultimo dado. Fica tudo com opacity em vez de
+ * display, para a caixa nao mudar de tamanho no meio da animacao.
+ */
+.resultado.caindo {
+  border-left-color: var(--borda-forte);
+}
+
+.resultado-grau,
+.resultado-conta,
+.resultado-motivo {
+  transition: opacity 0.22s ease;
+}
+
+.resultado.caindo .resultado-grau,
+.resultado.caindo .resultado-conta,
+.resultado.caindo .resultado-motivo {
+  opacity: 0;
+}
+
+.dado.girando {
+  animation: chacoalhar 0.22s linear infinite;
+  color: var(--tenue);
+  border-color: var(--borda);
+  background: #f2e8d4;
+  box-shadow: none;
+}
+
+.dado.facanha.girando {
+  color: var(--borda);
+  background: linear-gradient(180deg, #3c3124, #2c2318);
+  border-color: var(--borda-forte);
+}
+
+@keyframes chacoalhar {
+  0% {
+    transform: translateY(0) rotate(-7deg);
+  }
+  25% {
+    transform: translateY(-3px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(0) rotate(7deg);
+  }
+  75% {
+    transform: translateY(-2px) rotate(-4deg);
+  }
+  100% {
+    transform: translateY(0) rotate(-7deg);
+  }
+}
+
+/* O dado que acabou de parar dá uma assentada. */
+.dado:not(.girando) {
+  animation: assentar 0.24s ease-out;
+}
+
+@keyframes assentar {
+  0% {
+    transform: scale(1.28) rotate(4deg);
+  }
+  60% {
+    transform: scale(0.94) rotate(-1deg);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+  }
+}
+
+/* Quem pediu menos movimento recebe o resultado sem encenação. */
+@media (prefers-reduced-motion: reduce) {
+  .dado.girando,
+  .dado:not(.girando) {
+    animation: none;
+  }
+
+  .resultado-grau,
+  .resultado-conta,
+  .resultado-motivo {
+    transition: none;
+  }
+}

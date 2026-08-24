@@ -1,0 +1,467 @@
+.painel-mestre {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.painel-duplo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+/* ---------- onde a mesa esta ---------- */
+
+.agora {
+  border-left: 3px solid var(--ouro);
+}
+
+.agora-corpo {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.agora-rotulo {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--tenue);
+  margin-bottom: 5px;
+}
+
+.agora-cena {
+  border-right: 1px solid var(--borda);
+  padding-right: 18px;
+}
+
+.agora-cena strong {
+  font-family: var(--fonte-titulo);
+  font-size: 21px;
+  color: var(--ouro);
+  letter-spacing: 0.03em;
+}
+
+.agora-cena p {
+  margin: 4px 0 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.agora-livre {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--tenue);
+}
+
+/* ---------- passos e alertas ---------- */
+
+.lista-passos,
+.lista-alertas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.lista-passos li,
+.lista-alertas li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 8px 10px;
+  border: 1px solid var(--borda);
+  border-left-width: 3px;
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.35);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.lista-passos li > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.lista-passos li.acao,
+.lista-alertas li.acao {
+  border-left-color: var(--ouro);
+}
+
+.lista-passos li.atencao,
+.lista-alertas li.atencao {
+  border-left-color: var(--ouro-claro);
+  background: rgba(184, 145, 47, 0.1);
+}
+
+.lista-passos li.perigo,
+.lista-alertas li.perigo {
+  border-left-color: var(--sangue);
+  background: rgba(140, 47, 34, 0.09);
+}
+
+.lista-passos .marca,
+.lista-alertas .marca {
+  flex: none;
+  width: 16px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--ouro);
+}
+
+.lista-passos li.perigo .marca,
+.lista-alertas li.perigo .marca {
+  color: var(--sangue);
+}
+
+.passo-texto {
+  display: block;
+}
+
+.passo-porque {
+  display: block;
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--tenue);
+  font-style: italic;
+}
+
+.lista-passos li .botao {
+  flex: none;
+  align-self: center;
+}
+
+.lista-alertas li strong {
+  flex: none;
+}
+
+.lista-alertas li span:last-child {
+  color: var(--tenue);
+}
+
+/* ---------- ciclo das fases ---------- */
+
+.resumo-ciclo {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fluxo {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fluxo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.fluxo-seta,
+.fluxo-volta {
+  flex: none;
+  color: var(--borda-forte);
+  font-size: 18px;
+}
+
+.fluxo-volta {
+  align-self: center;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fase {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 11px 13px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.fase.ativa {
+  border-color: var(--ouro);
+  background: rgba(184, 145, 47, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(184, 145, 47, 0.3);
+}
+
+.fase-topo {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.fase-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+  color: var(--ouro);
+  letter-spacing: 0.03em;
+}
+
+.fase-duracao {
+  margin-left: auto;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--tenue);
+}
+
+.fase-resumo {
+  margin: 0 0 9px;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.fase-etapas {
+  margin: 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.fase-etapas li::marker {
+  color: var(--borda-forte);
+}
+
+.fase-etapas strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  letter-spacing: 0.03em;
+}
+
+.fase-etapas span {
+  line-height: 1.5;
+  color: var(--tenue);
+}
+
+.fase-aqui {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 2px 8px;
+  border: 1px solid var(--ouro);
+  border-radius: 999px;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ouro);
+}
+
+.nota-dourada {
+  margin: 12px 0 0;
+  padding: 8px 11px;
+  background: rgba(184, 145, 47, 0.14);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* ---------- tipos de cena ---------- */
+
+.grade-cenas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.cartao-cena {
+  text-align: left;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.3);
+  color: inherit;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cartao-cena:not(:disabled):hover {
+  border-color: var(--ouro);
+  background: rgba(184, 145, 47, 0.1);
+}
+
+.cartao-cena:disabled {
+  cursor: default;
+  opacity: 0.92;
+}
+
+.cartao-cena.atual {
+  border-color: var(--ouro);
+  box-shadow: inset 0 0 0 1px rgba(184, 145, 47, 0.35);
+}
+
+.cartao-cena-topo {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cartao-cena-topo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  color: var(--ouro);
+  letter-spacing: 0.03em;
+}
+
+.etiqueta-atual {
+  margin-left: auto;
+  padding: 1px 7px;
+  border: 1px solid var(--ouro);
+  border-radius: 999px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ouro);
+}
+
+.cartao-cena p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.cena-resolucao,
+.cena-ferramenta {
+  color: var(--tenue);
+}
+
+.cena-ferramenta {
+  padding-top: 5px;
+  border-top: 1px solid var(--borda);
+  font-style: italic;
+}
+
+/* ---------- conduzir a cena e quando rolar ---------- */
+
+.passos-cena {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.passos-cena li::marker {
+  color: var(--ouro);
+  font-weight: 700;
+}
+
+.regra-dados {
+  margin: 0 0 11px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.categorias-dados {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.categoria-dado {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 3px 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.3);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.categoria-dado strong {
+  grid-row: span 2;
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  color: var(--ouro);
+  letter-spacing: 0.04em;
+  align-self: center;
+}
+
+.categoria-dado .jogue::before {
+  content: 'jogue · ';
+  color: var(--verde);
+  font-weight: 700;
+}
+
+.categoria-dado .nao-jogue {
+  color: var(--tenue);
+}
+
+.categoria-dado .nao-jogue::before {
+  content: 'não jogue · ';
+  color: var(--sangue);
+  font-weight: 700;
+}
+
+/* ---------- roteiro da primeira sessao ---------- */
+
+.roteiro {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.roteiro li label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 7px 10px;
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.3);
+  font-size: 13px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.roteiro li label:hover {
+  border-color: var(--borda-forte);
+}
+
+.roteiro li.feito label {
+  opacity: 0.6;
+}
+
+.roteiro li.feito span {
+  text-decoration: line-through;
+}
+
+.roteiro input {
+  margin-top: 2px;
+  flex: none;
+}
+
+@media (max-width: 1180px) {
+  .agora-corpo,
+  .painel-duplo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .agora-cena {
+    border-right: none;
+    border-bottom: 1px solid var(--borda);
+    padding-right: 0;
+    padding-bottom: 12px;
+  }
+}

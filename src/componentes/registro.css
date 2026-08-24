@@ -1,0 +1,88 @@
+.registro {
+  margin-top: 16px;
+}
+
+.lista-rolagens {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.lista-rolagens li {
+  display: grid;
+  grid-template-columns: 46px 110px 1fr auto auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 8px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 13px;
+}
+
+.lista-rolagens li.sucesso {
+  border-left-color: var(--verde);
+}
+
+.lista-rolagens li.fracasso {
+  border-left-color: var(--sangue);
+}
+
+.rolagem-hora {
+  color: var(--tenue);
+  font-size: 11px;
+}
+
+.rolagem-quem {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rolagem-rotulo {
+  color: var(--tenue);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rolagem-oculta {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sombra);
+  border: 1px solid var(--sombra);
+  border-radius: 8px;
+  padding: 0 6px;
+}
+
+.rolagem-total {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  min-width: 68px;
+  text-align: right;
+}
+
+.rolagem-icones {
+  color: var(--ouro);
+  letter-spacing: 1px;
+}
+
+.rolagem-veredito {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  min-width: 66px;
+  text-align: right;
+}
+
+.lista-rolagens li.sucesso .rolagem-veredito {
+  color: var(--verde);
+}
+
+.lista-rolagens li.fracasso .rolagem-veredito {
+  color: var(--sangue);
+}

@@ -1,0 +1,820 @@
+.ficha .identidade {
+  margin-bottom: 14px;
+}
+
+.identidade-grade {
+  display: grid;
+  grid-template-columns: 1.6fr 1.2fr 1fr 1fr 1fr 1.2fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.nome-heroi input {
+  font-family: var(--fonte-titulo);
+  font-size: 19px;
+  padding: 4px 8px;
+}
+
+.acoes-ficha {
+  display: flex;
+  gap: 6px;
+}
+
+.bencao {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--borda);
+  font-family: var(--fonte-texto);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.bencao strong {
+  color: var(--ouro);
+}
+
+.ficha-corpo {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr) 380px;
+  gap: 14px;
+  align-items: start;
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.escolha-ficha {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+/* ---------- atributos ---------- */
+
+.atributos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.atributo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.atributo-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  flex: 1;
+}
+
+.atributo-valores {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.atributo-nivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+}
+
+.atributo-nivel input {
+  width: 46px;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+}
+
+.atributo-nivel span,
+.atributo-na span {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+}
+
+.atributo-na {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 46px;
+  padding: 2px 0;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+}
+
+.atributo-na strong {
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.atributo-na span {
+  color: var(--borda);
+}
+
+/* ---------- condicoes ---------- */
+
+.condicoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.marcador-botao {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.trilhas {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.carga-resumo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+}
+
+.carga-resumo > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.carga-resumo strong {
+  font-family: var(--fonte-titulo);
+  font-size: 17px;
+}
+
+.carga-resumo strong.alerta {
+  color: var(--sangue);
+}
+
+.carga-resumo input {
+  width: 60px;
+}
+
+.descansos {
+  margin-top: 12px;
+}
+
+.editar-maximos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--borda);
+}
+
+/* ---------- posturas ---------- */
+
+.posturas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.postura {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 10px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  color: inherit;
+  font-size: 11px;
+}
+
+.postura strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.postura.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border-color: var(--ouro);
+}
+
+.postura.ativa .tenue {
+  color: var(--borda);
+}
+
+.postura-efeito {
+  color: var(--tenue);
+}
+
+.postura.ativa .postura-efeito {
+  color: var(--borda);
+}
+
+.postura-tarefa {
+  margin-top: 3px;
+  color: var(--ouro);
+  font-weight: 600;
+}
+
+.postura.ativa .postura-tarefa {
+  color: var(--ouro-claro);
+}
+
+/* ---------- pericias ---------- */
+
+.pericias-grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pericias-coluna h4 {
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: var(--ouro);
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid var(--borda);
+  display: flex;
+  align-items: baseline;
+}
+
+.pericias-na {
+  margin-left: auto;
+  font-family: var(--fonte-ui);
+  font-size: 10px;
+  color: var(--tenue);
+  letter-spacing: 0.04em;
+}
+
+.pericia {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 0;
+}
+
+.favorecida {
+  background: none;
+  border: none;
+  padding: 0 2px;
+  font-size: 12px;
+  color: var(--borda);
+  line-height: 1;
+}
+
+.favorecida.marcada {
+  color: var(--ouro);
+  text-shadow: 0 0 5px rgba(184, 145, 47, 0.7);
+}
+
+.pericia-nome {
+  flex: 1;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 3px 4px;
+  border-radius: var(--raio);
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pericia-nome:hover {
+  background: rgba(138, 106, 36, 0.16);
+}
+
+.pontos {
+  display: flex;
+  gap: 2px;
+}
+
+.ponto {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 1px solid var(--borda-forte);
+  background: transparent;
+  transform: rotate(45deg);
+  border-radius: 1px;
+}
+
+.ponto.cheio {
+  background: var(--ouro);
+  border-color: var(--ouro);
+}
+
+.ponto:disabled {
+  cursor: default;
+}
+
+.proficiencias {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 16px;
+}
+
+.protecao {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+}
+
+/* ---------- equipamento ---------- */
+
+.sub {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+  margin: 12px 0 5px;
+}
+
+.sub:first-of-type {
+  margin-top: 0;
+}
+
+.tabela-equipamento {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.tabela-equipamento th {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--tenue);
+  text-align: left;
+  padding-bottom: 3px;
+  font-weight: 600;
+}
+
+.tabela-equipamento td {
+  padding: 1px 2px 1px 0;
+}
+
+.tabela-equipamento td.numero {
+  width: 52px;
+}
+
+.tabela-equipamento input {
+  padding: 3px 5px;
+}
+
+.tabela-equipamento td.numero input {
+  text-align: center;
+}
+
+/* ---------- listas de texto ---------- */
+
+.fichas-texto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.ficha-texto {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 4px 2px 9px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: 11px;
+  font-size: 12.5px;
+}
+
+.ficha-texto button {
+  background: none;
+  border: none;
+  color: var(--tenue);
+  padding: 0 3px;
+  line-height: 1;
+  font-size: 14px;
+}
+
+.ficha-texto button:hover {
+  color: var(--sangue);
+}
+
+.sugestoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--borda);
+}
+
+.sugestao {
+  background: none;
+  border: 1px dashed var(--borda-forte);
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 11.5px;
+  color: var(--tenue);
+}
+
+.sugestao:hover {
+  color: var(--tinta);
+  border-style: solid;
+  background: var(--pergaminho-claro);
+}
+
+.experiencia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+@media (max-width: 1400px) {
+  .ficha-corpo {
+    grid-template-columns: 320px minmax(0, 1fr);
+  }
+  .ficha-corpo > .coluna:last-child {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+  }
+  .identidade-grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- ajustes de layout para as dicas ---------- */
+
+/* O Envolver embrulha o filho num <span>, que passa a ser o item flex da
+   linha. Estas regras devolvem o comportamento que os botoes tinham. */
+.pericia .envolve-nome {
+  flex: 1;
+  min-width: 0;
+  display: block;
+}
+
+.pericia .envolve-nome .pericia-nome {
+  width: 100%;
+}
+
+.pericia .envolve-losango {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* O marcador nao deve empurrar o numero da trilha nem quebrar o rotulo. */
+.trilha-rotulo {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Nos cabecalhos, o marcador acompanha a linha de base do titulo. */
+.painel > header h3 .marca-dica,
+.sub .marca-dica {
+  vertical-align: baseline;
+}
+
+/* Condicoes: os marcadores viram itens flex ao serem envolvidos. */
+.condicoes .tem-dica {
+  display: inline-flex;
+}
+
+/* A Bencao Cultural abre a dica pelo marcador no inicio do paragrafo. */
+.bencao .marca-dica {
+  margin-left: 0;
+  margin-right: 3px;
+}
+
+/* ---------- equipamento defensivo ---------- */
+
+.protecao {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+}
+
+.caixa-elmo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 7px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+  color: inherit;
+  font-weight: 400;
+}
+
+.resumo-protecao {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 10px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-radius: var(--raio);
+  color: var(--pergaminho);
+}
+
+.resumo-protecao > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.resumo-protecao .tenue {
+  color: var(--borda);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.resumo-protecao .tenue em {
+  font-style: normal;
+  color: var(--ouro-claro);
+}
+
+.resumo-protecao strong {
+  font-family: var(--fonte-titulo);
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.resumo-protecao .botao {
+  margin-left: auto;
+}
+
+.aviso-requisito {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 6px 9px;
+  background: #f7efdc;
+  border-left: 3px solid #a8761c;
+  border-radius: var(--raio);
+  font-size: 12.5px;
+}
+
+/* ---------- lista de armas ---------- */
+
+.lista-armas {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.arma {
+  padding: 7px 9px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-left: 3px solid var(--ouro);
+  border-radius: var(--raio);
+}
+
+.arma.proibida {
+  border-left-color: var(--sangue);
+  opacity: 0.75;
+}
+
+.arma-topo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.arma-nome {
+  flex: 1;
+  min-width: 0;
+}
+
+.arma-nome strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+input.arma-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  padding: 3px 6px;
+}
+
+.arma-numeros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 5px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--tenue);
+}
+
+.arma-numeros strong {
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+  text-transform: none;
+  color: var(--tinta);
+  margin-left: 3px;
+}
+
+.arma-numeros.personalizada {
+  gap: 8px;
+}
+
+.arma-numeros.personalizada label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.arma-numeros.personalizada input[type='number'] {
+  width: 52px;
+  text-align: center;
+}
+
+.arma-numeros.personalizada select {
+  width: auto;
+}
+
+.duas-maos {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.adicionar-arma {
+  margin-top: 8px;
+}
+
+.arma .aviso-requisito {
+  margin-top: 6px;
+}
+
+/* Proficiencias viraram so referencia; o ataque sai pela arma. */
+.pericia-nome.estatica {
+  display: block;
+  cursor: default;
+}
+
+.pericia-nome.estatica:hover {
+  background: none;
+}
+
+/* ---------- níveis heroicos e custos de experiência ---------- */
+
+.niveis-heroicos {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borda);
+}
+
+.nivel-heroico {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 9px;
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.nivel-rotulo {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  letter-spacing: 0.07em;
+}
+
+.nivel-numero {
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.nivel-nota {
+  flex: 1;
+  font-size: 11px;
+}
+
+.custo-nivel {
+  min-width: 20px;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--tenue);
+  border: 1px dashed var(--borda-forte);
+  border-radius: 8px;
+  padding: 0 4px;
+}
+
+.custo-nivel.alcancavel {
+  color: #1b1611;
+  background: var(--ouro);
+  border-style: solid;
+  border-color: var(--ouro);
+}
+
+/* ---------- seletor de modo da ficha ---------- */
+
+.seletor-modo {
+  display: inline-flex;
+  border: 1px solid var(--ouro);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.seletor-modo button {
+  background: var(--pergaminho-claro);
+  border: none;
+  border-right: 1px solid var(--borda);
+  padding: 6px 13px;
+  font-size: 12.5px;
+  color: var(--tinta);
+  letter-spacing: 0.03em;
+}
+
+.seletor-modo button:last-child {
+  border-right: none;
+}
+
+.seletor-modo button:hover {
+  background: #fff8ea;
+}
+
+.seletor-modo button.ativa {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  font-weight: 600;
+}
+
+/* Botao de compra ao lado de cada perícia e proficiência. */
+.custo-nivel.botao-compra {
+  cursor: pointer;
+  line-height: 15px;
+}
+
+.custo-nivel.botao-compra:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.custo-nivel.botao-compra.alcancavel:hover {
+  background: var(--ouro-claro);
+  border-color: var(--ouro-claro);
+}
+
+.custo-nivel.maximo {
+  border: none;
+  opacity: 0.4;
+}
+
+/* As Características e sugestões da ficha também ganham o wrapper da dica. */
+.fichas-texto > .tem-dica,
+.sugestoes > .tem-dica {
+  display: inline-flex;
+}
+
+.fichas-texto > .tem-dica:hover,
+.sugestoes > .tem-dica:hover {
+  border-bottom-color: transparent;
+}

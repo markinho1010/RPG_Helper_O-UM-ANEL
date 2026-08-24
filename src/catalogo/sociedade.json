@@ -1,0 +1,270 @@
+{
+  "_fonte": "O Um Anel 2a ed. — Conselhos (p. 104-108) e Fases de Sociedade (p. 117-123)",
+  "conselho": {
+    "resistencias": [
+      {
+        "valor": 3,
+        "nome": "Pedido razoável",
+        "descricao": "As pessoas encontradas não perdem nada ajudando a Companhia, ou a Companhia oferece algo de importância aproximadamente igual em troca."
+      },
+      {
+        "valor": 6,
+        "nome": "Pedido ousado",
+        "descricao": "A meta beneficia mais a Companhia do que o povo encontrado."
+      },
+      {
+        "valor": 9,
+        "nome": "Pedido ultrajante",
+        "descricao": "Os heróis pedem algo perigoso, com escassa ou nenhuma possibilidade de recompensa para quem ajuda."
+      }
+    ],
+    "atitudes": [
+      {
+        "id": "relutante",
+        "nome": "Relutante",
+        "modificador": -1,
+        "descricao": "O grupo encontrado tem motivos para não querer ajudar — preconceito ou outra preocupação."
+      },
+      {
+        "id": "aberto",
+        "nome": "Aberto",
+        "modificador": 0,
+        "descricao": "A atitude padrão: uma inclinação geral para ouvir o que a Companhia tem a dizer."
+      },
+      {
+        "id": "amigavel",
+        "nome": "Amigável",
+        "modificador": 1,
+        "descricao": "O público quer ouvir os heróis. Talvez a Companhia tenha sido apresentada por alguém de nota, ou o porta-voz seja da mesma Cultura."
+      }
+    ],
+    "periciasIntroducao": [
+      {
+        "pericia": "fascinio",
+        "texto": "Transmite uma mensagem poderosa em poucas palavras, derrubando uma reação inicial negativa. Em troca, o porta-voz revela linhagem e ações dos membros da Companhia."
+      },
+      {
+        "pericia": "cortesia",
+        "texto": "A melhor maneira de amenizar a relação antes de pedir apoio, sobretudo entre amigos. Para ouvidos hostis, um orador cortês pode parecer dúbio."
+      },
+      {
+        "pericia": "enigma",
+        "texto": "Perguntas e respostas montadas para extrair muita informação dando pouco. Um mau desempenho provoca desconfiança."
+      }
+    ],
+    "periciasInteracao": [
+      {
+        "pericia": "inducao",
+        "texto": "Elevar o espírito de uma comunidade ameaçada ou de um líder abatido. Exige uma multidão, ou a atenção completa de um indivíduo."
+      },
+      {
+        "pericia": "discernimento",
+        "texto": "Avaliar as emoções de quem está do outro lado, revelando propósitos não ditos ou sentimentos ocultos."
+      },
+      {
+        "pericia": "persuasao",
+        "texto": "Conquistar as mentes dos ouvintes, ou fortalecer o domínio sobre um público já cativado. Pode ser usada discretamente."
+      },
+      {
+        "pericia": "enigma",
+        "texto": "Jogar o antigo jogo de enigmas, ou reunir informações que falantes incautos revelem sem querer."
+      },
+      {
+        "pericia": "musica",
+        "texto": "Uma boa canção quase nunca está fora de lugar, e pode ser um instrumento diplomático poderoso."
+      }
+    ],
+    "desfechos": [
+      {
+        "id": "sucesso",
+        "nome": "Sucesso",
+        "texto": "A Companhia alcança os sucessos exigidos pela Resistência: os heróis conseguem o objetivo declarado no início do Conselho."
+      },
+      {
+        "id": "problemas",
+        "nome": "Fracasso ou sucesso com problemas",
+        "texto": "A Companhia soma alguns sucessos mas não alcança a Resistência no prazo. Os heróis podem simplesmente falhar, ou — com aprovação do Historiador — obter o objetivo a um preço: bem menos do que pediram, ou um inimigo novo entre o público."
+      },
+      {
+        "id": "desastre",
+        "nome": "Desastre",
+        "texto": "Os heróis falham em todos os testes disponíveis, ou não alcançam a Resistência depois de uma falha na Introdução. A Companhia passa a ser vista como ameaça: podem ser presos, ou até atacados."
+      }
+    ]
+  },
+  "experiencia": {
+    "_nota": "O custo e do nivel novo. Pericias custam Pontos de Pericia; Proficiencias de Combate, VALOR e SABEDORIA custam Pontos de Aventura.",
+    "custos": [
+      {
+        "nivel": 1,
+        "custo": 4
+      },
+      {
+        "nivel": 2,
+        "custo": 8
+      },
+      {
+        "nivel": 3,
+        "custo": 12
+      },
+      {
+        "nivel": 4,
+        "custo": 20
+      },
+      {
+        "nivel": 5,
+        "custo": 26
+      },
+      {
+        "nivel": 6,
+        "custo": 30
+      }
+    ],
+    "limites": [
+      "Durante uma Fase de Sociedade, no máximo 1 nível em cada Perícia.",
+      "No máximo 1 nível em cada Proficiência de Combate.",
+      "Pode-se comprar um nível em VALOR ou em SABEDORIA, mas não nos dois.",
+      "Cada novo nível de VALOR traz uma Recompensa; cada novo nível de SABEDORIA traz uma Virtude."
+    ]
+  },
+  "recuperacaoSombra": [
+    {
+      "pontos": 1,
+      "texto": "As ações da Companhia interferiram ao menos marginalmente no retorno da Sombra."
+    },
+    {
+      "pontos": 2,
+      "texto": "As ações atrapalharam ou danificaram ativamente o Inimigo."
+    },
+    {
+      "pontos": 3,
+      "texto": "Os feitos chamariam a atenção do próprio Senhor das Trevas, ou de um de seus principais servos."
+    }
+  ],
+  "yule": {
+    "nome": "Yule",
+    "texto": "Cerca de uma vez a cada três Fases de Sociedade o inverno chega e o ano termina. A Companhia costuma se dissolver temporariamente, cada herói voltando para casa e para o seu povo.",
+    "efeitos": [
+      "Todos os heróis envelhecem um ano.",
+      "Cada herói ganha pontos de Perícia de bônus iguais à sua ASTÚCIA.",
+      "A Esperança é recuperada por inteiro, em vez de apenas o valor de CORAÇÃO.",
+      "O Historiador atualiza a Companhia sobre as mudanças no mundo."
+    ]
+  },
+  "regrasCompromissos": [
+    "Numa Fase de Sociedade comum, a Companhia escolhe 1 compromisso como grupo.",
+    "No Yule, cada jogador escolhe 1 compromisso.",
+    "Em qualquer Fase de Sociedade, a Companhia ganha 1 compromisso adicional entre os que algum Chamado presente libera.",
+    "Os compromissos escolhidos devem ser diferentes, salvo os marcados como atividades de Yule."
+  ],
+  "compromissos": [
+    {
+      "id": "compor-uma-musica",
+      "nome": "Compor uma Música",
+      "yule": false,
+      "chamadoExtra": "campeao",
+      "texto": "Componha uma música, escolhendo entre Balada (Conselhos), Canção de Vitória (Combate) ou Canção de Caminhada (Jornada). Ela entra na lista de músicas da Companhia.",
+      "regra": "Cantar uma música exige um teste de MÚSICA; quem passa ignora os efeitos de estar Exausto durante a empreitada. Cada música serve uma vez por Fase de Aventura."
+    },
+    {
+      "id": "criar-um-herdeiro",
+      "nome": "Criar um Herdeiro",
+      "yule": true,
+      "chamadoExtra": null,
+      "texto": "Escolha e crie um sucessor digno, para que seu legado não se perca.",
+      "regra": "Gaste até 5 pontos de Tesouro e igual número de pontos de Aventura: cada ponto de Aventura gasto aumenta em 1 a reserva de Experiência Anterior do herdeiro."
+    },
+    {
+      "id": "curar-cicatrizes",
+      "nome": "Curar Cicatrizes",
+      "yule": true,
+      "chamadoExtra": null,
+      "texto": "Concentre-se em consertar seus ferimentos espirituais. Anões vão à forja, hobbits à jardinagem, elfos e homens a poemas e canções.",
+      "regra": "Gaste 5 pontos de Aventura e remova 1 Cicatriz de Sombra."
+    },
+    {
+      "id": "encontrar-patrono",
+      "nome": "Encontrar Patrono",
+      "yule": false,
+      "chamadoExtra": "mensageiro",
+      "texto": "Encontre um dos amigos e aliados da Companhia, passando a Fase de Sociedade onde ele possa ser achado e estiver disponível.",
+      "regra": "Costuma girar em torno de pedir assistência, possivelmente aceitando uma tarefa do Patrono em troca."
+    },
+    {
+      "id": "estudar-itens-magicos",
+      "nome": "Estudar Itens Mágicos",
+      "yule": false,
+      "chamadoExtra": "cacador-de-tesouros",
+      "texto": "Debruce-se sobre o anel estranho, a joia antiga ou o cajado marcado por runas que a Companhia recolheu.",
+      "regra": "Descubra tudo o que há sobre as qualidades de todos os Artefatos Magníficos e Itens Maravilhosos em posse da Companhia."
+    },
+    {
+      "id": "fortalecer-a-sociedade",
+      "nome": "Fortalecer a Sociedade",
+      "yule": false,
+      "chamadoExtra": "capitao",
+      "texto": "O vínculo entre os membros da Companhia se reforça num momento de descanso.",
+      "regra": "Aumente o valor de Sociedade em +1 até a próxima Fase de Sociedade."
+    },
+    {
+      "id": "juntar-rumores",
+      "nome": "Juntar Rumores",
+      "yule": false,
+      "chamadoExtra": "guardiao",
+      "texto": "Separe fatos de boatos e reúna histórias que podem ser úteis nas aventuras que vêm.",
+      "regra": "Receba um rumor do Historiador: sobre um indivíduo, um lugar ou um evento futuro."
+    },
+    {
+      "id": "ponderar-sobre-mapas",
+      "nome": "Ponderar sobre Mapas Célebres e Marcados",
+      "yule": false,
+      "chamadoExtra": "erudito",
+      "texto": "Estude cada mapa e pergaminho que encontrar, para aprender o máximo sobre os perigos do caminho.",
+      "regra": "Até a próxima Fase de Sociedade, +1 em todos os testes feitos para determinar a natureza dos eventos de Jornada."
+    },
+    {
+      "id": "recontar-uma-historia",
+      "nome": "Recontar uma História",
+      "yule": true,
+      "chamadoExtra": null,
+      "texto": "Dê um relato pessoal de um episódio que viveu, para o seu povo ou registrado em livro.",
+      "regra": "Substitua uma das suas Características Notáveis por um traço novo, escolhendo uma qualidade exibida no episódio narrado."
+    }
+  ],
+  "experienciaAnterior": {
+    "_nota": "Custo para ATINGIR cada nivel na criacao do personagem (p. 46). O heroi tem 10 pontos.",
+    "pontos": 10,
+    "pericias": [
+      {
+        "nivel": 1,
+        "custo": 1
+      },
+      {
+        "nivel": 2,
+        "custo": 2
+      },
+      {
+        "nivel": 3,
+        "custo": 3
+      },
+      {
+        "nivel": 4,
+        "custo": 5
+      }
+    ],
+    "proficiencias": [
+      {
+        "nivel": 1,
+        "custo": 2
+      },
+      {
+        "nivel": 2,
+        "custo": 4
+      },
+      {
+        "nivel": 3,
+        "custo": 6
+      }
+    ]
+  }
+}

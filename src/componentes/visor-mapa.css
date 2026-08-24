@@ -1,0 +1,184 @@
+.mapa-controles {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.mapa-zoom {
+  min-width: 46px;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+}
+
+.mapa-descricao {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.mapa-tela {
+  position: relative;
+  overflow: hidden;
+  height: 460px;
+  background: #1a140e;
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapa-tela:active {
+  cursor: grabbing;
+}
+
+/*
+ * A imagem e o canvas ficam no mesmo elemento, e e ele que recebe o zoom e o
+ * arrasto. Assim o desenho acompanha o mapa sem uma linha de conta, e nao ha
+ * como os dois sairem do lugar um do outro.
+ */
+.mapa-camadas {
+  position: relative;
+  display: flex;
+  max-width: 100%;
+  max-height: 100%;
+  transform-origin: center;
+  transition: transform 0.08s linear;
+}
+
+.mapa-tela img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* O canvas cobre exatamente a imagem, seja qual for o tamanho dela na tela. */
+.camada-desenho {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.camada-desenho.lapis {
+  cursor: crosshair;
+}
+
+.camada-desenho.borracha {
+  cursor: cell;
+}
+
+/* ---------- a barra de ferramentas ---------- */
+
+.mapa-ferramentas {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 7px 9px;
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  background: rgba(239, 228, 207, 0.08);
+}
+
+.grupo-ferramenta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.grupo-ferramenta.cores {
+  padding-left: 8px;
+  border-left: 1px solid var(--borda-forte);
+}
+
+.tinta {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--borda-forte);
+}
+
+.tinta.ativa {
+  border-color: var(--pergaminho);
+  box-shadow: 0 0 0 2px var(--ouro);
+}
+
+.mapa-ferramentas .botao:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.mapa-ausente {
+  padding: 22px;
+  max-width: 460px;
+  color: var(--pergaminho);
+  text-align: center;
+  cursor: auto;
+}
+
+.mapa-ausente strong {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 16px;
+  color: var(--ouro-claro);
+  margin-bottom: 8px;
+}
+
+.mapa-ausente p {
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0 0 8px;
+}
+
+.mapa-ausente code {
+  display: block;
+  padding: 5px 9px;
+  margin-bottom: 5px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  text-align: left;
+}
+
+.mapa-ausente .tenue code {
+  display: inline;
+  padding: 0 4px;
+  border: none;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Tela cheia, para olhar o mapa de verdade. */
+.mapa-cortina {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  background: rgba(12, 9, 6, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.mapa-expandido {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mapa-expandido .mapa-tela {
+  flex: 1;
+  height: auto;
+}

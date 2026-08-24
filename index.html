@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O Um Anel — Auxiliar de Mesa</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: #efe4cf;
+        background: #241d15;
+        background-image:
+          radial-gradient(ellipse at top, rgba(138, 106, 36, 0.18), transparent 60%),
+          radial-gradient(ellipse at bottom, rgba(61, 47, 74, 0.25), transparent 60%);
+      }
+      main {
+        max-width: 720px;
+        width: 100%;
+      }
+      h1 {
+        font-family: 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        color: #b8912f;
+        margin: 0 0 6px;
+      }
+      p.abre {
+        margin: 0 0 26px;
+        color: #c9b696;
+        line-height: 1.6;
+      }
+      .portas {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 14px;
+      }
+      a.porta {
+        display: block;
+        padding: 18px 20px;
+        border: 1px solid #a08c68;
+        border-left: 3px solid #8a6a24;
+        border-radius: 3px;
+        background: rgba(239, 228, 207, 0.06);
+        color: inherit;
+        text-decoration: none;
+      }
+      a.porta:hover {
+        background: rgba(184, 145, 47, 0.14);
+        border-left-color: #b8912f;
+      }
+      a.porta strong {
+        display: block;
+        font-family: 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+        font-size: 18px;
+        letter-spacing: 0.04em;
+        color: #b8912f;
+        margin-bottom: 6px;
+      }
+      a.porta span {
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: #c9b696;
+      }
+      footer {
+        margin-top: 22px;
+        font-size: 12.5px;
+        line-height: 1.7;
+        color: #8d7f6a;
+      }
+      code {
+        color: #b8912f;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>O Um Anel</h1>
+      <p class="abre">Duas aplicações separadas. Escolha a sua.</p>
+
+      <div class="portas">
+        <a class="porta" href="./jogador.html">
+          <strong>Ficha do Jogador</strong>
+          <span>
+            Criar o herói e jogar com ele. Funciona sozinho, sem servidor: a ficha fica guardada
+            neste navegador, e você a entrega ao Historiador exportando um arquivo.
+          </span>
+        </a>
+
+        <a class="porta" href="./historiador.html">
+          <strong>Historiador</strong>
+          <span>
+            A mesa inteira — Companhia, Combate, Jornada, Conselho, Sociedade e Bestiário. Precisa
+            do servidor rodando, que é quem guarda a sessão.
+          </span>
+        </a>
+      </div>
+
+      <footer>
+        Para a mesa: rode <code>npm run mesa</code> nesta máquina e abra o Historiador aqui. Os
+        jogadores podem usar a Ficha do Jogador neste mesmo endereço, ou levá-la para o computador
+        deles — ela não depende desta máquina.
+      </footer>
+    </main>
+  </body>
+</html>

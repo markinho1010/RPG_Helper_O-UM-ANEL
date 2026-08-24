@@ -1,0 +1,43 @@
+# Instalador do Historiador.
+#
+# Este sobe o servidor da mesa dentro do aplicativo, entao precisa do express e
+# do ws em node_modules, do bundle do servidor e do catalogo que as migracoes
+# leem. Leva o dist inteiro de proposito: assim os jogadores da rede local
+# conseguem abrir a Ficha do Jogador por aqui, sem instalar nada.
+#
+# asar: false porque o express serve o dist do disco — dentro de um asar isso
+# vira uma fonte de problemas sutis, e o ganho aqui nao compensa.
+appId: com.leohorodenko.oumanel.historiador
+productName: O Um Anel - Historiador
+copyright: Auxiliar de mesa para O Um Anel 2a edicao
+
+asar: false
+
+directories:
+  output: instaladores/historiador
+  buildResources: build
+
+# Pasta de dados propria, separada da do app do jogador. E aqui que o
+# mesa.json vai morar depois de instalado.
+extraMetadata:
+  name: oum-historiador
+  main: electron/historiador.cjs
+
+files:
+  - package.json
+  - electron/historiador.cjs
+  - electron/servidor.mjs
+  - dist/**
+  - src/catalogo/equipamento.json
+
+win:
+  target: nsis
+  icon: build/icone-historiador.ico
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: Historiador
+  artifactName: OUmAnel-Historiador-${version}-instalador.${ext}
+  uninstallDisplayName: O Um Anel - Historiador

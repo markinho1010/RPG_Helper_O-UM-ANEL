@@ -1,0 +1,140 @@
+.legenda-titulo {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ouro);
+  margin-bottom: 7px;
+}
+
+.legenda-titulo em {
+  font-style: normal;
+  text-transform: none;
+  letter-spacing: 0.02em;
+  color: var(--tenue);
+}
+
+.legenda-titulo + .legenda-faces + .legenda-titulo {
+  margin-top: 13px;
+}
+
+.legenda-faces {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legenda-faces li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 7px 9px;
+  border: 1px solid var(--borda);
+  border-left-width: 3px;
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.35);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.legenda-faces li > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.legenda-faces li > div > strong {
+  font-family: var(--fonte-titulo);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.legenda-numero {
+  flex: none;
+  min-width: 34px;
+  padding: 2px 0;
+  text-align: center;
+  border-radius: var(--raio);
+  background: var(--tinta);
+  color: var(--pergaminho);
+  font-family: var(--fonte-titulo);
+  font-size: 14px;
+}
+
+.legenda-simbolo {
+  flex: none;
+  width: 20px;
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.legenda-faces li.olho {
+  border-left-color: var(--sombra);
+}
+
+.legenda-faces li.olho .legenda-numero {
+  background: var(--sombra);
+}
+
+.legenda-faces li.olho .legenda-simbolo {
+  color: var(--sombra);
+}
+
+.legenda-faces li.runa {
+  border-left-color: var(--ouro);
+}
+
+.legenda-faces li.runa .legenda-numero {
+  background: var(--ouro);
+}
+
+.legenda-faces li.runa .legenda-simbolo {
+  color: var(--ouro);
+}
+
+.legenda-faces li.icone {
+  border-left-color: var(--verde);
+}
+
+.legenda-faces li.icone .legenda-numero {
+  background: var(--verde);
+}
+
+.legenda-faces li.icone .legenda-simbolo {
+  color: var(--verde);
+}
+
+.legenda-faces li.comum {
+  border-left-color: var(--borda-forte);
+}
+
+.legenda-faces li.comum .legenda-numero {
+  background: none;
+  border: 1px solid var(--borda-forte);
+  color: var(--tenue);
+  font-size: 12px;
+}
+
+.legenda-inversao,
+.legenda-nota {
+  margin: 12px 0 0;
+  padding: 8px 10px;
+  border-radius: var(--raio);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+.legenda-inversao {
+  background: rgba(61, 47, 74, 0.16);
+  border-left: 3px solid var(--sombra);
+}
+
+.legenda-nota {
+  color: var(--tenue);
+  font-style: italic;
+  padding: 0;
+}

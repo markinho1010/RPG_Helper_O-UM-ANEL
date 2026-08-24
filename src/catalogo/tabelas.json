@@ -1,0 +1,429 @@
+{
+  "_fonte": "O Um Anel 2a ed., Cap. 6 - Fases de Aventura (p. 108-113) e Cap. 2 (p. 19)",
+  "papeisJornada": [
+    {
+      "id": "guia",
+      "nome": "Guia",
+      "funcao": "Responsável por todas as decisões relativas à rota, descanso e suprimentos.",
+      "pericia": "viagem",
+      "unico": true
+    },
+    {
+      "id": "cacador",
+      "nome": "Caçador",
+      "funcao": "Encarregado de encontrar comida na natureza.",
+      "pericia": "cacada",
+      "unico": false
+    },
+    {
+      "id": "vigia",
+      "nome": "Vigia",
+      "funcao": "Encarregado de vigiar.",
+      "pericia": "vigilancia",
+      "unico": false
+    },
+    {
+      "id": "batedor",
+      "nome": "Batedor",
+      "funcao": "Encarregado de montar acampamento, abrindo novas trilhas.",
+      "pericia": "exploracao",
+      "unico": false
+    }
+  ],
+  "alvoDoEvento": [
+    {
+      "dado": [
+        1,
+        2
+      ],
+      "papel": "batedor",
+      "pericia": "exploracao"
+    },
+    {
+      "dado": [
+        3,
+        4
+      ],
+      "papel": "vigia",
+      "pericia": "vigilancia"
+    },
+    {
+      "dado": [
+        5,
+        6
+      ],
+      "papel": "cacador",
+      "pericia": "cacada"
+    }
+  ],
+  "regioes": [
+    {
+      "id": "fronteira",
+      "nome": "Terra de Fronteira",
+      "jogada": "favorecida",
+      "descricao": "O Historiador faz uma jogada Favorecida do Dado de Façanha."
+    },
+    {
+      "id": "erma",
+      "nome": "Terra Erma",
+      "jogada": "normal",
+      "descricao": "O Historiador joga um Dado de Façanha."
+    },
+    {
+      "id": "sombria",
+      "nome": "Terra Sombria",
+      "jogada": "desfavorecida",
+      "descricao": "O Historiador faz uma jogada Desfavorecida do Dado de Façanha."
+    }
+  ],
+  "eventosJornada": [
+    {
+      "facanha": "olho",
+      "nome": "Infortúnio Terrível",
+      "seFalhar": "O alvo está Ferido.",
+      "efeitosFalha": [
+        {
+          "efeito": "ferido",
+          "quem": "alvo",
+          "valor": 1
+        }
+      ],
+      "seAcertar": "",
+      "efeitosSucesso": [],
+      "fadiga": 3
+    },
+    {
+      "facanha": [
+        1,
+        1
+      ],
+      "nome": "Desespero",
+      "seFalhar": "Todos na Companhia ganham 1 ponto de Sombra (Pavor).",
+      "efeitosFalha": [
+        {
+          "efeito": "sombra",
+          "quem": "todos",
+          "valor": 1
+        }
+      ],
+      "seAcertar": "",
+      "efeitosSucesso": [],
+      "fadiga": 2
+    },
+    {
+      "facanha": [
+        2,
+        3
+      ],
+      "nome": "Escolhas Ruins",
+      "seFalhar": "O alvo ganha 1 ponto de Sombra (Pavor).",
+      "efeitosFalha": [
+        {
+          "efeito": "sombra",
+          "quem": "alvo",
+          "valor": 1
+        }
+      ],
+      "seAcertar": "",
+      "efeitosSucesso": [],
+      "fadiga": 2
+    },
+    {
+      "facanha": [
+        4,
+        7
+      ],
+      "nome": "Azar",
+      "seFalhar": "Some 1 dia à duração da jornada, e o alvo ganha 1 de Fadiga a mais.",
+      "efeitosFalha": [
+        {
+          "efeito": "fadiga",
+          "quem": "alvo",
+          "valor": 1
+        },
+        {
+          "efeito": "dias",
+          "quem": "companhia",
+          "valor": 1
+        }
+      ],
+      "seAcertar": "",
+      "efeitosSucesso": [],
+      "fadiga": 2
+    },
+    {
+      "facanha": [
+        8,
+        9
+      ],
+      "nome": "Atalho",
+      "seFalhar": "",
+      "efeitosFalha": [],
+      "seAcertar": "Reduza a duração da viagem em 1 dia.",
+      "efeitosSucesso": [
+        {
+          "efeito": "dias",
+          "quem": "companhia",
+          "valor": -1
+        }
+      ],
+      "fadiga": 1
+    },
+    {
+      "facanha": [
+        10,
+        10
+      ],
+      "nome": "Encontro Fortuito",
+      "seFalhar": "",
+      "efeitosFalha": [],
+      "seAcertar": "Ninguém ganha Fadiga, e você improvisa um encontro que favorece a Companhia.",
+      "efeitosSucesso": [
+        {
+          "efeito": "semFadiga",
+          "quem": "todos",
+          "valor": 0
+        }
+      ],
+      "fadiga": 1
+    },
+    {
+      "facanha": "runa",
+      "nome": "Visão Alegre",
+      "seFalhar": "",
+      "efeitosFalha": [],
+      "seAcertar": "Todos na Companhia recuperam 1 de Esperança.",
+      "efeitosSucesso": [
+        {
+          "efeito": "esperanca",
+          "quem": "todos",
+          "valor": 1
+        }
+      ],
+      "fadiga": 0
+    }
+  ],
+  "sucessoEspecial": [
+    {
+      "nome": "Cancelar uma falha",
+      "descricao": "Se uma jogada de Perícia envolver vários jogadores, você ajuda outro Herói-jogador que falhou; a jogada fracassada é considerada um sucesso."
+    },
+    {
+      "nome": "Obter 1 sucesso adicional",
+      "descricao": "Se uma ação exigir que vários sucessos sejam alcançados, você obtém 1 sucesso adicional."
+    },
+    {
+      "nome": "Adquirir informação",
+      "descricao": "Você obtém informações adicionais, não necessariamente relacionadas à tarefa em questão."
+    },
+    {
+      "nome": "Agir em silêncio",
+      "descricao": "Você alcança seu objetivo silenciosamente ou sem atrair atenção de nenhuma outra forma."
+    },
+    {
+      "nome": "Se apressar",
+      "descricao": "Você conclui a tarefa em cerca de metade do tempo esperado."
+    },
+    {
+      "nome": "Ampliar influência",
+      "descricao": "Você influencia mais alvos que o previsto — cada ícone gasto corresponde a um alvo ou grupo adicional."
+    }
+  ],
+  "danoEspecialAdversario": [
+    {
+      "nome": "Agarrar",
+      "descricao": "O atacante segura o alvo — a vítima só pode lutar em posição de Vanguarda fazendo ataques de Briga. Heróis agarrados se libertam gastando um ícone de Sucesso de um ataque bem-sucedido."
+    },
+    {
+      "nome": "Golpe Pesado",
+      "descricao": "O ataque inflige uma perda adicional de Resistência igual ao Nível de Atributo do atacante. Sempre disponível a qualquer adversário."
+    },
+    {
+      "nome": "Perfurar",
+      "descricao": "O atacante faz um ataque bem mirado, modificando o resultado do Dado de Façanha da jogada de ataque em +2."
+    },
+    {
+      "nome": "Quebrar Escudo",
+      "descricao": "O ataque destrói o escudo do alvo, que perde o bônus de Bloqueio. Escudos com Recompensas ou qualidades mágicas não podem ser destruídos."
+    }
+  ],
+  "tarefasCombate": [
+    {
+      "postura": "vanguarda",
+      "nome": "Intimidar Inimigo",
+      "pericia": "fascinio"
+    },
+    {
+      "postura": "aberta",
+      "nome": "Inspirar Camaradas",
+      "pericia": "inducao"
+    },
+    {
+      "postura": "defensiva",
+      "nome": "Proteger Companheiro",
+      "pericia": "batalha"
+    },
+    {
+      "postura": "retaguarda",
+      "nome": "Preparar Tiro",
+      "pericia": "vigilancia"
+    }
+  ],
+  "estacoes": [
+    {
+      "id": "primavera",
+      "nome": "Primavera",
+      "hexagonosNaFalha": 2
+    },
+    {
+      "id": "verao",
+      "nome": "Verão",
+      "hexagonosNaFalha": 2
+    },
+    {
+      "id": "outono",
+      "nome": "Outono",
+      "hexagonosNaFalha": 1
+    },
+    {
+      "id": "inverno",
+      "nome": "Inverno",
+      "hexagonosNaFalha": 1
+    }
+  ],
+  "jogadaDeMarcha": {
+    "_fonte": "p. 110",
+    "pericia": "viagem",
+    "quemJoga": "O Guia da Companhia",
+    "naFalha": "O evento acontece 2 hexágonos adiante na Primavera e no Verão, e apenas 1 no Outono e no Inverno.",
+    "noSucesso": "O evento acontece 3 hexágonos adiante, mais 1 para cada ícone de Sucesso obtido.",
+    "chegada": "A jornada termina quando o resultado da Jogada de Marcha alcança ou supera os hexágonos que faltam para o destino."
+  },
+  "escalaDaJornada": [
+    {
+      "titulo": "Quanto vale um hexágono",
+      "texto": "O livro não mede a viagem em quilômetros, e sim em dias: conte 1 dia para cada hexágono do trajeto.",
+      "regra": "Some 1 dia a mais para cada hexágono de terreno difícil — colinas, bosques, pântanos e afins."
+    },
+    {
+      "titulo": "A Companhia a cavalo",
+      "texto": "Se todos viajam montados, a viagem rende bem mais.",
+      "regra": "Divida o total de dias pela metade, arredondando para cima. Só vale por estradas e bons caminhos: mata fechada não deixa cavalgar."
+    },
+    {
+      "titulo": "Marcha forçada",
+      "texto": "A Companhia pode marchar mais horas por dia do que ousaria normalmente.",
+      "regra": "Conte 1 dia a cada 2 hexágonos em vez de 1, mas cada herói acumula 1 ponto de Fadiga a mais por dia de marcha forçada."
+    },
+    {
+      "titulo": "Jornadas longas",
+      "texto": "Acima de 20 hexágonos, o trajeto não deve ser resolvido de uma vez.",
+      "regra": "Divida o itinerário em etapas e trate cada uma como uma viagem separada."
+    },
+    {
+      "titulo": "Locais Perigosos",
+      "texto": "Áreas sem hexágonos no mapa: florestas densas, passagens de montanha, pântanos traiçoeiros.",
+      "regra": "A Companhia para ao entrar e precisa enfrentar tantos Eventos quanto o valor de Perigo da área antes de sair. Depois, retoma as Jogadas de Marcha do primeiro hexágono fora dela."
+    },
+    {
+      "titulo": "Fadiga no fim da viagem",
+      "texto": "A Fadiga acumulada só é aliviada quando a jornada termina.",
+      "regra": "Quem tem montaria reduz primeiro pelo Vigor dela. Depois todos fazem uma jogada de VIAGEM: um sucesso tira 1 ponto, mais 1 por ícone. O que sobrar sai à razão de 1 por Descanso Prolongado em refúgio seguro."
+    }
+  ],
+  "narracaoDeEventos": [
+    {
+      "evento": "Infortúnio Terrível",
+      "tom": "A viagem cobra caro",
+      "oQueAconteceu": "Algo correu tão mal que a Companhia caminha exausta, e o alvo correu o risco de se ferir seriamente.",
+      "exemplos": [
+        "O Caçador se machucou quando a presa provou ser perigosa demais",
+        "O Batedor sofreu com o frio extremo",
+        "O Vigia caiu de uma árvore enquanto vigiava"
+      ],
+      "citacao": "Lentamente, eles se afastaram e logo estavam se esforçando demais. Em alguns lugares, a neve ia até a altura do peito."
+    },
+    {
+      "evento": "Desespero",
+      "tom": "A Sombra se faz sentir",
+      "oQueAconteceu": "A Companhia foi tão azarada a ponto de passar por uma provação terrível, provavelmente ligada à lenta ascensão da Sombra.",
+      "exemplos": [
+        "Tropeçaram numa área destruída",
+        "Descobriram os restos de outros viajantes assassinados por orcs",
+        "Sentiram a presença arrepiante de um espírito maligno",
+        "Testemunharam a passagem de algum servo poderoso do Inimigo"
+      ],
+      "citacao": "Ao norte, sul e leste, além da parede, a névoa era espessa, fria e branca. O ar estava silencioso, pesado e gélido."
+    },
+    {
+      "evento": "Escolhas Ruins",
+      "tom": "O peso de decidir",
+      "oQueAconteceu": "Falhar no teste causou muito sofrimento ou frustração ao alvo — a sensação de ter escolhido errado.",
+      "exemplos": [
+        "O Batedor não conseguia decidir o caminho certo e perdeu o sono procurando um bom trajeto",
+        "O Caçador vem se preocupando com as provisões escassas",
+        "O Vigia temia constantemente colocar a Companhia em perigo"
+      ],
+      "citacao": "— Você oferece a escolha a alguém que não faz isso bem — disse Aragorn. — Desde que passamos pelo Argonath minhas escolhas deram errado."
+    },
+    {
+      "evento": "Azar",
+      "tom": "Atraso e desgaste",
+      "oQueAconteceu": "Alguma adversidade fez a Companhia desacelerar, ou parar de vez, e o alvo sofreu mais com a Fadiga.",
+      "exemplos": [
+        "Não trouxeram o equipamento de viagem certo",
+        "As provisões não bastaram, e foi preciso caçar ou pescar",
+        "Tiveram que escolher um itinerário mais longo e mais difícil"
+      ],
+      "citacao": "— Corda! — murmurou. — Sem corda! E ontem à noite mesmo você disse a si mesmo: 'Sam, que tal um pouco de corda?'"
+    },
+    {
+      "evento": "Atalho",
+      "tom": "A estrada foi generosa",
+      "oQueAconteceu": "O sucesso do alvo permitiu que a Companhia progredisse mais rápido do que esperava.",
+      "exemplos": [
+        "O Vigia localizou um caminho mais curto",
+        "O Batedor abriu caminho de forma rápida e eficiente",
+        "A caça foi tão abundante que não foi preciso parar"
+      ],
+      "citacao": "Poderíamos economizar um quarto da distância se fizéssemos uma linha para a Balsa a partir de onde estamos."
+    },
+    {
+      "evento": "Encontro Fortuito",
+      "tom": "Alguém no caminho",
+      "oQueAconteceu": "A Companhia encontra alguém que se mostra útil nas circunstâncias atuais.",
+      "exemplos": [
+        "Outros viajantes, ou habitantes amigáveis da região atravessada",
+        "Quem lhes dá comida, água ou instruções particularmente precisas",
+        "Ou, se você quiser algo maior: um personagem importante, o Patrono da Companhia"
+      ],
+      "citacao": "…porque encontrei Thorin Escudo de Carvalho uma noite às vésperas da primavera em Bri. Um encontro fortuito, como dizemos na Terra Média."
+    },
+    {
+      "evento": "Visão Alegre",
+      "tom": "A magia sutil da Terra Média",
+      "oQueAconteceu": "Descreva uma ocorrência excepcional, ligada à magia sutil da Terra Média e de seus habitantes, capaz de elevar o espírito de quem a vê.",
+      "exemplos": [
+        "A passagem de uma companhia de Elfos Errantes",
+        "Uma congregação de Grandes Águias voando bem alto",
+        "A presença de um espírito benevolente numa clareira ou cachoeira",
+        "O encontro casual com um dos Sábios e Poderosos"
+      ],
+      "citacao": "— Venha comigo, Frodo! — gritou o anão, saltando da estrada. — Eu não gostaria que você se fosse sem ver Kheled-zâram."
+    }
+  ],
+  "modificadoresDoEvento": [
+    {
+      "id": "estrada",
+      "nome": "Ao longo de uma estrada",
+      "efeito": "+1d",
+      "dados": 1
+    },
+    {
+      "id": "dificil",
+      "nome": "Em terreno difícil",
+      "efeito": "−1d",
+      "dados": -1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+.retrato {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--raio);
+  border: 1px solid var(--borda);
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.retrato img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* Recorta o excesso em vez de deformar: os retratos do livro têm proporções
+     bem diferentes entre si, e o Tom Bombadil é quase quadrado. */
+  object-fit: cover;
+  /* O interesse costuma estar no alto — o rosto. */
+  object-position: center 22%;
+}
+
+/* Na grade de Culturas a imagem encabeça o cartão, coladinha na borda. */
+.retrato.topo-do-cartao {
+  border: none;
+  border-bottom: 1px solid var(--borda);
+  border-radius: var(--raio) var(--raio) 0 0;
+  margin: -11px -13px 9px;
+  width: auto;
+}
+
+/* No cartão do Patrono ela fica ao lado do texto. */
+.retrato.lado {
+  width: 132px;
+  flex: none;
+}

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dados/
+*.tmp
+
+# O PDF do livro fica de fora do controle de versão
+*.pdf
+
+# Os mapas são extraídos do PDF; quem clonar roda scripts/extrair_mapas.py
+public/mapas/
+
+# Empacotamento
+instaladores/
+electron/servidor.mjs
+
+# Imagens extraídas do livro, ou do acervo do dono da mesa
+public/patronos/
+public/culturas/

@@ -1,0 +1,1031 @@
+{
+  "_fonte": "O Um Anel 2a ed., Cap. 8 - O Historiador, secao Adversarios",
+  "_nota": "Numeros extraidos por scripts/extrair_adversarios.py; Habilidades Mortais por scripts/completar_habilidades.py, que le o PDF por blocos para respeitar as duas colunas; grupo e subgrupo por scripts/agrupar_adversarios.py, a partir dos titulos do Capitulo 8.",
+  "adversarios": [
+    {
+      "id": "saqueador-sulista",
+      "nome": "Saqueador Sulista",
+      "grupo": "Homens Malignos",
+      "subgrupo": "Sulistas Hostis",
+      "tipoVontade": "determinacao",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 16,
+      "poder": 1,
+      "bloqueio": 1,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Machado",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 18,
+          "especiais": []
+        },
+        {
+          "nome": "Lança Curta",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Povo Feroz. Gaste 1 ponto de Determinação para ganhar (1d) e faça a jogada de ataque ser Favorecida."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Sagaz",
+        "Endurecido"
+      ]
+    },
+    {
+      "id": "campeao-sulista",
+      "nome": "Campeão Sulista",
+      "grupo": "Homens Malignos",
+      "subgrupo": "Sulistas Hostis",
+      "tipoVontade": "determinacao",
+      "vontade": 5,
+      "atributo": 5,
+      "resistencia": 20,
+      "poder": 1,
+      "bloqueio": 2,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Lança",
+          "nivel": 3,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Machado de Haste Longa",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 18,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Povo Feroz. Gaste 1 ponto de Determinação para ganhar (1d) e faça a jogada de ataque ser Favorecida."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Cruel",
+        "Resistente"
+      ]
+    },
+    {
+      "id": "salteador",
+      "nome": "Salteador",
+      "grupo": "Homens Malignos",
+      "subgrupo": "Rufiões",
+      "tipoVontade": "determinacao",
+      "vontade": 2,
+      "atributo": 2,
+      "resistencia": 8,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Cassetete",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 12,
+          "especiais": []
+        },
+        {
+          "nome": "Arco",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medroso. Quando afetado pela tarefa de combate Intimidar Inimigo, a criatura também perde 1 de Determinação."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Ligeiro",
+        "Cauteloso"
+      ]
+    },
+    {
+      "id": "chefe-rufiao",
+      "nome": "Chefe Rufião",
+      "grupo": "Homens Malignos",
+      "subgrupo": "Rufiões",
+      "tipoVontade": "determinacao",
+      "vontade": 3,
+      "atributo": 3,
+      "resistencia": 12,
+      "poder": 1,
+      "bloqueio": 1,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Espada Curta",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 16,
+          "especiais": []
+        },
+        {
+          "nome": "Arco",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Grito de Triunfo. Gaste 1 de Determinação para restaurar 1 de Determinação em todos os outros Rufiões na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Implacável",
+        "Sigiloso"
+      ]
+    },
+    {
+      "id": "ladrao-de-estrada",
+      "nome": "Ladrão De Estrada",
+      "grupo": "Homens Malignos",
+      "subgrupo": "Rufiões",
+      "tipoVontade": "determinacao",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 16,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Lança",
+          "nivel": 3,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Arco",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Determinação para tornar a jogada de ataque Desfavorecida."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Ágil",
+        "Vingativo"
+      ]
+    },
+    {
+      "id": "chefe-grande-orc",
+      "nome": "Chefe Grande Orc",
+      "grupo": "Orcs",
+      "subgrupo": "Grandes Orcs",
+      "tipoVontade": "odio",
+      "vontade": 7,
+      "atributo": 7,
+      "resistencia": 48,
+      "poder": 2,
+      "bloqueio": 3,
+      "armadura": 4,
+      "ataques": [
+        {
+          "nome": "Cimitarra Pesada",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 18,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Lança de Ponta Larga",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 16,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Força Horrível. Se a criatura acertou um Golpe Perfurante em um ataque de combate corpo a corpo, gaste 1 de Ódio para fazer o teste de Proteção do alvo ser Desfavorecido. Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Ódio para tornar a jogada de ataque Desfavorecida. Grito de Triunfo. Gaste 1 de Ódio para restaurar 1 de Ódio para todos os outros orcs na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Bravo",
+        "Astuto"
+      ]
+    },
+    {
+      "id": "guarda-costas-grande-orc",
+      "nome": "Guarda-Costas Grande Orc",
+      "grupo": "Orcs",
+      "subgrupo": "Grandes Orcs",
+      "tipoVontade": "odio",
+      "vontade": 6,
+      "atributo": 6,
+      "resistencia": 24,
+      "poder": 2,
+      "bloqueio": 2,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Machado Orc",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 18,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Lança de Ponta Larga",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 16,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Resistência Hedionda. Quando um ataque inflige dano à criatura que faria sua Resistência cair a zero, ele causa um Golpe Perfurante ao invés disso. Então, se a criatura ainda estiver viva, retorna com sua Resistência no valor total."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Feroz",
+        "Cauteloso"
+      ]
+    },
+    {
+      "id": "guarda-orc",
+      "nome": "Guarda Orc",
+      "grupo": "Orcs",
+      "subgrupo": "Orcs do Norte",
+      "tipoVontade": "odio",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 16,
+      "poder": 1,
+      "bloqueio": 2,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Cimitarra",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 16,
+          "especiais": []
+        },
+        {
+          "nome": "Lança",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [],
+      "revisar": false,
+      "caracteristicas": [
+        "Forte",
+        "Vigilante"
+      ]
+    },
+    {
+      "id": "soldado-orc",
+      "nome": "Soldado Orc",
+      "grupo": "Orcs",
+      "subgrupo": "Orcs do Norte",
+      "tipoVontade": "odio",
+      "vontade": 3,
+      "atributo": 3,
+      "resistencia": 12,
+      "poder": 1,
+      "bloqueio": 1,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Cimitarra",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 16,
+          "especiais": []
+        },
+        {
+          "nome": "Lança",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Covarde. Quando afetada pela tarefa de combate Intimidar Inimigo, a criatura também perde 1 de Ódio."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Rebelde",
+        "Vingativo"
+      ]
+    },
+    {
+      "id": "arqueiro-goblin",
+      "nome": "Arqueiro Goblin",
+      "grupo": "Orcs",
+      "subgrupo": "Orcs do Norte",
+      "tipoVontade": "odio",
+      "vontade": 2,
+      "atributo": 2,
+      "resistencia": 8,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Arco de Chifre",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Faca Serrilhada",
+          "nivel": 2,
+          "dano": 2,
+          "ferimento": 14,
+          "especiais": []
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medroso. Quando afetado pela tarefa de combate Intimidar Inimigo, a criatura também perde 1 de Ódio. Veneno de Orc. Se um ataque resultar em um Ferimento, o alvo também está envenenado (consulte a página 134 para os efeitos do veneno)."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Astuto",
+        "Olhar Aguçado"
+      ]
+    },
+    {
+      "id": "chefe-orc",
+      "nome": "Chefe Orc",
+      "grupo": "Orcs",
+      "subgrupo": "Orcs do Norte",
+      "tipoVontade": "odio",
+      "vontade": 5,
+      "atributo": 5,
+      "resistencia": 20,
+      "poder": 1,
+      "bloqueio": 3,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Cimitarra",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 16,
+          "especiais": []
+        },
+        {
+          "nome": "Lança",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurante"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Grande Salto. Gaste 1 de Ódio para atacar qualquer Herói-jogador, em qualquer posição de combate, incluindo na Retaguarda. Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Ódio para tornar a jogada de ataque Desfavorecida. Grito de Triunfo. Gaste 1 de Ódio para restaurar 1 de Ódio para todos os outros Orcs na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Cruel",
+        "Endurecido"
+      ]
+    },
+    {
+      "id": "grande-troll-das-cavernas",
+      "nome": "Grande Troll Das Cavernas",
+      "grupo": "Trolls",
+      "subgrupo": "Trolls das Cavernas",
+      "tipoVontade": "odio",
+      "vontade": 10,
+      "atributo": 10,
+      "resistencia": 80,
+      "poder": 2,
+      "bloqueio": 0,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Esmagamento",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 12,
+          "especiais": [
+            "Agarrar"
+          ]
+        },
+        {
+          "nome": "Mordida",
+          "nivel": 2,
+          "dano": 6,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Causar Medo. Gaste 1 de Ódio para fazer com que todos os Heróis-jogadores à vista ganhem 2 pontos de Sombra (Pavor). Aqueles que falham em seu teste de Sombra estão assustados e não podem gastar Esperança pelo resto da luta. Pele Grossa. Gaste 1 ponto de ódio para ganhar (2d) em uma jogada de Proteção."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Bruto",
+        "Perverso"
+      ]
+    },
+    {
+      "id": "troll-das-cavernas-furtivo",
+      "nome": "Troll Das Cavernas Furtivo",
+      "grupo": "Trolls",
+      "subgrupo": "Trolls das Cavernas",
+      "tipoVontade": "odio",
+      "vontade": 6,
+      "atributo": 6,
+      "resistencia": 50,
+      "poder": 2,
+      "bloqueio": 0,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Tacape",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 16,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Mordida",
+          "nivel": 2,
+          "dano": 6,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Habitante das Trevas. Todos as jogadas de ataque são Favorecidas enquanto na escuridão. Medo de Fogo. A criatura perde 1 de Ódio no início de cada rodada em que está envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro item em chamas. Pele Grossa. Gaste 1 ponto de ódio para ganhar (2d) em uma jogada de Proteção."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Furtivo",
+        "Cauteloso"
+      ]
+    },
+    {
+      "id": "troll-de-pedra-ladrao",
+      "nome": "Troll De Pedra Ladrão",
+      "grupo": "Trolls",
+      "subgrupo": "Trolls de Pedra",
+      "tipoVontade": "odio",
+      "vontade": 8,
+      "atributo": 8,
+      "resistencia": 60,
+      "poder": 2,
+      "bloqueio": 0,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Tacape",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 16,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Esmagamento",
+          "nivel": 2,
+          "dano": 6,
+          "ferimento": 12,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Asco (Anões). Ao lutar contra Anões, todas as jogadas da criatura são Favorecidas. Força Horrível. Se a criatura causar um Golpe Perfurante, gaste 1 de Ódio para fazer a jogada de Proteção do alvo ser Desfavorecida."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Faminto",
+        "Irritável"
+      ]
+    },
+    {
+      "id": "troll-de-pedra-chefe",
+      "nome": "Troll De Pedra Chefe",
+      "grupo": "Trolls",
+      "subgrupo": "Trolls de Pedra",
+      "tipoVontade": "odio",
+      "vontade": 9,
+      "atributo": 9,
+      "resistencia": 70,
+      "poder": 2,
+      "bloqueio": 0,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Tacape",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 16,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Esmagamento",
+          "nivel": 2,
+          "dano": 6,
+          "ferimento": 12,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Asco (Anões). Ao lutar contra Anões, todas as jogadas da criatura são Favorecidas. Força Horrível. Se a criatura causar um Golpe Perfurante, gaste 1 de Ódio para fazer a jogada de Proteção do alvo ser Desfavorecida. Grito de Triunfo. Gaste 1 de Ódio para restaurar 1 de Ódio para todos os outros Trolls na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Cruel",
+        "Suspeito"
+      ]
+    },
+    {
+      "id": "aparicao-tumular",
+      "nome": "Aparição Tumular",
+      "grupo": "Mortos-Vivos",
+      "subgrupo": "Aparições",
+      "tipoVontade": "odio",
+      "vontade": 6,
+      "atributo": 6,
+      "resistencia": 24,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Espada Antiga",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 16,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Toque Gélido",
+          "nivel": 2,
+          "dano": 6,
+          "ferimento": 12,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Habitante das Trevas. Todos as jogadas de ataque são Favorecidas enquanto na escuridão. Feitiços Terríveis. Gaste 1 de Ódio para fazer um Herói-jogador ganhar 3 pontos de Sombra (Feitiçaria). Os alvos que falhem no teste de Sombra ou que estão Arrasados ficam inconscientes e podem ser despertados apenas com uma jogada de MÚSICA. Caso contrário, acordam depois de uma hora. Aversão à Luz do Sol. A criatura perde 1 de Ódio no começo de cada rodada em que é exposta à luz total do sol. ESPECTROS Diz-se que muitos que lutaram nas guerras contra Angmar foram vítimas da Sombra Negra, uma doença terrível espalhada pelos Nazgûl. Muitos não pereceram e, ao invés disso, foram lentamente consumidos por ela. Espectros são criaturas que já foram seres vivos, mas cujas vidas foram consumidas por feitiçaria ou por outro poder maligno. Agora são mortos-vivos, e habitam tanto mundo vivo quanto o mundo dos espectros. Os espectros mantêm uma forma física, embora parcialmente desbotada e, portanto, resistente a danos. Vá embora, se você não for amortal! Se for vivo ou morto-vivo sombrio, irei golpear-lhe caso o toque."
+        }
+      ],
+      "revisar": true,
+      "caracteristicas": [
+        "Astuto",
+        "Vingativo"
+      ]
+    },
+    {
+      "id": "espectro-mortal",
+      "nome": "Espectro Mortal",
+      "grupo": "Mortos-Vivos",
+      "subgrupo": "Espectros",
+      "tipoVontade": "odio",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 16,
+      "poder": 1,
+      "bloqueio": 1,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Lâmina Enferrujada",
+          "nivel": 3,
+          "dano": 4,
+          "ferimento": 16,
+          "especiais": []
+        },
+        {
+          "nome": "Lança Cruel",
+          "nivel": 2,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Habitante das Trevas. Todas as jogadas de ataque são Favorecidas enquanto está na escuridão. Medo de Fogo. A Senhora Elwen perde 1 de Ódio no início de cada rodada em que está envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro tipo de item em chamas. Não-viva. Gaste 1 de Ódio para cancelar um Ferimento ou cancelar um dano que levaria Elwen a zero de Resistência. Além disso, ela não é afetada por Intimidar Inimigo, a menos que um sucesso Mágico seja obtido. Causar Medo. Gaste 1 de Ódio para fazer com que todos os Heróis-jogadores à vista ganhem 3 pontos de Sombra (Pavor). Aqueles que falham no teste de Sombra se perdem na névoa e não podem se juntar aos outros até a próxima rodada. TUTORIAL — CONSTRUINDO O CLÍMAX O confronto com Elwen pode ser executado de muitas maneiras diferentes, novamente com base no que os jogadores escolhem fazer. O Historiador pode fazer com que ela apareça como um fantasma, no meio da noite, enquanto os Heróis-jogadores estão dormindo (esperamos que com alguém de guarda), ou eles podem vê-la de longe, descendo as escadas da torre, e depois se virando para eles, lenta mas inexoravelmente. As ruínas da cidade oferecem muitos esconderijos, caso os Heróis-jogadores optem por ficar longe dela, mas não serão capazes de se aproximar da Torre sem combatê-la. Além disso, ela parece possuir uma capacidade incrível de sentir onde os Heróis-jogadores se escondem. Elwen tenta separar os Heróis-jogadores, usando o efeito de sua habilidade Causar Medo, e então os ataca um por um. A MALDIÇÃO DA SENHORA ELWEN: se os Heróis-jogadores conseguirem matar o Espectro Mortal (reduzindo-a a zero de Resistência, ou Ferindo-a duas vezes), terão por um momento uma visão de uma alta senhora numenoriana, de armadura completa, linda, mas terrível — ela olha para os Heróis-jogadores e depois grita! APÊNDICE À medida que recuperam os sentidos um momento depois, descobrem que Elwen se foi, apenas para retornar em algum momento depois, totalmente restaurada e pronta para lutar (quando o Historiador considerar mais apropriado para um efeito dramático). Durante o tempo necessário para que ela retorne, a luz no topo da Torre da Estrela se intensifica (é a pedra na coroa de Hadirion, o foco da maldição). A Senhora Elwen pode finalmente descansar em definitivo se a coroa pregada na cabeça de Hadirion for removida (veja a seguir). Quando isso acontece, Elwen recupera sua beleza perdida por um instante — então, seu corpo se desintegra em pó. A maldição foi removida. A TORRE DA ESTRELA Além dos Salões Malditos, a Torre da Estrela se eleva. Construído de uma pedra mais resistente e antiga do que o resto das ruínas, provou ser impermeável ao poder que destruiu este lugar séculos atrás, e o próprio tempo foi incapaz de derrubá-lo. Apenas seu andar mais alto foi danificado na guerra, e seu trabalho de pedra irregular faz com que pareça uma mão com dedos atrofiados. É aqui no topo da torre que jazem os restos mortais do Senhor Hadirion, um corpo mumificado amarrado em um trono podre de madeira, com uma coroa de metal pregada em sua cabeça. Uma joia azul brilhante está na coroa, com sua luz visível por quilômetros e quilômetros. Se a coroa for removida da testa de Hadirion, a maldição é quebrada (veja A Maldição de Senhora Elwen) e o corpo mumificado do senhor dúnedain finalmente é reduzido a pó. Até aquele momento, Elwen continua a assombrar as ruínas da cidade e do castelo, atacando todos à vista, até que nenhuma alma viva permaneça para lembrá-la do que perdeu... UM TESOURO MAIOR: uma vez que a maldição é removida, os Heróis-jogadores têm tempo para procurar nas ruínas. No piso térreo da torre, escondido por detritos, há um alçapão. Ele leva a uma câmara subterrânea, provavelmente usada como masmorra no passado. A masmorra contém o que equivale a um tesouro maior (consulte a página 158 para as regras sobre Tesouro)."
+        }
+      ],
+      "revisar": true,
+      "caracteristicas": [
+        "Ágil",
+        "Cauteloso"
+      ]
+    },
+    {
+      "id": "habitantes-dos-pantanos",
+      "nome": "Habitantes Dos Pântanos",
+      "grupo": "Mortos-Vivos",
+      "subgrupo": "Espectros",
+      "tipoVontade": "odio",
+      "vontade": 3,
+      "atributo": 3,
+      "resistencia": 12,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Mordida",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Garras",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medo de Fogo. A criatura perde 1 de Ódio no início de cada rodada em que está envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro tipo de item em chamas. Aversão à Luz do Sol. A criatura perde 1 de Ódio no começo de cada rodada em que é exposta à luz total do sol."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Feroz",
+        "Furtivo"
+      ]
+    },
+    {
+      "id": "lobo-selvagem",
+      "nome": "Lobo Selvagem",
+      "grupo": "Lobos dos Ermos",
+      "subgrupo": "Wargs",
+      "tipoVontade": "odio",
+      "vontade": 3,
+      "atributo": 3,
+      "resistencia": 12,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Presas",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurante"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medo de Fogo. A criatura perde 1 de Ódio no início de cada rodada em que está envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro tipo de item em chamas. Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Ódio para tornar a jogada de ataque Desfavorecida."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Olhar Aguçado",
+        "Soturno"
+      ]
+    },
+    {
+      "id": "lobo-chefe",
+      "nome": "Lobo Chefe",
+      "grupo": "Lobos dos Ermos",
+      "subgrupo": "Wargs",
+      "tipoVontade": "odio",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 16,
+      "poder": 1,
+      "bloqueio": 0,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Presas",
+          "nivel": 3,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurante"
+          ]
+        },
+        {
+          "nome": "Garras",
+          "nivel": 2,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medo de Fogo. A criatura perde 1 de Ódio no início de cada rodada em que está envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro tipo de item em chamas. Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Ódio para tornar a jogada de ataque Desfavorecida. Uivo de Triunfo. Gaste 1 de Ódio para restaurar 1 de Ódio para todos os outros wargs na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Rápido",
+        "Violento"
+      ]
+    },
+    {
+      "id": "cao-de-sauron",
+      "nome": "Cão De Sauron",
+      "grupo": "Lobos dos Ermos",
+      "subgrupo": "Lobisomens",
+      "tipoVontade": "odio",
+      "vontade": 5,
+      "atributo": 5,
+      "resistencia": 20,
+      "poder": 2,
+      "bloqueio": 1,
+      "armadura": 2,
+      "ataques": [
+        {
+          "nome": "Presas",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Garras",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 14,
+          "especiais": [
+            "Agarrar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Ferimento Letal. Alvos Feridos fazem uma jogada Desfavorecida de dado de Façanha para determinar a gravidade de seu ferimento. Resistência Hedionda. Quando um ataque inflige dano à criatura que a faria cair a Resistência zero, ele causa um Golpe Perfurante ao invés disso. Então, se a criatura ainda estiver viva, ela retorna com sua Resistência no valor total. Causar Medo. Gaste 1 de Ódio para fazer com que todos os Heróis-jogadores à vista ganhem 3 pontos de Sombra (Pavor). Aqueles que falham em seu teste de Sombra estão assustados e não podem gastar Esperança pelo resto da luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Astuto",
+        "Feroz"
+      ]
+    },
+    {
+      "id": "o-rei-das-aparicoes",
+      "nome": "O Rei Das Aparições",
+      "grupo": "Adversários Nomeados",
+      "subgrupo": "Capítulo 9: O Mundo",
+      "tipoVontade": "odio",
+      "vontade": 9,
+      "atributo": 9,
+      "resistencia": 45,
+      "poder": 2,
+      "bloqueio": 0,
+      "armadura": 4,
+      "ataques": [
+        {
+          "nome": "Espada Antiga",
+          "nivel": 3,
+          "dano": 5,
+          "ferimento": 18,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Toque Gélido",
+          "nivel": 3,
+          "dano": 6,
+          "ferimento": 12,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Mais Escuro que a Escuridão. Gaste 1 de Ódio para invocar uma escuridão sobrenatural. Heróis-jogadores em combate corpo a corpo perdem (2d) em seu primeiro ataque contra a criatura, enquanto ataques à distância perdem (2d) durante toda a luta. Habitante das Trevas. Todos as jogadas de ataque são Favorecidas enquanto na escuridão. Feitiços Terríveis. Gaste 1 de Ódio para fazer um Herói-jogador ganhar 3 pontos de Sombra (Feitiçaria). Os alvos que falham no teste de Sombra ou que estão Arrasados ficam inconscientes e podem ser despertados apenas com uma jogada de MÚSICA. Caso contrário, acordam depois de uma hora. Aversão à Luz do Sol. A criatura perde 1 de Ódio no começo de cada rodada em que é exposta à luz total do sol."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Astuto",
+        "Feroz",
+        "Vingativo"
+      ]
+    },
+    {
+      "id": "burzgul",
+      "nome": "Búrzgul",
+      "grupo": "Adversários Nomeados",
+      "subgrupo": "Capítulo 9: O Mundo",
+      "tipoVontade": "odio",
+      "vontade": 5,
+      "atributo": 5,
+      "resistencia": 22,
+      "poder": 1,
+      "bloqueio": 3,
+      "armadura": 3,
+      "ataques": [
+        {
+          "nome": "Cimitarra",
+          "nivel": 3,
+          "dano": 3,
+          "ferimento": 16,
+          "especiais": [
+            "Quebrar Escudo"
+          ]
+        },
+        {
+          "nome": "Lança",
+          "nivel": 2,
+          "dano": 3,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Veneno de Orc. Se um ataque resultar em um Ferimento, o alvo também está envenenado (consulte a página 134 para os efeitos do veneno). Velocidade de Serpente. Quando alvo de um ataque, gaste 1 de Ódio para tornar a jogada de ataque Desfavorecida. Grito de Triunfo. Gaste 1 de Ódio para restaurar 1 de Ódio para todos os outros orcs na luta."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Cruel",
+        "Olhar Aguçado"
+      ]
+    },
+    {
+      "id": "cinzas",
+      "nome": "Cinzas",
+      "grupo": "Adversários Nomeados",
+      "subgrupo": "Capítulo 9: O Mundo",
+      "tipoVontade": "odio",
+      "vontade": 4,
+      "atributo": 4,
+      "resistencia": 20,
+      "poder": 1,
+      "bloqueio": 2,
+      "armadura": 1,
+      "ataques": [
+        {
+          "nome": "Presas",
+          "nivel": 3,
+          "dano": 4,
+          "ferimento": 14,
+          "especiais": [
+            "Perfurar"
+          ]
+        },
+        {
+          "nome": "Garras",
+          "nivel": 2,
+          "dano": 5,
+          "ferimento": 14,
+          "especiais": []
+        }
+      ],
+      "habilidades": [
+        {
+          "nome": "",
+          "texto": "Medo de Fogo. A criatura perde 1 de Ódio no início de cada rodada quando estiver envolvida em combate corpo a corpo com um adversário empunhando uma tocha ou outro tipo de item em chamas. Ataque Selvagem. Gaste 1 de Ódio após um ataque de Presas para fazer imediatamente um ataque de Garras no mesmo alvo."
+        }
+      ],
+      "revisar": false,
+      "caracteristicas": [
+        "Astuto",
+        "Ágil"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+:root {
+  --tinta: #1b1611;
+  --pergaminho: #efe4cf;
+  --pergaminho-claro: #f7efe0;
+  --borda: #c9b696;
+  --borda-forte: #a08c68;
+  --ouro: #8a6a24;
+  --ouro-claro: #b8912f;
+  --sangue: #8c2f22;
+  --sombra: #3d2f4a;
+  --verde: #3f5d3a;
+  --tenue: #6d6153;
+
+  --fonte-titulo: 'Trajan Pro', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --fonte-texto: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --fonte-ui: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --raio: 3px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte-ui);
+  color: var(--tinta);
+  background: #241d15;
+  background-image:
+    radial-gradient(ellipse at top, rgba(138, 106, 36, 0.18), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(61, 47, 74, 0.25), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* ---------- estrutura ---------- */
+
+.pagina {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 16px 22px 60px;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 22px;
+  background: linear-gradient(180deg, #2f2519, #241c13);
+  border-bottom: 2px solid var(--ouro);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.topo h1 {
+  font-size: 19px;
+  color: var(--ouro-claro);
+  text-transform: uppercase;
+}
+
+.topo nav {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.topo nav a {
+  color: var(--pergaminho);
+  text-decoration: none;
+  padding: 6px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--raio);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.topo nav a:hover {
+  border-color: var(--borda-forte);
+}
+
+.topo nav a.ativo {
+  background: var(--ouro);
+  color: #1b1611;
+  font-weight: 600;
+}
+
+.sinal {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--borda);
+}
+
+.sinal::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sangue);
+}
+
+.sinal.ligado::before {
+  background: #5c9b4a;
+  box-shadow: 0 0 6px #5c9b4a;
+}
+
+/* ---------- painel de pergaminho ---------- */
+
+.painel {
+  background: var(--pergaminho);
+  border: 1px solid var(--borda-forte);
+  border-radius: var(--raio);
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.4);
+  padding: 14px 16px;
+}
+
+.painel > header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  border-bottom: 1px solid var(--borda);
+  padding-bottom: 7px;
+  margin-bottom: 12px;
+}
+
+.painel > header h2,
+.painel > header h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ouro);
+}
+
+.painel > header .direita {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--tenue);
+}
+
+/* ---------- controles ---------- */
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.campo > label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--tenue);
+  font-weight: 600;
+}
+
+input[type='text'],
+input[type='number'],
+select,
+textarea {
+  background: var(--pergaminho-claro);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 5px 7px;
+  width: 100%;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--ouro-claro);
+  outline-offset: -1px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 70px;
+  font-family: var(--fonte-texto);
+  line-height: 1.5;
+}
+
+.botao {
+  background: linear-gradient(180deg, #3a2e1f, #2a2116);
+  color: var(--pergaminho);
+  border: 1px solid var(--ouro);
+  border-radius: var(--raio);
+  padding: 6px 13px;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+}
+
+.botao:hover {
+  background: linear-gradient(180deg, #4a3b28, #362a1c);
+}
+
+.botao:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.botao.claro {
+  background: var(--pergaminho-claro);
+  color: var(--tinta);
+  border-color: var(--borda-forte);
+}
+
+.botao.claro:hover {
+  background: #fff8ea;
+}
+
+.botao.perigo {
+  border-color: var(--sangue);
+  color: #e8b6ac;
+}
+
+.botao.pequeno {
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+/* ---------- utilidades ---------- */
+
+.linha {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.colunas {
+  display: grid;
+  gap: 14px;
+}
+
+.espaco {
+  margin-left: auto;
+}
+
+.tenue {
+  color: var(--tenue);
+  font-size: 12px;
+}
+
+.vazio {
+  color: var(--tenue);
+  font-style: italic;
+  padding: 14px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/*
+ * A versao no canto do cabecalho. Discreta de proposito: serve para conferir
+ * qual build esta instalado quando alguma coisa nao bate com o esperado.
+ */
+.versao {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--tenue);
+  padding-left: 10px;
+  margin-left: 2px;
+  border-left: 1px solid rgba(239, 228, 207, 0.18);
+}

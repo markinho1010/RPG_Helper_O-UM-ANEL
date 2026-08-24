@@ -1,0 +1,46 @@
+# Instalador da Ficha do Jogador.
+#
+# Aplicacao autonoma: nao sobe servidor, nao abre porta, nao precisa de
+# node_modules em tempo de execucao. Por isso o pacote leva apenas o main do
+# Electron e os arquivos estaticos do app do jogador.
+appId: com.leohorodenko.oumanel.jogador
+productName: O Um Anel - Ficha do Jogador
+copyright: Auxiliar de mesa para O Um Anel 2a edicao
+
+directories:
+  output: instaladores/jogador
+  buildResources: build
+
+# O `name` decide a pasta de dados do usuario. Sem um proprio, os dois
+# aplicativos dividiriam a mesma pasta: a ficha guardada aqui esbarraria no
+# estado do Historiador, e os dois brigariam pelo cache do Electron.
+extraMetadata:
+  name: oum-jogador
+  main: electron/jogador.cjs
+
+files:
+  - package.json
+  - electron/jogador.cjs
+  - dist/**
+  # Nada de node_modules: o express e o ws sao do Historiador, e esta ponta nao
+  # carrega nada em tempo de execucao alem do proprio Electron.
+  - '!node_modules/**/*'
+  # O que e do Historiador nao entra: a porta de entrada, a aplicacao dele, e o
+  # Mapa da Jornada — o da grade hexagonal, com as Areas Perigosas numeradas.
+  # O Mapa dos Jogadores fica, porque a ficha agora o mostra.
+  - '!dist/index.html'
+  - '!dist/historiador.html'
+  - '!dist/assets/historiador-*'
+  - '!dist/mapas/mapa-da-jornada.jpg'
+
+win:
+  target: nsis
+  icon: build/icone-jogador.ico
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: Ficha do Jogador
+  artifactName: OUmAnel-FichaDoJogador-${version}-instalador.${ext}
+  uninstallDisplayName: O Um Anel - Ficha do Jogador

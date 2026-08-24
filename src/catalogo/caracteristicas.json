@@ -1,0 +1,107 @@
+{
+  "_fonte": "O Um Anel 2a ed., Cap. 4 - Lista de Caracteristicas Notaveis, p. 67-69; a regra de invocar em p. 67, e o efeito de Inspirado em p. 21",
+  "_nota": "Sao 24 no total. Outras seis sao exclusivas dos Chamados e ficam em opcoes.json.",
+  "comoInvocar": {
+    "titulo": "Invocar numa jogada",
+    "regra": "Invoque numa jogada de Perícia em que essa qualidade plausivelmente ajude e você fica Inspirado: gastar 1 de Esperança rende (2d) em vez de (1d), no lugar do habitual. Quem julga se cabe na cena é o Historiador.",
+    "quando": "Só vale se, pela descrição da característica, for razoável alguém com essa qualidade se sair melhor do que alguém sem ela."
+  },
+  "caracteristicas": [
+    {
+      "nome": "Ágil",
+      "texto": "Você se move com velocidade e é rápido para agir."
+    },
+    {
+      "nome": "Alegre",
+      "texto": "Seu espírito não é facilmente desencorajado, e você pode encontrar luz nas sombras mais escuras."
+    },
+    {
+      "nome": "Alto",
+      "texto": "Você se ergue acima da maioria do seu povo."
+    },
+    {
+      "nome": "Ansioso",
+      "texto": "Você fica repleto de emoção e impaciência quando um empreendimento desperta seu interesse."
+    },
+    {
+      "nome": "Astuto",
+      "texto": "Sua esperteza é aguçada e você está pronto para usá-la a seu favor."
+    },
+    {
+      "nome": "Belo",
+      "texto": "Você é considerado atraente pela maioria das pessoas, mesmo por aqueles que não pertencem ao seu povo."
+    },
+    {
+      "nome": "Bravo",
+      "texto": "Você confia em suas capacidades a ponto de não se intimidar facilmente, colocando-se prontamente diante do perigo."
+    },
+    {
+      "nome": "Cauteloso",
+      "texto": "Você está sempre atento ao seu entorno e observa o discurso e o comportamento de estranhos."
+    },
+    {
+      "nome": "Eloquente",
+      "texto": "Seu discurso e suas maneiras são naturalmente agradáveis e respeitosos, e suas palavras raramente provocam ofensa."
+    },
+    {
+      "nome": "Feroz",
+      "texto": "Quando for provocado, ou quando achar necessário, você pode permitir que seu lado selvagem apareça."
+    },
+    {
+      "nome": "Fiel",
+      "texto": "Você é firmemente dedicado aos ideais ou indivíduos que escolheu seguir, e sua lealdade inabalável muitas vezes o apoia em seus atos."
+    },
+    {
+      "nome": "Generoso",
+      "texto": "Você dá com as mãos e o coração abertos, sempre atento às necessidades dos outros."
+    },
+    {
+      "nome": "Honrado",
+      "texto": "Você acredita em agir de forma justa e fazer o que é moralmente certo."
+    },
+    {
+      "nome": "Inquisitivo",
+      "texto": "Sua natureza curiosa é facilmente despertada, muitas vezes pelo que não é da sua conta. Em compensação, você não se deixa enganar pelas aparências."
+    },
+    {
+      "nome": "Nobre",
+      "texto": "Seu porte digno desperta sentimentos de reverência e respeito nos espectadores."
+    },
+    {
+      "nome": "Olhar Aguçado",
+      "texto": "A qualidade de sua visão supera a da maioria das pessoas."
+    },
+    {
+      "nome": "Orgulhoso",
+      "texto": "Você tem seus feitos e realizações, ou os do seu povo, em alta estima."
+    },
+    {
+      "nome": "Paciente",
+      "texto": "Você demora a perder a paciência e lida com tolices, atrasos ou mesmo dificuldades sem reclamar."
+    },
+    {
+      "nome": "Rústico",
+      "texto": "Seus caminhos são simples, alguns diriam até grosseiros, mas você sabe que nem tudo que reluz é necessariamente ouro."
+    },
+    {
+      "nome": "Severo",
+      "texto": "Você possui uma natureza austera e a expressa em seu comportamento, na linguagem corporal e na fala."
+    },
+    {
+      "nome": "Sigiloso",
+      "texto": "Você não compartilha facilmente seus pensamentos e prefere esconder suas intenções dos olhos dos outros, especialmente de quem não pertence ao seu povo."
+    },
+    {
+      "nome": "Sincero",
+      "texto": "Você é honesto, e suas palavras e ações mostram suas intenções reais."
+    },
+    {
+      "nome": "Sutil",
+      "texto": "Você pode não ser um mago, mas muitas vezes as maneiras que escolhe para atingir seus objetivos são astutas, quando não desonestas."
+    },
+    {
+      "nome": "Teimoso",
+      "texto": "Você é firme em temperamento e crenças, e geralmente baseia suas ações apenas no próprio julgamento."
+    }
+  ]
+}
