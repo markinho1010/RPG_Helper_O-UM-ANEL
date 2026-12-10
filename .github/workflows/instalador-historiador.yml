@@ -1,0 +1,28 @@
+# Monta o instalador do Historiador num Windows do GitHub.
+# Para baixar: aba Actions > última execução verde > "Artifacts" > instalador-historiador.
+name: Instalador do Historiador
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, ajustes-historiador]
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run testar-tudo
+      - run: npm run empacotar-historiador
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: instalador-historiador
+          path: instaladores/historiador/*.exe
+          retention-days: 30
