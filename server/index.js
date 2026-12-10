@@ -237,7 +237,9 @@ function aoFalharAoSubir(erro) {
 servidor.on('error', aoFalharAoSubir)
 wss.on('error', aoFalharAoSubir)
 
-servidor.listen(PORTA, '0.0.0.0', () => {
+// Escuta so nesta maquina: o app e um guia pessoal do Historiador, ninguem
+// mais (nem a rede de casa) deve enxergar o servidor.
+servidor.listen(PORTA, '127.0.0.1', () => {
   const enderecos = enderecosLocais()
   console.log(`\n  O Um Anel — servidor de mesa na porta ${PORTA}`)
   if (distExiste) {

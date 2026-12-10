@@ -6,8 +6,8 @@
  * outra. A janela entao carrega a pagina pelo proprio servidor (http://…), e
  * nao por arquivo, para o WebSocket encontrar o endereco certo sem gambiarra.
  *
- * Como o servidor escuta em 0.0.0.0, os jogadores da rede local continuam
- * podendo abrir a Ficha do Jogador por aqui, sem instalar nada.
+ * O servidor escuta so em 127.0.0.1 (uso pessoal do Historiador): ninguem da
+ * rede local enxerga a mesa, e o menu de endereco para jogadores fica desligado.
  */
 const { app, BrowserWindow, dialog, shell, Menu, clipboard } = require('electron')
 const { join } = require('node:path')
@@ -101,12 +101,13 @@ function criarJanela() {
     return { action: 'deny' }
   })
 
-  janela.loadURL(`http://localhost:${PORTA}/historiador.html`)
+  janela.loadURL(`http://127.0.0.1:${PORTA}/historiador.html`)
   return janela
 }
 
 function montarMenu() {
-  const paraJogadores = enderecosLocais().map((ip) => `http://${ip}:${PORTA}/jogador.html`)
+  // Servidor so em 127.0.0.1: nao ha endereco que os jogadores possam abrir.
+  const paraJogadores = []
 
   Menu.setApplicationMenu(
     Menu.buildFromTemplate([
