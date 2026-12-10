@@ -23,7 +23,7 @@ jobs:
       - run: node scripts/limpar_dist.mjs --exigir
       - run: npm run build
       - run: npm run construir-servidor
-      - run: npx electron-builder --config build/historiador.yml
+      - run: npx electron-builder --config build/historiador.yml --publish never
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       - uses: actions/upload-artifact@v4
