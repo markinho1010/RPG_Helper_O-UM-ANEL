@@ -1,14 +1,14 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useMesa } from '../../nucleo/mesa'
 import { novoId } from '../../nucleo/personagem'
 import type { Adversario, Combatente, Personagem } from '../../nucleo/tipos'
 import type { GrupoDeAcao } from '../../nucleo/regras'
 import { POSTURAS, bloqueio, condicoes, ordemDasAcoes } from '../../nucleo/regras'
 import { porEmCampo } from '../../nucleo/combate'
-import { rolar } from '../../nucleo/dados'
 import { ResultadoJogada } from '../../componentes/comuns'
 import { CartaoPosturas, CartaoDanosEspeciais } from '../../componentes/CartoesDeCombate'
-import type { Jogada } from '../../nucleo/dados'
+import type { Jogada, OpcoesJogada } from '../../nucleo/dados'
+import { EntradaDeDados } from '../../componentes/EntradaDeDados'
 import bestiario from '../../catalogo/adversarios.json'
 import { ColaDoCombate, DepoisDoAtaqueInimigo, HeroiAtaca } from '../../componentes/AtaqueGuiado'
 import type { AtaqueInimigo } from '../../componentes/AtaqueGuiado'
@@ -19,6 +19,8 @@ export default function Combate() {
   const { mesa, enviar } = useMesa()
   const [escolhido, setEscolhido] = useState(ADVERSARIOS[0]?.id ?? '')
   const [quantidade, setQuantidade] = useState(1)
+  const [pendente, setPendente] = useState<(Omit<AtaqueInimigo, 'jogada'> & { opcoes: OpcoesJogada }) | null>(null)
+  const painelAtaque = useRef<HTMLElement | null>(null)
   const [ultima, setUltima] = useState<{ jogada: Jogada; rotulo: string; ataque?: AtaqueInimigo } | null>(null)
 
   if (!mesa) return null
@@ -64,25 +66,29 @@ export default function Combate() {
     if (postura === 'vanguarda') dados += 1
     if (postura === 'defensiva') dados = Math.max(0, dados - 1)
 
-    const jogada = rolar({
-      numeroAlvo: alvoNumero,
-      dadosSucesso: dados,
-      adversario: true,
-    })
     const rotulo = `${combatente.nome}: ${ataque.nome} contra ${alvo.nome} (Bloqueio ${alvoNumero})`
-    registrarRolagem(rotulo, jogada, {
+    setUltima(null)
+    setPendente({
       id: novoId(),
-      jogada,
       rotulo,
+      opcoes: { numeroAlvo: alvoNumero, dadosSucesso: dados, adversario: true },
       combatenteId: combatente.id,
       alvoId: alvo.id,
       dano: ataque.dano,
       ferimento: ataque.ferimento,
       atributo: modelo?.atributo ?? 0,
     })
-    if (!combate.agiram.includes(combatente.id)) {
-      atualizarCombate({ agiram: [...combate.agiram, combatente.id] })
+    setTimeout(() => painelAtaque.current?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50)
+  }
+
+  const lerAtaque = (jogada: Jogada) => {
+    if (!pendente) return
+    const { opcoes: _o, ...resto } = pendente
+    registrarRolagem(pendente.rotulo, jogada, { ...resto, jogada })
+    if (!combate.agiram.includes(pendente.combatenteId)) {
+      atualizarCombate({ agiram: [...combate.agiram, pendente.combatenteId] })
     }
+    setPendente(null)
   }
 
   return (
@@ -315,10 +321,23 @@ export default function Combate() {
         )}
       </section>
 
+      {pendente && (
+        <section className="painel guiado" ref={painelAtaque}>
+          <header>
+            <h3>Ataque do inimigo</h3>
+            <button className="botao claro pequeno direita" onClick={() => setPendente(null)}>
+              cancelar
+            </button>
+          </header>
+          <p style={{ marginTop: 0 }}>{pendente.rotulo}</p>
+          <EntradaDeDados key={pendente.id} opcoes={pendente.opcoes} aoConfirmar={lerAtaque} />
+        </section>
+      )}
+
       {ultima && (
         <section className="painel">
           <header>
-            <h3>Última rolagem do Historiador</h3>
+            <h3>Resultado do ataque</h3>
             <span className="direita">oculta dos jogadores</span>
           </header>
           <ResultadoJogada jogada={ultima.jogada} rotulo={ultima.rotulo} />

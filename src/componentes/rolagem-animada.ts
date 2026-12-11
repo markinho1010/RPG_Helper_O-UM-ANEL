@@ -67,11 +67,11 @@ export function useQuedaDosDados(
   // React redesenhar na hora, sem chegar a mostrar.
   if (visto !== jogada) {
     setVisto(jogada)
-    setParados(jogada && !prefereMenosMovimento() ? 0 : quantos)
+    setParados(jogada && !jogada.informada && !prefereMenosMovimento() ? 0 : quantos)
   }
 
   useEffect(() => {
-    if (!jogada || prefereMenosMovimento()) return
+    if (!jogada || jogada.informada || prefereMenosMovimento()) return
 
     const giro = setInterval(() => girar((n) => n + 1), GIRO_MS)
     const paradas = Array.from({ length: quantos }, (_, i) =>

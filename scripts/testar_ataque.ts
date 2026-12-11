@@ -12,6 +12,7 @@ import {
 import { porEmCampo } from '../src/nucleo/combate.ts'
 import type { Adversario } from '../src/nucleo/tipos.ts'
 import type { Jogada } from '../src/nucleo/dados.ts'
+import { lerJogada } from '../src/nucleo/dados.ts'
 
 let falhas = 0
 function conferir(nome: string, ok: boolean, detalhe = '') {
@@ -85,6 +86,23 @@ console.log('\nAtaque do inimigo')
   const f1 = ferirHeroi(ragnar)
   conferir('primeiro ferimento: Ferido', f1.personagem.ferido && !f1.morrendo)
   conferir('segundo ferimento: Morrendo', ferirHeroi(f1.personagem).morrendo)
+}
+
+console.log('\nDados digitados')
+{
+  const j = lerJogada({ numeroAlvo: 16, dadosSucesso: 2 }, { facanha: [7], sucesso: [6, 4] })
+  conferir('soma d12 + d6', j.total === 17 && j.sucesso && j.icones === 1)
+  conferir('não anima', j.informada === true)
+  const runa = lerJogada({ numeroAlvo: 30, dadosSucesso: 1 }, { facanha: [12], sucesso: [1] })
+  conferir('Runa acerta o herói', runa.sucesso)
+  const olhoOrc = lerJogada({ numeroAlvo: 30, dadosSucesso: 1, adversario: true }, { facanha: [11], sucesso: [1] })
+  conferir('Olho acerta o inimigo', olhoOrc.sucesso)
+  const exausto = lerJogada({ numeroAlvo: 10, dadosSucesso: 2, exausto: true }, { facanha: [5], sucesso: [3, 4] })
+  conferir('Exausto zera o 3', exausto.total === 9 && !exausto.sucesso)
+  const fav = lerJogada({ numeroAlvo: 10, dadosSucesso: 0, favorecida: true }, { facanha: [2, 9], sucesso: [] })
+  conferir('Favorecida fica o melhor d12', fav.total === 9)
+  const arr = lerJogada({ numeroAlvo: 1, dadosSucesso: 1, arrasado: true }, { facanha: [11], sucesso: [6] })
+  conferir('Arrasado: Olho falha', !arr.sucesso)
 }
 
 console.log(falhas ? `\n${falhas} verificação(ões) falharam.` : '\nO ataque guiado confere.')

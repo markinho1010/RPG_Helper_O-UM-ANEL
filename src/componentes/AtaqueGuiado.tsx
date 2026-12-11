@@ -8,7 +8,7 @@
 import { useState } from 'react'
 import { useMesa } from '../nucleo/mesa'
 import type { Adversario, Combatente, EstadoCombate, Personagem } from '../nucleo/tipos'
-import { rolar } from '../nucleo/dados'
+import { EntradaDeDados } from './EntradaDeDados'
 import type { Jogada } from '../nucleo/dados'
 import { ResultadoJogada } from './comuns'
 import {
@@ -23,12 +23,6 @@ import {
 import { protecao } from '../nucleo/regras'
 import './ataque-guiado.css'
 
-const FACES: { valor: number; rotulo: string }[] = [
-  ...Array.from({ length: 10 }, (_, i) => ({ valor: i + 1, rotulo: String(i + 1) })),
-  { valor: 11, rotulo: 'Olho' },
-  { valor: 12, rotulo: 'Runa' },
-]
-
 const primeiro = (nome: string) => nome.split(' ')[0]
 
 /* ------------------------------------------------------------------ */
@@ -40,9 +34,7 @@ export function HeroiAtaca({ adversarios }: { adversarios: Adversario[] }) {
   const [heroiId, setHeroiId] = useState('')
   const [armaId, setArmaId] = useState('')
   const [alvoId, setAlvoId] = useState('')
-  const [acertou, setAcertou] = useState<boolean | null>(null)
-  const [facanha, setFacanha] = useState(1)
-  const [icones, setIcones] = useState(0)
+  const [jogadaHeroi, setJogadaHeroi] = useState<Jogada | null>(null)
   const [registro, setRegistro] = useState<string[]>([])
   const [fase, setFase] = useState<'pedir' | 'resolvido'>('pedir')
   const [iconesRestantes, setIconesRestantes] = useState(0)
@@ -99,18 +91,18 @@ export function HeroiAtaca({ adversarios }: { adversarios: Adversario[] }) {
 
   const recomecar = () => {
     setFase('pedir')
-    setAcertou(null)
-    setFacanha(1)
-    setIcones(0)
+    setJogadaHeroi(null)
     setRegistro([])
     setPerfurantePendente(false)
     setProtecaoInimigo(null)
   }
 
-  const confirmar = () => {
-    if (acertou === null) return
+  const confirmar = (jogada: Jogada) => {
     setAlvoFixo(alvo.id)
-    const d = desfechoAtaqueHeroi(heroi, item, acertou, facanha, icones)
+    setJogadaHeroi(jogada)
+    const f = jogada.facanha.escolhido
+    const face = f.tipo === 'olho' ? 11 : f.tipo === 'runa' ? 12 : f.valor
+    const d = desfechoAtaqueHeroi(heroi, item, jogada.sucesso, face, jogada.icones)
     const agiram = combate.agiram.includes(heroi.id) ? combate.agiram : [...combate.agiram, heroi.id]
     const linhas: string[] = []
     if (!d.acertou) {
@@ -142,8 +134,7 @@ export function HeroiAtaca({ adversarios }: { adversarios: Adversario[] }) {
     ])
   }
 
-  const rolarProtecao = () => {
-    const jogada = rolar(pedidoProtecaoInimigo(modelo, pedido.ferimento))
+  const lerProtecao = (jogada: Jogada) => {
     setProtecaoInimigo(jogada)
     setPerfurantePendente(false)
     if (!jogada.sucesso) {
@@ -221,65 +212,19 @@ export function HeroiAtaca({ adversarios }: { adversarios: Adversario[] }) {
         </li>
 
         <li>
-          <strong>O que ele tirou?</strong>
-          <div className="guiado-linha">
-            <button
-              className={`botao pequeno ${acertou === true ? '' : 'claro'}`}
-              onClick={() => setAcertou(true)}
-              disabled={fase === 'resolvido'}
-            >
-              Acertou
-            </button>
-            <button
-              className={`botao pequeno ${acertou === false ? '' : 'claro'}`}
-              onClick={() => setAcertou(false)}
-              disabled={fase === 'resolvido'}
-            >
-              Errou
-            </button>
-            <label>
-              Dado de Façanha
-              <select
-                value={facanha}
-                onChange={(e) => {
-                  const v = Number(e.target.value)
-                  setFacanha(v)
-                  if (v === 12) setAcertou(true)
-                }}
-                disabled={fase === 'resolvido'}
-              >
-                {FACES.map((f) => (
-                  <option key={f.valor} value={f.valor}>
-                    {f.rotulo}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <label>
-              quantos 6
-              <input
-                type="number"
-                min={0}
-                max={8}
-                value={icones}
-                style={{ width: 56 }}
-                onChange={(e) => setIcones(Math.max(0, Number(e.target.value) || 0))}
-                disabled={fase === 'resolvido'}
-              />
-            </label>
-          </div>
-          <p className="tenue">
-            Runa (12) é acerto automático. 10 ou Runa num acerto é Golpe Perfurante.
-          </p>
-        </li>
-
-        <li>
           {fase === 'pedir' ? (
-            <button className="botao" onClick={confirmar} disabled={acertou === null}>
-              Aplicar resultado
-            </button>
+            <>
+              <strong>O que ele tirou?</strong>
+              <EntradaDeDados
+                key={`${heroi.id}-${item.id}-${alvo.id}-${registro.length}`}
+                opcoes={pedido}
+                aoConfirmar={confirmar}
+                rotuloBotao="Aplicar resultado"
+              />
+            </>
           ) : (
             <div className="guiado-resultado">
+              {jogadaHeroi && <ResultadoJogada jogada={jogadaHeroi} rotulo={`Ataque de ${primeiro(heroi.nome)}`} />}
               {registro.map((l) => (
                 <p key={l}>{l}</p>
               ))}
@@ -297,9 +242,16 @@ export function HeroiAtaca({ adversarios }: { adversarios: Adversario[] }) {
               )}
 
               {perfurantePendente && (
-                <button className="botao" onClick={rolarProtecao}>
-                  {alvo.nome} testa Proteção: {modelo.armadura} dado(s) contra {pedido.ferimento}
-                </button>
+                <div className="guiado-perfurante">
+                  <p>
+                    <strong>Golpe Perfurante!</strong> {alvo.nome} testa Proteção ({modelo.armadura}{' '}
+                    dado(s) da Armadura contra o Ferimento {pedido.ferimento}).
+                  </p>
+                  <EntradaDeDados
+                    opcoes={pedidoProtecaoInimigo(modelo, pedido.ferimento)}
+                    aoConfirmar={lerProtecao}
+                  />
+                </div>
               )}
               {protecaoInimigo && (
                 <ResultadoJogada jogada={protecaoInimigo} rotulo={`Proteção de ${alvo.nome}`} />
@@ -337,6 +289,7 @@ export function DepoisDoAtaqueInimigo({ ataque }: { ataque: AtaqueInimigo }) {
   const [danoAplicado, setDanoAplicado] = useState(false)
   const [pesados, setPesados] = useState(0)
   const [protecaoFeita, setProtecaoFeita] = useState(false)
+  const [protecaoHeroi, setProtecaoHeroi] = useState<Jogada | null>(null)
 
   if (!mesa) return null
   const heroi = mesa.personagens.find((p) => p.id === ataque.alvoId)
@@ -403,29 +356,24 @@ export function DepoisDoAtaqueInimigo({ ataque }: { ataque: AtaqueInimigo }) {
           {d.perfurante && !protecaoFeita && (
             <div className="guiado-perfurante">
               <p>
-                <strong>Golpe Perfurante!</strong> Diga a {nome}: role 1 Dado de Façanha +{' '}
-                {p.dadosSucesso} Dado(s) de Sucesso (Proteção {protecao(heroi)}). Precisa de{' '}
-                {p.numeroAlvo} ou mais.
-                {p.exausto ? ' Está Exausto: 1, 2 e 3 valem zero.' : ''}
+                <strong>Golpe Perfurante!</strong> {nome} testa Proteção (armadura{heroi.elmo ? ' e elmo' : ''}:{' '}
+                {protecao(heroi)} dado(s)) contra o Ferimento {p.numeroAlvo}.
               </p>
-              <div className="guiado-linha">
-                <button
-                  className="botao claro pequeno"
-                  onClick={() => {
+              <EntradaDeDados
+                opcoes={p}
+                aoConfirmar={(j) => {
+                  setProtecaoHeroi(j)
+                  if (j.sucesso) {
                     setProtecaoFeita(true)
                     setFeito((f) => [...f, `${nome} passou na Proteção.`])
-                  }}
-                >
-                  Passou
-                </button>
-                <button className="botao pequeno perigo" onClick={protecaoFalhou}>
-                  Falhou
-                </button>
-              </div>
+                  } else protecaoFalhou()
+                }}
+              />
             </div>
           )}
         </>
       )}
+      {protecaoHeroi && <ResultadoJogada jogada={protecaoHeroi} rotulo={`Proteção de ${nome}`} />}
       {feito.map((l, i) => (
         <p key={i} className="tenue">
           ✓ {l}

@@ -60,6 +60,8 @@ export interface Jogada {
   /** Frase curta explicando por que a jogada teve o resultado que teve. */
   motivo: string
   opcoes: OpcoesJogada
+  /** Faces digitadas pelo Historiador: nada a animar. */
+  informada?: boolean
 }
 
 const d = (lados: number) => Math.floor(Math.random() * lados) + 1
@@ -90,7 +92,27 @@ export function valorNumerico(face: FaceFacanha): number {
   return face.tipo === 'numero' ? face.valor : 0
 }
 
-export function rolar(opcoes: OpcoesJogada): Jogada {
+/** Faces que o Historiador viu na mesa: d12 de 1 a 12 (11 Olho, 12 Runa) e cada d6. */
+export interface FacesInformadas {
+  facanha: number[]
+  sucesso: number[]
+}
+
+export function faceDoD12(n: number): FaceFacanha {
+  if (n === FACE_OLHO) return { tipo: 'olho' }
+  if (n === FACE_RUNA) return { tipo: 'runa' }
+  return { tipo: 'numero', valor: Math.min(10, Math.max(1, Math.round(n))) }
+}
+
+/**
+ * Le uma jogada feita com dados de verdade (ou do Owlbear). Mesma regra de
+ * `rolar`, mas com as faces que o Historiador digitou: o app nao sorteia nada.
+ */
+export function lerJogada(opcoes: OpcoesJogada, faces: FacesInformadas): Jogada {
+  return { ...rolar(opcoes, faces), informada: true }
+}
+
+export function rolar(opcoes: OpcoesJogada, informadas?: FacesInformadas): Jogada {
   const {
     numeroAlvo,
     dadosSucesso: quantidade,
@@ -105,7 +127,11 @@ export function rolar(opcoes: OpcoesJogada): Jogada {
   const desfavorecida = !!opcoes.desfavorecida && !opcoes.favorecida
   const doisDados = favorecida || desfavorecida
 
-  const rolados = doisDados ? [rolarFacanha(), rolarFacanha()] : [rolarFacanha()]
+  const rolados = informadas
+    ? (doisDados ? informadas.facanha.slice(0, 2) : informadas.facanha.slice(0, 1)).map(faceDoD12)
+    : doisDados
+      ? [rolarFacanha(), rolarFacanha()]
+      : [rolarFacanha()]
 
   let escolhido = rolados[0]
   if (doisDados) {
@@ -117,7 +143,7 @@ export function rolar(opcoes: OpcoesJogada): Jogada {
 
   const dados: DadoSucesso[] = []
   for (let i = 0; i < Math.max(0, quantidade); i++) {
-    const face = d(6)
+    const face = informadas ? Math.min(6, Math.max(1, Math.round(informadas.sucesso[i] ?? 1))) : d(6)
     const vazada = face <= 3
     const anuladoPorExaustao = exausto && vazada
     dados.push({

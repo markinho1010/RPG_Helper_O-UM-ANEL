@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useMesa } from '../nucleo/mesa'
 import { novoId } from '../nucleo/personagem'
-import { rolar } from '../nucleo/dados'
+import { EntradaDeDados } from '../componentes/EntradaDeDados'
 import type { Jogada } from '../nucleo/dados'
 import { ResultadoJogada } from '../componentes/comuns'
 import RegistroRolagens from '../componentes/RegistroRolagens'
@@ -137,14 +137,7 @@ function RolagemSecreta() {
   // lembrar de reiniciar um booleano a cada rolagem nova.
   const [assentada, setAssentada] = useState<Jogada | null>(null)
 
-  const executar = () => {
-    const resultado = rolar({
-      numeroAlvo: alvo,
-      dadosSucesso: dados,
-      favorecida,
-      desfavorecida,
-      adversario,
-    })
+  const executar = (resultado: Jogada) => {
     setJogada(resultado)
     enviar({
       tipo: 'rolagem',
@@ -224,9 +217,11 @@ function RolagemSecreta() {
         </label>
       </div>
 
-      <button className="botao" style={{ width: '100%' }} onClick={executar}>
-        Jogar os dados
-      </button>
+      <EntradaDeDados
+        key={`${dados}-${alvo}-${favorecida}-${desfavorecida}-${adversario}-${jogada ? jogada.total + rotulo : ''}`}
+        opcoes={{ numeroAlvo: alvo, dadosSucesso: dados, favorecida, desfavorecida, adversario }}
+        aoConfirmar={executar}
+      />
 
       {jogada && (
         <div style={{ marginTop: 12 }}>
