@@ -10,6 +10,8 @@ import { ResultadoJogada } from '../../componentes/comuns'
 import { CartaoPosturas, CartaoDanosEspeciais } from '../../componentes/CartoesDeCombate'
 import type { Jogada } from '../../nucleo/dados'
 import bestiario from '../../catalogo/adversarios.json'
+import { ColaDoCombate, DepoisDoAtaqueInimigo, HeroiAtaca } from '../../componentes/AtaqueGuiado'
+import type { AtaqueInimigo } from '../../componentes/AtaqueGuiado'
 
 const ADVERSARIOS = bestiario.adversarios as unknown as Adversario[]
 
@@ -17,7 +19,7 @@ export default function Combate() {
   const { mesa, enviar } = useMesa()
   const [escolhido, setEscolhido] = useState(ADVERSARIOS[0]?.id ?? '')
   const [quantidade, setQuantidade] = useState(1)
-  const [ultima, setUltima] = useState<{ jogada: Jogada; rotulo: string } | null>(null)
+  const [ultima, setUltima] = useState<{ jogada: Jogada; rotulo: string; ataque?: AtaqueInimigo } | null>(null)
 
   if (!mesa) return null
   const { combate } = mesa
@@ -32,8 +34,8 @@ export default function Combate() {
     atualizarCombate({ combatentes: [...combate.combatentes, ...novos], ativo: true })
   }
 
-  const registrarRolagem = (rotulo: string, jogada: Jogada) => {
-    setUltima({ jogada, rotulo })
+  const registrarRolagem = (rotulo: string, jogada: Jogada, ataque?: AtaqueInimigo) => {
+    setUltima({ jogada, rotulo, ataque })
     enviar({
       tipo: 'rolagem',
       rolagem: {
@@ -67,14 +69,25 @@ export default function Combate() {
       dadosSucesso: dados,
       adversario: true,
     })
-    registrarRolagem(
-      `${combatente.nome}: ${ataque.nome} contra ${alvo.nome} (Bloqueio ${alvoNumero})`,
+    const rotulo = `${combatente.nome}: ${ataque.nome} contra ${alvo.nome} (Bloqueio ${alvoNumero})`
+    registrarRolagem(rotulo, jogada, {
+      id: novoId(),
       jogada,
-    )
+      rotulo,
+      combatenteId: combatente.id,
+      alvoId: alvo.id,
+      dano: ataque.dano,
+      ferimento: ataque.ferimento,
+      atributo: modelo?.atributo ?? 0,
+    })
+    if (!combate.agiram.includes(combatente.id)) {
+      atualizarCombate({ agiram: [...combate.agiram, combatente.id] })
+    }
   }
 
   return (
     <div className="combate">
+      <ColaDoCombate />
       <section className="painel">
         <header>
           <h3>Rodada de Enfrentamento</h3>
@@ -170,6 +183,8 @@ export default function Combate() {
           aoLimpar={() => atualizarCombate({ agiram: [] })}
         />
       </section>
+
+      <HeroiAtaca adversarios={ADVERSARIOS} />
 
       <section className="painel">
         <header>
@@ -307,6 +322,9 @@ export default function Combate() {
             <span className="direita">oculta dos jogadores</span>
           </header>
           <ResultadoJogada jogada={ultima.jogada} rotulo={ultima.rotulo} />
+          {ultima.ataque && (
+            <DepoisDoAtaqueInimigo key={ultima.ataque.id} ataque={ultima.ataque} />
+          )}
           <p className="tenue" style={{ marginBottom: 0 }}>
             Para adversários, o Olho de Sauron é sucesso automático e a runa de Gandalf vale zero.
           </p>

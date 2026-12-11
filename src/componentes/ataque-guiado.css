@@ -1,0 +1,12 @@
+.guiado-escolhas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
+.guiado-escolhas label, .guiado-linha label { display: flex; flex-direction: column; font-size: 13px; gap: 2px; }
+.guiado-passos { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px; }
+.guiado-linha { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; margin: 6px 0; }
+.guiado-resultado { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; margin-top: 8px; }
+.guiado-resultado p { margin: 0; }
+.guiado-perfurante { border-left: 3px solid #8b2a1f; padding-left: 10px; }
+.cola-combate > summary { cursor: pointer; padding: 4px 0; }
+.cola-colunas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 8px; font-size: 14px; }
+.cola-colunas h4 { margin: 0 0 4px; }
+.cola-colunas ol { padding-left: 18px; margin: 0 0 6px; }
+.cola-colunas p { margin: 0 0 6px; }

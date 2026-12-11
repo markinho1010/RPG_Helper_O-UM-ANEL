@@ -153,6 +153,8 @@ export interface Combatente {
   /** Ids de personagens engajados com esta criatura. */
   engajadoCom: string[]
   abatido: boolean
+  /** Ferimentos de Golpes Perfurantes; iguais ao Poder, a criatura morre. */
+  ferimentos?: number
   notas: string
 }
 

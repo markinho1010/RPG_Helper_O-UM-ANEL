@@ -13,7 +13,7 @@
     "testar-protecao": "esbuild scripts/testar_protecao.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_protecao.mjs --log-level=error && node node_modules/.cache/testar_protecao.mjs",
     "testar-armas": "esbuild scripts/testar_armas.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_armas.mjs --log-level=error && node node_modules/.cache/testar_armas.mjs",
     "testar-sociedade": "esbuild scripts/testar_sociedade.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_sociedade.mjs --log-level=error && node node_modules/.cache/testar_sociedade.mjs",
-    "testar-tudo": "npm run testar && npm run testar-protecao && npm run testar-armas && npm run testar-sociedade && npm run testar-criacao && npm run testar-historiador && npm run testar-jornada && npm run testar-painel && npm run testar-bestiario && npm run testar-ficha && npm run testar-desenho",
+    "testar-tudo": "npm run testar && npm run testar-protecao && npm run testar-armas && npm run testar-sociedade && npm run testar-criacao && npm run testar-historiador && npm run testar-jornada && npm run testar-painel && npm run testar-bestiario && npm run testar-ficha && npm run testar-desenho && npm run testar-ataque",
     "testar-criacao": "esbuild scripts/testar_criacao.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_criacao.mjs --log-level=error && node node_modules/.cache/testar_criacao.mjs",
     "testar-historiador": "esbuild scripts/testar_historiador.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_historiador.mjs --log-level=error && node node_modules/.cache/testar_historiador.mjs",
     "testar-jornada": "esbuild scripts/testar_jornada.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_jornada.mjs --log-level=error && node node_modules/.cache/testar_jornada.mjs",
@@ -27,6 +27,7 @@
     "app-jogador": "npm run build && electron electron/jogador.cjs",
     "app-historiador": "npm run build && npm run construir-servidor && electron electron/historiador.cjs",
     "conferir-apps": "electron scripts/conferir_apps.cjs",
+    "testar-ataque": "esbuild scripts/testar_ataque.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_ataque.mjs --log-level=error && node node_modules/.cache/testar_ataque.mjs",
     "testar-desenho": "esbuild scripts/testar_desenho.ts --bundle --platform=node --format=esm --outfile=node_modules/.cache/testar_desenho.mjs --log-level=error && node node_modules/.cache/testar_desenho.mjs"
   },
   "dependencies": {
