@@ -12,6 +12,7 @@ import { EntradaDeDados } from '../../componentes/EntradaDeDados'
 import bestiario from '../../catalogo/adversarios.json'
 import { ColaDoCombate, DepoisDoAtaqueInimigo, HeroiAtaca } from '../../componentes/AtaqueGuiado'
 import type { AtaqueInimigo } from '../../componentes/AtaqueGuiado'
+import SaibaMais from '../../componentes/SaibaMais'
 
 const ADVERSARIOS = bestiario.adversarios as unknown as Adversario[]
 
@@ -350,8 +351,10 @@ export default function Combate() {
         </section>
       )}
 
-      <CartaoPosturas />
-      <CartaoDanosEspeciais />
+      <SaibaMais titulo="Saiba mais: posturas e Danos Especiais">
+        <CartaoPosturas />
+        <CartaoDanosEspeciais />
+      </SaibaMais>
     </div>
   )
 }

@@ -5,6 +5,7 @@ import type { IdAba } from '../../nucleo/painel'
 import type { Adversario } from '../../nucleo/tipos'
 import bestiario from '../../catalogo/adversarios.json'
 import tabelas from '../../catalogo/tabelas.json'
+import SaibaMais from '../../componentes/SaibaMais'
 
 const ADVERSARIOS = bestiario.adversarios as unknown as Adversario[]
 
@@ -161,6 +162,7 @@ export default function Bestiario({ irPara }: { irPara: (aba: IdAba) => void }) 
         ))}
       </section>
 
+      <SaibaMais titulo="Saiba mais: Danos Especiais dos adversários">
       <section className="painel">
         <header>
           <h3>Danos especiais dos adversários</h3>
@@ -178,6 +180,7 @@ export default function Bestiario({ irPara }: { irPara: (aba: IdAba) => void }) 
           está sempre disponível.
         </p>
       </section>
+      </SaibaMais>
     </div>
   )
 }

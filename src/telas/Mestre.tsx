@@ -20,6 +20,7 @@ import Conselho from './mestre/Conselho'
 import Sociedade from './mestre/Sociedade'
 import tabelas from '../catalogo/tabelas.json'
 import './mestre.css'
+import SaibaMais from '../componentes/SaibaMais'
 
 const ABAS: { id: IdAba; nome: string }[] = [
   { id: 'painel', nome: 'Painel' },
@@ -80,7 +81,7 @@ export default function Mestre() {
       ) : (
       <div className="mestre-corpo">
         <div className="mestre-principal">
-          {aba !== 'referencia' && aba !== 'painel' && <GuiaDaAba aba={aba} />}
+          {aba !== 'referencia' && aba !== 'painel' && aba !== 'combate' && <GuiaDaAba aba={aba} />}
           {aba === 'painel' && <Painel irPara={setAba} />}
           {aba === 'companhia' && <Companhia aoAbrirFicha={setFichaAberta} />}
           {aba === 'combate' && <Combate />}
@@ -94,7 +95,9 @@ export default function Mestre() {
         <aside className="mestre-lateral">
           <RolagemSecreta />
 
-          <LegendaDosDados perspectiva="historiador" />
+          <SaibaMais titulo="As faces dos dados">
+            <LegendaDosDados perspectiva="historiador" />
+          </SaibaMais>
 
 
           <section className="painel">
@@ -126,7 +129,6 @@ function RolagemSecreta() {
   const { enviar } = useMesa()
   // O Risco e declarado antes da jogada e explica o que a falha significa.
   const [risco, setRisco] = useState<IdRisco>('padrao')
-  const [rotulo, setRotulo] = useState('')
   const [dados, setDados] = useState(2)
   const [alvo, setAlvo] = useState(14)
   const [favorecida, setFavorecida] = useState(false)
@@ -145,7 +147,7 @@ function RolagemSecreta() {
         id: novoId(),
         em: Date.now(),
         quem: 'Historiador',
-        rotulo: rotulo.trim() || 'Rolagem secreta',
+        rotulo: 'Rolagem do Historiador',
         total: resultado.total,
         numeroAlvo: resultado.numeroAlvo,
         sucesso: resultado.sucesso,
@@ -166,15 +168,7 @@ function RolagemSecreta() {
         <span className="direita">oculta</span>
       </header>
 
-      <div className="campo">
-        <label>Do que se trata</label>
-        <input
-          type="text"
-          value={rotulo}
-          placeholder="Vigilância do sentinela orc…"
-          onChange={(e) => setRotulo(e.target.value)}
-        />
-      </div>
+
 
       <div className="rolagem-numeros">
         <div className="campo">
@@ -218,7 +212,7 @@ function RolagemSecreta() {
       </div>
 
       <EntradaDeDados
-        key={`${dados}-${alvo}-${favorecida}-${desfavorecida}-${adversario}-${jogada ? jogada.total + rotulo : ''}`}
+        key={`${dados}-${alvo}-${favorecida}-${desfavorecida}-${adversario}-${jogada ? jogada.total : ''}`}
         opcoes={{ numeroAlvo: alvo, dadosSucesso: dados, favorecida, desfavorecida, adversario }}
         aoConfirmar={executar}
       />

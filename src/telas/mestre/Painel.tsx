@@ -11,6 +11,7 @@ import { cenaAtual, proximosPassos, alertasDaCompanhia } from '../../nucleo/pain
 import type { IdAba, Passo, Urgencia } from '../../nucleo/painel'
 import historiador from '../../catalogo/historiador.json'
 import './painel.css'
+import SaibaMais from '../../componentes/SaibaMais'
 
 const MARCA: Record<Urgencia, string> = { acao: '▸', atencao: '!', perigo: '✦' }
 
@@ -87,6 +88,7 @@ export default function Painel({ irPara }: { irPara: (aba: IdAba) => void }) {
         )}
       </section>
 
+      <SaibaMais titulo="Saiba mais: ciclo da campanha, tipos de cena e primeira sessão">
       <Ciclo emSociedade={emSociedade} />
 
       <section className="painel">
@@ -147,6 +149,7 @@ export default function Painel({ irPara }: { irPara: (aba: IdAba) => void }) {
       </div>
 
       <PrimeiraSessao />
+      </SaibaMais>
     </div>
   )
 }

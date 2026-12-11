@@ -21,6 +21,7 @@ import {
 } from '../../nucleo/jornada'
 import { ResultadoJogada } from '../../componentes/comuns'
 import VisorDeMapa from '../../componentes/VisorDeMapa'
+import SaibaMais from '../../componentes/SaibaMais'
 
 const PAPEIS = tabelas.papeisJornada
 const REGIOES = tabelas.regioes
@@ -495,6 +496,7 @@ export default function Jornada() {
           </div>
         )}
 
+        <SaibaMais titulo="Saiba mais: como narrar e escala da viagem">
         <ComoNarrarCadaEvento />
 
         <section className="painel">
@@ -512,6 +514,7 @@ export default function Jornada() {
           ))}
         </div>
       </section>
+        </SaibaMais>
 
       {jornada.eventos.length > 0 && (
           <div className="historico-eventos">
