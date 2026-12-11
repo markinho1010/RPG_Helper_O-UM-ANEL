@@ -81,7 +81,7 @@ export default function Mestre() {
       ) : (
       <div className="mestre-corpo">
         <div className="mestre-principal">
-          {aba !== 'referencia' && aba !== 'painel' && aba !== 'combate' && <GuiaDaAba aba={aba} />}
+          {aba !== 'referencia' && aba !== 'painel' && aba !== 'combate' && aba !== 'jornada' && <GuiaDaAba aba={aba} />}
           {aba === 'painel' && <Painel irPara={setAba} />}
           {aba === 'companhia' && <Companhia aoAbrirFicha={setFichaAberta} />}
           {aba === 'combate' && <Combate />}

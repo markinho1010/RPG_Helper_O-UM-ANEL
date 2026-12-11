@@ -19,6 +19,7 @@ import {
   precisaDividir,
 } from '../src/nucleo/jornada.ts'
 import type { Jogada } from '../src/nucleo/dados.ts'
+import { eventoDaFace, escolherD12 } from '../src/nucleo/jornada.ts'
 
 let falhas = 0
 
@@ -283,6 +284,18 @@ console.log('\nEventos: a orientação de narração (p. 114)')
     MODIFICADORES_DO_EVENTO.find((m) => m.id === 'estrada')!.dados === 1 &&
       MODIFICADORES_DO_EVENTO.find((m) => m.id === 'dificil')!.dados === -1,
   )
+}
+
+console.log('\nJornada com dados digitados')
+{
+  conferir('d12 11 é Infortúnio Terrível', eventoDaFace({ tipo: 'olho' }).nome === 'Infortúnio Terrível')
+  conferir('d12 12 é Visão Alegre', eventoDaFace({ tipo: 'runa' }).nome === 'Visão Alegre')
+  conferir('d12 5 é Azar', eventoDaFace({ tipo: 'numero', valor: 5 }).nome === 'Azar')
+  conferir('Fronteira fica o melhor d12', escolherD12([3, 9], 'fronteira') === 9)
+  conferir('Fronteira: Runa é o melhor', escolherD12([10, 12], 'fronteira') === 12)
+  conferir('Sombria fica o pior d12', escolherD12([3, 9], 'sombria') === 3)
+  conferir('Sombria: Olho é o pior', escolherD12([11, 2], 'sombria') === 11)
+  conferir('Erma usa 1 d12', escolherD12([7], 'erma') === 7)
 }
 
 console.log(falhas === 0 ? '\nTodas as regras de Jornada conferem.\n' : `\n${falhas} verificação(ões) falharam.\n`)

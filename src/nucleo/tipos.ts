@@ -160,6 +160,8 @@ export interface Combatente {
 
 export interface EstadoJornada {
   ativa: boolean
+  /** Eventos que ainda faltam enfrentar numa Area Perigosa (o numero do hexagono, p. 114). */
+  perigoRestante?: number
   destino: string
   estacao: string
   hexagonosTotais: number

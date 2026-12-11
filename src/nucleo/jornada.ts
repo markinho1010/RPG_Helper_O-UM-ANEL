@@ -5,7 +5,7 @@
  * diz a quantos hexagonos adiante o proximo evento acontece — ou que a
  * Companhia chegou, se o alcance cobrir o que falta.
  */
-import type { Jogada } from './dados'
+import type { FaceFacanha, Jogada } from './dados'
 import tabelas from '../catalogo/tabelas.json'
 
 export const ESTACOES = tabelas.estacoes
@@ -224,3 +224,28 @@ function frase(tipo: string, quem: string, valor: number, alvo: string): string 
       return ''
   }
 }
+
+/** Consulta a Tabela de Eventos (p. 112) com a face do d12. */
+export function eventoDaFace(face: FaceFacanha): Evento {
+  for (const linha of EVENTOS_JORNADA) {
+    const chave = linha.facanha
+    if (typeof chave === 'string') {
+      if (face.tipo === chave) return linha
+    } else if (face.tipo === 'numero') {
+      const [min, max] = chave as number[]
+      if (face.valor >= min && face.valor <= max) return linha
+    }
+  }
+  return EVENTOS_JORNADA[3]
+}
+
+/** Na Fronteira fica o melhor d12, na Sombria o pior (p. 116). Runa é o melhor. */
+export function escolherD12(faces: number[], regiao: string): number {
+  if (faces.length < 2) return faces[0]
+  const q = (n: number) => (n === 12 ? 11 : n === 11 ? 0 : n)
+  const [a, b] = faces
+  if (regiao === 'fronteira') return q(a) >= q(b) ? a : b
+  if (regiao === 'sombria') return q(a) <= q(b) ? a : b
+  return a
+}
+

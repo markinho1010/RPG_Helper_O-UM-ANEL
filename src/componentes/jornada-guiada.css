@@ -1,0 +1,14 @@
+.papeis-guiados { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-top: 10px; }
+.papeis-guiados label { display: flex; flex-direction: column; font-size: 13px; gap: 2px; }
+.estrada-progresso { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 10px; }
+.estrada-barra { flex: 1 1 200px; height: 10px; background: rgba(120, 90, 40, 0.18); border-radius: 5px; overflow: hidden; }
+.estrada-barra-cheia { height: 100%; background: #8a6a2a; }
+.perigo-campo { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.perigo-campo input { width: 56px; }
+.evento-titulo { font-size: 15px; }
+.tabela-eventos { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabela-eventos th, .tabela-eventos td { text-align: left; padding: 4px 6px; border-bottom: 1px solid rgba(120, 90, 40, 0.2); vertical-align: top; }
+.chegada-lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.chegada-heroi { border: 1px solid rgba(120, 90, 40, 0.25); border-radius: 6px; padding: 8px; }
+.chegada-heroi p { margin: 4px 0 0; }
+.chegada-vigor { display: flex; align-items: center; gap: 6px; font-size: 13px; margin: 4px 0; }
